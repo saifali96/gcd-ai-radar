@@ -82,9 +82,15 @@
         "publisher": "CISA",
         "title": "CVE-2026-87887: Acronis Acronis Backup — Acronis Acronis Backup Incorrect Authorization Vulnerability",
         "published_at": "2026-12-03"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+        "published_at": "2026-12-04"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -94,7 +100,7 @@
       "information-disclosure"
     ],
     "created_at": "2026-12-03T18:21:48.797Z",
-    "updated_at": "2026-12-03T18:21:48.797Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -110,6 +116,12 @@
         "title": "CVE-2026-87887: Acronis Acronis Backup — Acronis Acronis Backup Incorrect Authorization Vulnerability",
         "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887",
         "added_at": "2026-12-03T18:21:48.797Z"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+        "source_url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+        "added_at": "2026-12-04T08:41:16.663Z"
       }
     ],
     "action": "Apply mitigations and updates in accordance with vendor instructions and CISA guidance.",
@@ -18566,10 +18578,10 @@
       "remote code execution"
     ],
     "created_at": "2026-11-19T21:41:26.992Z",
-    "updated_at": "2026-11-19T21:41:26.992Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "patched",
     "cve_ids": [],
     "affected": [
@@ -18815,10 +18827,10 @@
       "ai_assisted_intrusion"
     ],
     "created_at": "2026-11-19T17:12:22.633Z",
-    "updated_at": "2026-11-19T17:12:22.633Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18872,10 +18884,10 @@
       "privacy"
     ],
     "created_at": "2026-11-19T16:50:40.862Z",
-    "updated_at": "2026-11-19T16:50:40.862Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18929,10 +18941,10 @@
       "adversarial-attack"
     ],
     "created_at": "2026-11-19T16:50:40.862Z",
-    "updated_at": "2026-11-19T16:50:40.862Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18987,10 +18999,10 @@
       "attack"
     ],
     "created_at": "2026-11-19T16:15:34.005Z",
-    "updated_at": "2026-11-19T16:15:34.005Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19045,10 +19057,10 @@
       "attack"
     ],
     "created_at": "2026-11-19T16:15:34.005Z",
-    "updated_at": "2026-11-19T16:15:34.005Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19240,10 +19252,10 @@
       "zero-day"
     ],
     "created_at": "2026-11-19T14:41:36.811Z",
-    "updated_at": "2026-11-19T14:41:36.811Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [
       "CVE-2026-102764"
@@ -19300,10 +19312,10 @@
       "financial_loss"
     ],
     "created_at": "2026-11-19T14:11:05.756Z",
-    "updated_at": "2026-11-19T14:11:05.756Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19604,10 +19616,10 @@
       "llmjacking"
     ],
     "created_at": "2026-11-19T10:42:43.321Z",
-    "updated_at": "2026-11-19T10:42:43.321Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19662,10 +19674,10 @@
       "disruption"
     ],
     "created_at": "2026-11-19T10:42:43.321Z",
-    "updated_at": "2026-11-19T10:42:43.321Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19782,10 +19794,10 @@
       "gentlemen"
     ],
     "created_at": "2026-11-19T09:41:40.987Z",
-    "updated_at": "2026-11-19T14:41:36.811Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19851,10 +19863,10 @@
       "memory-corruption"
     ],
     "created_at": "2026-11-19T09:11:32.698Z",
-    "updated_at": "2026-11-19T09:11:32.698Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19916,10 +19928,10 @@
       "CVE-2026-132825"
     ],
     "created_at": "2026-11-19T09:11:32.698Z",
-    "updated_at": "2026-11-20T11:02:32.782Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [
       "CVE-2026-132825"
@@ -21572,10 +21584,10 @@
       "vulnerability"
     ],
     "created_at": "2026-11-19T13:11:05.476Z",
-    "updated_at": "2026-11-23T19:51:46.406Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-115560"
@@ -22387,10 +22399,10 @@
       "CVE-2026-114938"
     ],
     "created_at": "2026-11-17T22:41:09.132Z",
-    "updated_at": "2026-11-24T23:21:34.654Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-114938"
@@ -22539,10 +22551,10 @@
       "rce"
     ],
     "created_at": "2026-11-17T21:42:29.664Z",
-    "updated_at": "2026-11-19T13:19:56.132Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [
       "CVE-2026-115731"
@@ -22806,10 +22818,10 @@
       "cloud-compromise"
     ],
     "created_at": "2026-11-17T16:11:20.934Z",
-    "updated_at": "2026-11-19T15:18:16.498Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -26261,10 +26273,10 @@
       "credential-theft"
     ],
     "created_at": "2026-11-13T15:23:22.184Z",
-    "updated_at": "2026-11-19T10:42:43.321Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -30680,9 +30692,15 @@
         "publisher": "The Hacker News",
         "title": "Microsoft Patches 1,259 Flaws, Including Exploited Outlook Bug That May Expose NTLMv2 Hashes",
         "published_at": "2026-11-11"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast",
+        "publisher": "Help Net Security",
+        "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+        "published_at": "2026-12-04"
       }
     ],
-    "source_count": 9,
+    "source_count": 10,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -30695,10 +30713,10 @@
       "cisa-kev"
     ],
     "created_at": "2026-11-10T20:42:12.887Z",
-    "updated_at": "2026-11-26T00:06:31.549Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "patch",
-    "state": "closed",
-    "closed_at": "2026-11-25",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-124194"
@@ -30725,6 +30743,12 @@
         "title": "Added to the CISA KEV catalog (exploitation confirmed)",
         "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-124194",
         "added_at": "2026-11-10T22:41:43.117Z"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+        "source_url": "https://helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast",
+        "added_at": "2026-12-04T08:41:16.663Z"
       }
     ],
     "action": "Apply the latest security updates provided by Microsoft for Outlook.",
@@ -52940,10 +52964,10 @@
       "cisa-kev"
     ],
     "created_at": "2026-10-26T14:52:59.139Z",
-    "updated_at": "2026-11-19T16:50:40.862Z",
+    "updated_at": "2026-12-04T08:41:16.663Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-109619",
