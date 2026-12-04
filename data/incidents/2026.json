@@ -88,9 +88,15 @@
         "publisher": "The Hacker News",
         "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
         "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887",
+        "publisher": "Help Net Security",
+        "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+        "published_at": "2026-12-04"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -100,7 +106,7 @@
       "information-disclosure"
     ],
     "created_at": "2026-12-03T18:21:48.797Z",
-    "updated_at": "2026-12-04T08:41:16.663Z",
+    "updated_at": "2026-12-04T18:02:36.323Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -122,6 +128,12 @@
         "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
         "source_url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
         "added_at": "2026-12-04T08:41:16.663Z"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+        "source_url": "https://helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887",
+        "added_at": "2026-12-04T18:02:36.323Z"
       }
     ],
     "action": "Apply mitigations and updates in accordance with vendor instructions and CISA guidance.",
@@ -820,9 +832,15 @@
         "publisher": "Help Net Security",
         "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
         "published_at": "2026-12-03"
+      },
+      {
+        "url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
+        "publisher": "SecurityWeek",
+        "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+        "published_at": "2026-12-04"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -832,7 +850,7 @@
       "authentication-bypass"
     ],
     "created_at": "2026-12-03T07:41:24.501Z",
-    "updated_at": "2026-12-03T14:51:25.682Z",
+    "updated_at": "2026-12-04T18:02:36.323Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -856,6 +874,12 @@
         "title": "Vendor releases a patch addressing the authentication bypass vulnerability",
         "source_url": "https://helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed",
         "added_at": "2026-12-03T14:51:25.682Z"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+        "source_url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
+        "added_at": "2026-12-04T18:02:36.323Z"
       }
     ],
     "action": "Check JetBrains advisories and apply the provided updates for TeamCity.",

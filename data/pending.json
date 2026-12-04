@@ -652,5 +652,392 @@
       "query": "data breach",
       "ai_hint": false
     }
+  },
+  {
+    "key": "c2afb23ff2c4c4b5",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
+    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+    "published_at": "2026-12-04",
+    "publisher": "SecurityWeek",
+    "hint": "The attackers accessed names, email addresses, phone numbers, and delivery locations.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:33.947Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a34077d90dbd10b3",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk",
+    "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+    "published_at": "2026-12-04",
+    "publisher": "SecurityWeek",
+    "hint": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:33.947Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "dc00b031b3a25b7e",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities",
+    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+    "published_at": "2026-12-04",
+    "publisher": "SecurityWeek",
+    "hint": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:33.947Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "862266725fc85338",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/uk-advances-targeted-ransomware-payment-ban",
+    "title": "UK Advances Targeted Ransomware Payment Ban",
+    "published_at": "2026-12-04",
+    "publisher": "SecurityWeek",
+    "hint": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:33.947Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ee7a726909462928",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "published_at": "2026-12-04",
+    "publisher": "The Hacker News",
+    "hint": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:33.975Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2bfe74fb19d503b2",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "published_at": "2026-12-04",
+    "publisher": "The Hacker News",
+    "hint": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:33.975Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7609e1ac9654ef9f",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "published_at": "2026-12-04",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:33.975Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2edec6904f0cf6b7",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "published_at": "2026-12-04",
+    "publisher": "BleepingComputer",
+    "hint": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:34.073Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fd98b7b66db78db8",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
+    "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+    "published_at": "2026-12-04",
+    "publisher": "BleepingComputer",
+    "hint": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:34.073Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fb2194c8e103cbfa",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers",
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "published_at": "2026-12-04",
+    "publisher": "BleepingComputer",
+    "hint": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:34.073Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "248bc332bac4f426",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware",
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "published_at": "2026-12-04",
+    "publisher": "BleepingComputer",
+    "hint": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:34.073Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "aa52e36969d47533",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "published_at": "2026-12-04",
+    "publisher": "BleepingComputer",
+    "hint": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:34.073Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f11d512f26dbb4eb",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads",
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "published_at": "2026-12-04",
+    "publisher": "BleepingComputer",
+    "hint": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:34.073Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9632142edcad0248",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/cryptography-google-chrome-security",
+    "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+    "published_at": "2026-12-04",
+    "publisher": "The Record",
+    "hint": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:34.133Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "899b687289523557",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing",
+    "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+    "published_at": "2026-12-04",
+    "publisher": "Help Net Security",
+    "hint": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the “MH-” prefix followed by 16 uppercase hexadecimal characters. Source: Huntress Device code phishing abuses a Microsoft sign-in method meant for devices that can’t easily handle a password prompt, such as smart TVs and printers. … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:34.263Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f6de395a067f87ba",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools",
+    "title": "DoorDash breached by attackers using AI, user data accessed",
+    "published_at": "2026-12-04",
+    "publisher": "Help Net Security",
+    "hint": "Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40 countries. “In November, we discovered that unauthorized actors used AI tools … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:34.263Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "57950a45f0721f5b",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa",
+    "title": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
+    "published_at": "2026-12-04",
+    "publisher": "Help Net Security",
+    "hint": "Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA). The DSA is the EU law that obliges large online platforms to assess and reduce the risks their services create for users. If the Commission’s views are … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-04T17:57:34.263Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "423c6ce135df2a87",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144769",
+    "title": "CVE-2026-144769: A security vulnerability has been detected in vllm-project vLLM up to 0.31.0.",
+    "published_at": "2026-12-04",
+    "publisher": "NVD",
+    "hint": "A security vulnerability has been detected in vllm-project vLLM up to 0.31.0. This issue affects the function validate_transfer_block_ids of the file vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py of the component MoRIIO Connector. Such manipulation leads to information disclosure. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The pull request to fix this issue awaits acceptance. CVSS 5.5 MEDIUM. Published 2026-12-04.",
+    "cve_ids": [
+      "CVE-2026-144769"
+    ],
+    "discovered_at": "2026-12-04T17:57:37.324Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.5,
+      "kev": false,
+      "matched_keyword": "vLLM",
+      "incident_date": "2026-12-04",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "aa7ba94f817be421",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144770",
+    "title": "CVE-2026-144770: A vulnerability was detected in vLLM Project vLLM up to 0.34.0.",
+    "published_at": "2026-12-04",
+    "publisher": "NVD",
+    "hint": "A vulnerability was detected in vLLM Project vLLM up to 0.34.0. Impacted is the function SuffixSpeculator of the file vllm/v1/worker/gpu/spec_decode/suffix/speculator.py of the component V2 GPU Suffix Speculative Decoding. Performing a manipulation results in exposure of resource. It is possible to initiate the attack remotely. The exploit is now public and may be used. The pull request to fix this issue awaits acceptance. CVSS 2.1 LOW. Published 2026-12-04.",
+    "cve_ids": [
+      "CVE-2026-144770"
+    ],
+    "discovered_at": "2026-12-04T17:57:37.324Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 2.1,
+      "kev": false,
+      "matched_keyword": "vLLM",
+      "incident_date": "2026-12-04",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d4b4435cae3cfec0",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145037",
+    "title": "CVE-2026-145037: vLLM from 0.32.0rc0 before 0.34.0 contains a protection mechanism bypass that allows remote callers to supply untrusted chat…",
+    "published_at": "2026-12-04",
+    "publisher": "NVD",
+    "hint": "vLLM from 0.32.0rc0 before 0.34.0 contains a protection mechanism bypass that allows remote callers to supply untrusted chat templates through the /v1/systemone endpoint's chat_template_kwargs, skipping validate_chat_template(). Attackers can replace operator-pinned system blocks and inject special tokens or turn boundaries into serialized prompts under default configuration. CVSS 7.1 HIGH. Published 2026-12-04.",
+    "cve_ids": [
+      "CVE-2026-145037"
+    ],
+    "discovered_at": "2026-12-04T17:57:37.324Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.1,
+      "kev": false,
+      "matched_keyword": "vLLM",
+      "incident_date": "2026-12-04",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9740718478ec5dc1",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
+    "title": "CVE-2026-145073: LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to…",
+    "published_at": "2026-12-04",
+    "publisher": "NVD",
+    "hint": "LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to bypass the cloud-metadata blocklist using hex-group IPv4-mapped IPv6 addresses. Attackers can save an Ollama Base URL like [::ffff:a9fe:a9fe] so AiContentGeneratorService sends requests to metadata services, exposing cloud instance credentials. CVSS 8.2 HIGH. Published 2026-12-04.",
+    "cve_ids": [
+      "CVE-2026-145073"
+    ],
+    "discovered_at": "2026-12-04T17:57:43.971Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.2,
+      "kev": false,
+      "matched_keyword": "Ollama",
+      "incident_date": "2026-12-04",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d08e0f60a0c97745",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
+    "title": "CVE-2026-145153: LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in…",
+    "published_at": "2026-12-04",
+    "publisher": "NVD",
+    "hint": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping. Attackers who control loosely typed filter values, such as nested Lists or Maps from request JSON or LLM tool output, can inject SQL or query operators in pgvector, MariaDB, Milvus, MongoDB Atlas, or Chroma stores to read other tenants' documents or delete rows via removeAll. CVSS 9.2 CRITICAL. Published 2026-12-04.",
+    "cve_ids": [
+      "CVE-2026-145153"
+    ],
+    "discovered_at": "2026-12-04T17:57:50.613Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 9.2,
+      "kev": false,
+      "matched_keyword": "LangChain",
+      "incident_date": "2026-12-04",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "19b60df9ad8f6868",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144771",
+    "title": "CVE-2026-144771: A flaw has been found in SGLang up to 0.5.23.",
+    "published_at": "2026-12-04",
+    "publisher": "NVD",
+    "hint": "A flaw has been found in SGLang up to 0.5.23. The affected element is the function try_match_prefix of the file session/streaming_session.py of the component Unified Radix Cache. Executing a manipulation can lead to use after free. It is possible to launch the attack remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance. CVSS 2.1 LOW. Published 2026-12-04.",
+    "cve_ids": [
+      "CVE-2026-144771"
+    ],
+    "discovered_at": "2026-12-04T18:02:27.241Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 2.1,
+      "kev": false,
+      "matched_keyword": "SGLang",
+      "incident_date": "2026-12-04",
+      "ai_hint": false
+    }
   }
 ]
