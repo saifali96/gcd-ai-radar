@@ -1039,5 +1039,144 @@
       "incident_date": "2026-12-04",
       "ai_hint": false
     }
+  },
+  {
+    "key": "a7cf0014dc3453a5",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "published_at": "2026-12-04",
+    "publisher": "BleepingComputer",
+    "hint": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-05T00:57:15.046Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f63a64f2f4433dd4",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev",
+    "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
+    "published_at": "2026-12-04",
+    "publisher": "CyberScoop",
+    "hint": "VulnCheck said the first attacks came within 24 hours of public disclosures of the vulnerabilities.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-05T00:57:15.221Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d12db885e18e0b70",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://github.com/arsentev-ai/arsguard",
+    "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+    "published_at": "2026-12-04",
+    "publisher": "GitHub",
+    "hint": "ArsGuard by Evgenii Arsentev: open-source neural network that detects prompt injections in English, Spanish and Russian text before an AI agent reads it. pip install, CLI, MIT. - arsentev-ai/arsguard",
+    "cve_ids": [],
+    "discovered_at": "2026-12-05T00:57:15.417Z",
+    "extra": {
+      "hn_id": "50767881",
+      "points": 1,
+      "comments": 0,
+      "query": "prompt injection",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "950b15aaa866e646",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+    "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+    "published_at": "2026-12-04",
+    "publisher": "Dark Reading",
+    "hint": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-05T00:57:15.682Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d5851b0fd3a72fc0",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+    "title": "CVE-2026-80326: Ping Identity PingIDM — Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+    "published_at": "2026-12-04",
+    "publisher": "CISA",
+    "hint": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-04: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s…",
+    "cve_ids": [
+      "CVE-2026-80326"
+    ],
+    "discovered_at": "2026-12-05T00:57:18.306Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-04",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-07",
+      "ransomware": false,
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c8425443448eb75a",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+    "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) — Microsoft Azure API Management Incorrect Authorization Vulnerability",
+    "published_at": "2026-12-04",
+    "publisher": "CISA",
+    "hint": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-04: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics…",
+    "cve_ids": [
+      "CVE-2026-139934"
+    ],
+    "discovered_at": "2026-12-05T00:57:18.306Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-04",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-07",
+      "ransomware": false,
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9a98dc33d922f71f",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+    "title": "CVE-2026-80325: Ping Identity PingIDM — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+    "published_at": "2026-12-04",
+    "publisher": "CISA",
+    "hint": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-04: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics…",
+    "cve_ids": [
+      "CVE-2026-80325"
+    ],
+    "discovered_at": "2026-12-05T00:57:18.306Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-04",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-07",
+      "ransomware": false,
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "ai_hint": false
+    }
   }
 ]
