@@ -1178,5 +1178,37 @@
       "product": "PingIDM",
       "ai_hint": false
     }
+  },
+  {
+    "key": "a1ce6eda0fee6ace",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "published_at": "2026-12-05",
+    "publisher": "The Hacker News",
+    "hint": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+    "cve_ids": [
+      "CVE-2026-80325"
+    ],
+    "discovered_at": "2026-12-05T09:02:48.091Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e58965d56f0dc521",
+    "source_id": "hiddenlayer",
+    "origin": "news",
+    "url": "https://hiddenlayer.com/research/the-tokenbreak-attack",
+    "title": "The TokenBreak Attack",
+    "published_at": "2026-12-03",
+    "publisher": "HiddenLayer",
+    "hint": "Learn how the TokenBreak attack manipulates AI token processing to bypass safeguards and trigger unintended model behavior.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-05T09:02:52.900Z",
+    "extra": {
+      "ai_hint": true
+    }
   }
 ]
