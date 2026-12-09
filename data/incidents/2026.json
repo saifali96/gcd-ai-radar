@@ -22773,9 +22773,15 @@
         "publisher": "The Hacker News",
         "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
         "published_at": "2026-11-20"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871",
+        "publisher": "CISA",
+        "title": "CVE-2026-23871: Meta Platforms WhatsApp — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+        "published_at": "2026-12-09"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -22783,13 +22789,14 @@
       "CVE-2026-23871",
       "whatsapp",
       "android",
-      "url-validation"
+      "url-validation",
+      "cisa-kev"
     ],
     "created_at": "2026-11-20T19:11:02.316Z",
-    "updated_at": "2026-12-05T00:06:41.179Z",
+    "updated_at": "2026-12-09T21:00:36.064Z",
     "lane": "patch",
-    "state": "closed",
-    "closed_at": "2026-12-04",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-23871"
@@ -22807,6 +22814,12 @@
         "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
         "source_url": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
         "added_at": "2026-11-20T19:11:02.316Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871",
+        "added_at": "2026-12-09T21:00:36.064Z"
       }
     ],
     "action": "Update WhatsApp for Android and WhatsApp Business to version 2.26.17.4 or later.",
@@ -57144,9 +57157,15 @@
         "publisher": "Cisco",
         "title": "Cisco Secure Email Gateway SQL Injection Vulnerability",
         "published_at": "2026-11-03"
+      },
+      {
+        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1",
+        "publisher": "Cisco",
+        "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+        "published_at": "2026-12-09"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -57155,10 +57174,10 @@
       "active-exploitation"
     ],
     "created_at": "2026-10-27T09:09:27.523Z",
-    "updated_at": "2026-11-18T00:14:59.837Z",
+    "updated_at": "2026-12-09T21:00:36.064Z",
     "lane": "patch",
-    "state": "closed",
-    "closed_at": "2026-11-17",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "patched",
     "cve_ids": [],
     "affected": [
@@ -57172,6 +57191,12 @@
         "title": "2026-017: Critical Vulnerability in Cisco Secure Email Gateway",
         "source_url": "https://cert.europa.eu/publications/security-advisories/2026-017",
         "added_at": "2026-10-27T09:09:27.523Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+        "source_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1",
+        "added_at": "2026-12-09T21:00:36.064Z"
       }
     ],
     "action": "Update the Content Scanner Tools package or upgrade Cisco AsyncOS Software to a fixed release.",

@@ -1062,5 +1062,1361 @@
       ],
       "ai_hint": true
     }
+  },
+  {
+    "key": "8127e3521160793b",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light",
+    "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+    "published_at": "2026-12-09",
+    "publisher": "SecurityWeek",
+    "hint": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.061Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "aa669bd6cb47fae2",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/australia-post-data-breach-impacts-5-3-million-people",
+    "title": "Australia Post Data Breach Impacts 5.3 Million People",
+    "published_at": "2026-12-09",
+    "publisher": "SecurityWeek",
+    "hint": "The hackers accessed personal, contact, and employment information, but no banking or credit card details.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.062Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "89a66592a73c1cae",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure",
+    "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+    "published_at": "2026-12-09",
+    "publisher": "SecurityWeek",
+    "hint": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-09T20:56:10.062Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "8669d703ac5f9d60",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities",
+    "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+    "published_at": "2026-12-09",
+    "publisher": "SecurityWeek",
+    "hint": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.062Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "8079266842b54274",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year",
+    "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+    "published_at": "2026-12-09",
+    "publisher": "SecurityWeek",
+    "hint": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.062Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5dcf8c004d452b11",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/cyberattacks-hit-several-munich-re-group-companies",
+    "title": "Cyberattacks Hit Several Munich Re Group Companies",
+    "published_at": "2026-12-09",
+    "publisher": "SecurityWeek",
+    "hint": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.062Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5cc839cd2a470b6a",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities",
+    "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+    "published_at": "2026-12-09",
+    "publisher": "SecurityWeek",
+    "hint": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.062Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "33b3f78454cbb41e",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw",
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.151Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c6b946bbbe9c43b6",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway",
+    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.151Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ebabdd158ee56601",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals.…",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-09T20:56:10.151Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a586296066ed82f4",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security",
+    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.151Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "56c63adcabc80cc2",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce",
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations.…",
+    "cve_ids": [
+      "CVE-2026-145705"
+    ],
+    "discovered_at": "2026-12-09T20:56:10.151Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c160f028c5c11c3a",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.151Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "5e128787a7ab3834",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security",
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.151Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7eff42566d7b793b",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates",
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.151Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9bb4bb039a5deb8e",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "948d6f5b32c2d03a",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+    "cve_ids": [
+      "CVE-2026-136270"
+    ],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "6348a63569da729d",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "694b664bacc6069a",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "31259a415776392d",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "738d16ee7a8154d2",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "134cf6f58fbcfa18",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1726a447b5551293",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5c89b66aa0e548d8",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e1edf236ba7235e9",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "8723576118b67902",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.168Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "dc7f0b81a611b7b6",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec",
+    "title": "Emerging ransomware gang uses custom tool to take out security software",
+    "published_at": "2026-12-09",
+    "publisher": "CyberScoop",
+    "hint": "Emperador employs SystemKiller, which relies on fewer steps than usual to do its job, according to Symantec.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.314Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ccc788a835788dd5",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+    "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+    "published_at": "2026-12-09",
+    "publisher": "The Record",
+    "hint": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.326Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9cd4fda4254e3f64",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/japan-cyberattack-political-party",
+    "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+    "published_at": "2026-12-09",
+    "publisher": "The Record",
+    "hint": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.326Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "71c51444667fa767",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+    "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+    "published_at": "2026-12-09",
+    "publisher": "The Record",
+    "hint": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.326Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "73e090e83b0cf31f",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/china-anthropic-mythos-kimi",
+    "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+    "published_at": "2026-12-09",
+    "publisher": "The Record",
+    "hint": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.326Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "05bba26fd97f81cc",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping",
+    "title": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "A second cyber security incident in four days has forced Australian retail giant Woolworths to shut down online shopping and its Everyday Rewards loyalty program. Last week, the company disclosed that cyber criminals had accessed a customer database holding about 14 million Australian records. Woolworths listed first name and surname, date of birth, address, email, phone number and Everyday Rewards card number as the data that was accessed, while “credit card information, bank details and … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.558Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "3055a5c989b0d253",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/zenity-detonation-chamber",
+    "title": "Zenity runs AI agent skills in a sandbox to catch malicious behavior",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection. These advancements help enterprises assess the security risks of AI agent skills before use and prevent the installation of malicious and vulnerable software packages. AI agents are changing the nature of software supply chain risk. In traditional software development, dependencies can be evaluated and tested before deployment. AI agents can … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.558Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "df99cb62c3597a48",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer",
+    "title": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "GitHub accounts left dormant for months were used to spread Mops Stealer, a fairly recent infostealer, through fake game cheats and cracked software, software supply chain security company Socket reported. “In total we identified more than 3,500 malicious repositories across more than 350 accounts,” wrote Socket’s Brian Baskin, the author of the analysis. The company grouped the lures into 220 families and says its numbers are a minimum. “Nearly all of the accounts whose registration … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.558Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a8a00399f4c17f50",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake",
+    "title": "Bedrock Data’s Metadata Lake ranks services for post-quantum migration by data exposure",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "Bedrock Data has announced post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. Agent DLP, ArgusAI’s runtime data loss prevention for AI agents, stops AI agents from adding services that rely on classical-only cryptography, the encryption that quantum computing and recent AI discoveries put at risk. The Bedrock Data Metadata Lake, which maps the sensitivity, access and lineage of enterprise data, sets the … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.558Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "fa6c9267e03d9387",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday",
+    "title": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "Marking the last Patch Tuesday of 2026, Microsoft released fixes and/or mitigations for over 1,300 vulnerabilities, including “NemesIIS” (CVE-2026-142748) – a critical bug that, according to VulnCheck, affects millions of internet-facing hosts and “provides a refreshingly straightforward path to exploitation”. About NemesIIS CVE-2026-142748 is a pre-authentication remote code execution vulnerability affecting Microsoft’s IIS web server and “classic” ASP.NET, a server-side framework for building websites, web apps and web services, which is part of the Microsoft … More →",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-09T20:56:10.559Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "817016e0cbe67e9c",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring",
+    "title": "Sophos offers kernel-level security monitoring to Linux appliance manufacturers",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "Sophos has announced that Sophos Appliance Integrity Monitoring (AIM) is now available as an OEM solution. Developed to defend Sophos Firewall, the on-device compromise detection capability is now open to manufacturers of Linux-based appliances, helping raise the security baseline across the industry. AIM helps product security teams detect and investigate signs of compromise inside the appliances they ship, including malicious activity designed to blend into legitimate system operations. Network and edge appliances are attractive targets … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.559Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "db2b3191be3694c5",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+    "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+    "published_at": "2026-12-09",
+    "publisher": "Dark Reading",
+    "hint": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:11.029Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "50a27d094eee8df1",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+    "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+    "published_at": "2026-12-09",
+    "publisher": "Dark Reading",
+    "hint": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:11.029Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e4b6941c18275387",
+    "source_id": "msrc-sug",
+    "origin": "news",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567",
+    "title": "CVE-2026-132567 GitHub Copilot Remote Code Execution Vulnerability",
+    "published_at": "2026-12-08",
+    "publisher": "MSRC",
+    "hint": "Uncontrolled search path element in Github Copilot allows an unauthorized attacker to execute code locally.",
+    "cve_ids": [
+      "CVE-2026-132567"
+    ],
+    "discovered_at": "2026-12-09T20:56:12.090Z",
+    "extra": {
+      "classifier_hint": "Microsoft Security Update Guide entry (vendor CVE advisory). If the product is an AI feature (Copilot, Azure AI, agents): infra_vuln or data_leak, severity 2 unless Microsoft states exploitation (then 3).",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9934eee1f49ff2d3",
+    "source_id": "msrc-sug",
+    "origin": "news",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141707",
+    "title": "Chromium CVE-2026-141707: Use after free in Blink AI.",
+    "published_at": "2026-12-08",
+    "publisher": "MSRC",
+    "hint": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "cve_ids": [
+      "CVE-2026-141707"
+    ],
+    "discovered_at": "2026-12-09T20:56:12.090Z",
+    "extra": {
+      "classifier_hint": "Microsoft Security Update Guide entry (vendor CVE advisory). If the product is an AI feature (Copilot, Azure AI, agents): infra_vuln or data_leak, severity 2 unless Microsoft states exploitation (then 3).",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ad33f47c1035a175",
+    "source_id": "msrc-sug",
+    "origin": "news",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131669",
+    "title": "CVE-2026-131669 M365 Copilot Elevation of Privilege Vulnerability",
+    "published_at": "2026-12-08",
+    "publisher": "MSRC",
+    "hint": "Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges locally.",
+    "cve_ids": [
+      "CVE-2026-131669"
+    ],
+    "discovered_at": "2026-12-09T20:56:12.090Z",
+    "extra": {
+      "classifier_hint": "Microsoft Security Update Guide entry (vendor CVE advisory). If the product is an AI feature (Copilot, Azure AI, agents): infra_vuln or data_leak, severity 2 unless Microsoft states exploitation (then 3).",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "06e2ead273fca996",
+    "source_id": "ncsc-uk",
+    "origin": "news",
+    "url": "https://ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+    "published_at": "2026-12-09",
+    "publisher": "NCSC",
+    "hint": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-09T20:56:12.570Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "eb6044045550773b",
+    "source_id": "cert-eu",
+    "origin": "news",
+    "url": "https://cert.europa.eu/publications/security-advisories/2026-024",
+    "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+    "published_at": "2026-12-09",
+    "publisher": "CERT-EU",
+    "hint": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code execution vulnerability in ASP.NET on .NET Framework - CVE-2026-145705 (dubbed iis2bleed), a high severity information disclosure vulnerability in HTTP.sys that can leak \"web.config\" contents. When Microsoft published its advisory, CVE-2026-142748 was not known to be exploited. Searchlight Cyber, which discovered the vulnerability, has since reported that a…",
+    "cve_ids": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "discovered_at": "2026-12-09T20:56:13.226Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9ef29149ae337638",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12181",
+    "title": "PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Provenance-based intrusion detection has become an active research area in response to Advanced Persistent Threats (APTs). However, current evaluation practices and datasets can lead to misleading assessments of detection performance. We systematically investigate these problems and develop a new evaluation methodology and benchmark to address them. On the evaluation side, ground-truth annotation has been opaque, inconsistent, and coarse-grained, and conventional detection metrics fail to capture how early attacks are detected and which TTPs are…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.907Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e5cf7fae31f11a46",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12274",
+    "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these systems into proposing unauthorized or unintended operations. This paper presents a layered authorization architecture that separates natural-language interpretation from device execution. Identity and household-role information remain under application control, and an external policy gate checks each proposed action…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.907Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "27af4e6dfc9bd1f9",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12039",
+    "title": "Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Large language models (LLMs) are increasingly used in offensive security workflows, where they may need to decide which vulnerability to investigate or exploit first. Prior work has largely studied whether LLM-based systems can exploit vulnerabilities, but less is known about what drives this initial choice or whether defenders can influence it. We study vulnerability selection across seven LLMs with controlled experiments that prompt each model to choose one of four real CVEs. We vary the information the prompt presents about the candidates,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.907Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9842dfa35ee09c42",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12073",
+    "title": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power systems. However, the extensive integration of communication networks and intelligent electronic devices has also expanded the cyberattack surface of critical power infrastructure. Despite significant advances in intrusion detection and cyber-physical security research, the availability of realistic and publicly reproducible datasets remains limited, hindering the development and evaluation of…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.907Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "046de948b4247efc",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12436",
+    "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, which derives the verdict on each tool call through guided step-by-step reasoning. Security rules prefilled by the server constrain the reasoning space, and fixed provenance questions guide the auditor in tracing the sources of the call…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f64ed4577c205e71",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13035",
+    "title": "Agentic AI Red Teaming Framework in the Military Domain",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for the military domain that is designed to capture the security and safety robustness together with the operational trustworthiness of AI systems. It does so by adopting a socio-technical and Systems of Systems (SoS) approach in conditions of uncertainty…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "c8840b7cd2775369",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13092",
+    "title": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Existing black-box parameter-extraction attacks on multilayer Transformers require 64-to-128-bit target arithmetic, and published multilayer residual-decoupling attacks evaluate only simplified, randomly initialized models. Lowering target inference to standard 32-bit (FP32) precision on a real pretrained language model introduces severe rounding noise, deep-stack ill-conditioning, and trained weight pathologies that break prior probing methods. Focusing on low-precision inference, real pretrained weights, and complete Transformer backbone…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "8298ce9072e5876d",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13187",
+    "title": "A dataset of phishing and legitimate emails with human classification judgments and psychometric profiles",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "This Data Descriptor documents a dataset that links simulated email messages, individual psychometric characteristics relevant to phishing susceptibility (i.e., personality traits, emotional intelligence traits, susceptibility to persuasion dimensions), and their phishing-recognition responses. In particular, this corpus contains 36 English-language emails, evenly split between phishing and legitimate messages, covering six communication topics, and three intended difficulty levels. The 143-column email matrix comprises eight experimental…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9e9d859fce74fc46",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13381",
+    "title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Long-term memory has become a core component of large language model (LLM) agents, allowing them to carry knowledge across sessions and act on it in later tasks. However, attackers can poison this memory through ordinary inputs such as emails or web pages, tampering with stored knowledge and persistently steering the agent's later answers and actions. While defenses against such attacks have emerged, interception-based methods cannot remove stored poison, leaving it active whenever it evades a check, and repair-based methods can miss poison or…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "4361114ff1ca56ee",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12320",
+    "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary consequences in case of mistakes or manipulation. We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial. We conduct an extensive empirical study evaluating 10 different…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d1a4e275216c3e2f",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12500",
+    "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "LLM decompiler refiners rewrite noisy static-decompiler pseudocode into cleaner C, yet models trained with supervised cross-entropy or sparse unit tests often fail agreement on verifier-tested behaviour, hallucinate symbols, and silently erase memory-safety vulnerabilities (Crash Absence). We introduce Rosetta, a 3.4B-active rank-32 LoRA family on Inkling-2-Mini (Rosetta, zero-thinking Rosetta-Fast, and an optional blind repair loop Rosetta-Repair on the same weights) trained over free Ghidra 12.2 inputs via four-stage reinforcement learning…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1d5f95ece02dabdf",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13458",
+    "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "While global industry and academia are racing to harness artificial intelligence to accelerate scientific discovery and productivity, AI Agents are quietly acquiring unprecedented operational privileges. When such immense power is granted to Agents by users lacking relevant expertise, the consequences can be dire: data leakage and HPC infrastructure paralysis. This paper investigates, based on real-world AI4Science failure data, the unintended behaviors of LLM Agents, intelligent entities characterized by high autonomy and behavioral uncertainty…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "fa9e4c21428b1c71",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13651",
+    "title": "ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Large language model (LLM) agents are reshaping automated vulnerability discovery, as they can understand code semantics to audit like human experts. However, existing LLM-based approaches are less capable of flexibly applying their security knowledge and reasoning to target repositories, leaving many sophisticated vulnerabilities undetected. In this paper, we propose ARGOT, a new paradigm for agentic vulnerability discovery. Specifically, ARGOT introduces a natural-language intermediate representation (NLIR) that unifies known vulnerabilities…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "20fced6a7b9bcd0a",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12108",
+    "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. We configure Mem0 2.2.1 as one shared pool with per-user read gating (our construction: we omit Mem0's native per-user id, as its documented shared-namespace mode does). A co-tenant who only writes and reads its own records can then recover other users' private values: a wrong guess about a victim…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d44bf429a11892e9",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12784",
+    "title": "STAV: Validating Access-Control Vulnerabilities via Latent Policy Recovery and Witness-Guided State Exploration",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Smart contracts execute financial and administrative operations on blockchains, making authorization errors disastrous because they directly expose both digital assets and protocol control to attackers. Existing methods for detecting access-control vulnerabilities primarily rely on explicit authorization checks or predefined security properties. However, such methods fail in DeFi protocols, where the intended authorization policy is often latent across distributed contract behaviors. Moreover, authorization violations may only emerge through…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "18641b6347ac54bc",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13127",
+    "title": "The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "A language model that summarizes evidence for a decision-maker can mislead without fabricating evidence: it can retain true component facts while omitting the relationship that makes them actionable. We call this attack relational omission and measure it end to end in a fictional military watch-floor pipeline, where an analyst model condenses 12 incident reports into the only briefing a watch-officer model sees. Across 480 paired episodes covering three events, matched control twins, and four analyst conditions, honest and fatigue-degraded…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "bc1943c125e43737",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.11767",
+    "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Testing the replies of tool-using LLM agents is not enough. An agent may say it refused a request yet still send the email, or report success while leaving a ledger only partly updated. We present the Agentic AI Test Checklist, an open (CC BY 4.0) catalogue of 110 test designs for agent actions, in seven classes (terminal state, dependency ordering, handover and authorisation, prompt injection from untrusted content, tool allowlists, state drift across turns, metamorphic consistency) and four pillars (evals, security, privacy, responsible…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "84b7c19cb7c4b039",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13578",
+    "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "A web vulnerability scanner cannot find flaws in functionality it never visits. In today's web applications, much of the security-critical behavior sits behind multi-step, state-dependent interactions that automated tools fail to navigate reliably, as traditional crawling strategies frequently break down on them. Large language models can reason about what a particular application does and how it is meant to be used, but turning that ability into a working scanner means tying such reasoning together across three tasks: finding workflows,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.908Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "161e81be99280d8a",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13614",
+    "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages. On every benchmark we used, it leaks less than GLiNER2 and at most half as much as OpenAI privacy-filter,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:14.909Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b37c04621ad54ea2",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530",
+    "title": "CVE-2026-131530: Cisco Secure Email Gateway — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+    "published_at": "2026-12-09",
+    "publisher": "CISA",
+    "hint": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-09: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with…",
+    "cve_ids": [
+      "CVE-2026-131530"
+    ],
+    "discovered_at": "2026-12-09T20:56:15.173Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-09",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-12",
+      "ransomware": false,
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f2e9971cd866c7ff",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910",
+    "title": "CVE-2026-52910: Linux Kernel — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+    "published_at": "2026-12-09",
+    "publisher": "CISA",
+    "hint": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-09: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing…",
+    "cve_ids": [
+      "CVE-2026-52910"
+    ],
+    "discovered_at": "2026-12-09T20:56:15.173Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-09",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-12",
+      "ransomware": false,
+      "vendor": "Linux",
+      "product": "Kernel",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "45c9acc8754fc6be",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144435",
+    "title": "CVE-2026-144435: F5 AI Guardrails and Red Team — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+    "published_at": "2026-12-09",
+    "publisher": "CISA",
+    "hint": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-09: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see…",
+    "cve_ids": [
+      "CVE-2026-144435"
+    ],
+    "discovered_at": "2026-12-09T20:56:15.173Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-09",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-23",
+      "ransomware": false,
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "95738d05ebf6c4be",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717",
+    "title": "CVE-2026-145717: F5 BIG-IP APM — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+    "published_at": "2026-12-09",
+    "publisher": "CISA",
+    "hint": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-09: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing…",
+    "cve_ids": [
+      "CVE-2026-145717"
+    ],
+    "discovered_at": "2026-12-09T20:56:15.173Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-09",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-12",
+      "ransomware": false,
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a1bc60ff13b72486",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748",
+    "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
+    "published_at": "2026-12-09",
+    "publisher": "CISA",
+    "hint": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-09: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in…",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-09T20:56:15.173Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-09",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-12",
+      "ransomware": false,
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "3e04e0c82f33a5c3",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147682",
+    "title": "CVE-2026-147682: LiteLLM after 1.83.14 and before 1.84.4, 1.85.0 before 1.85.3, and 1.86.0 before 1.86.3 stores full virtual keys in…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "LiteLLM after 1.83.14 and before 1.84.4, 1.85.0 before 1.85.3, and 1.86.0 before 1.86.3 stores full virtual keys in LiteLLM_SpendLogs, LiteLLM_ErrorLogs, and failure callbacks when a request fails authorization checks, because key hashing skipped values carrying the \"Bearer \" prefix. Attackers who can read these logs, the database, backups, or connected observability backends can recover keys and make requests as their owners. CVSS 5.1 MEDIUM. Published 2026-12-09.",
+    "cve_ids": [
+      "CVE-2026-147682"
+    ],
+    "discovered_at": "2026-12-09T20:57:01.511Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.1,
+      "kev": false,
+      "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-09",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e557d89f4081198b",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147681",
+    "title": "CVE-2026-147681: BerriAI LiteLLM from 1.80.15 before 1.108.0 contains an authorization bypass vulnerability that allows team admins to use…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "BerriAI LiteLLM from 1.80.15 before 1.108.0 contains an authorization bypass vulnerability that allows team admins to use restricted models by storing fallback targets in team or key router_settings. Attackers can configure fallbacks, context_window_fallbacks or content_policy_fallbacks to restricted models and trigger them by forcing allowed models to fail, consuming unauthorized deployments, providers or budgets. CVSS 5.3 MEDIUM. Published 2026-12-09.",
+    "cve_ids": [
+      "CVE-2026-147681"
+    ],
+    "discovered_at": "2026-12-09T20:57:01.511Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.3,
+      "kev": false,
+      "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-09",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b0378c664dbc2fee",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147684",
+    "title": "CVE-2026-147684: BerriAI LiteLLM Proxy before 1.84.0 contains a sensitive information exposure vulnerability that stores raw request headers in…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "BerriAI LiteLLM Proxy before 1.84.0 contains a sensitive information exposure vulnerability that stores raw request headers in the proxy_server_request column of LiteLLM_SpendLogs when store_prompts_in_spend_logs is enabled. Users with spend log, database, backup, or export access can recover Authorization virtual or master keys, dashboard session cookies, and provider credentials to impersonate affected users. CVSS 6.9 MEDIUM. Published 2026-12-09.",
+    "cve_ids": [
+      "CVE-2026-147684"
+    ],
+    "discovered_at": "2026-12-09T20:57:01.511Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.9,
+      "kev": false,
+      "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-09",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "31d62e4e9d698ad0",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147678",
+    "title": "CVE-2026-147678: BerriAI LiteLLM from 1.40.4 before 1.108.0 contains an authorization bypass vulnerability that allows low-privilege authenticated…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "BerriAI LiteLLM from 1.40.4 before 1.108.0 contains an authorization bypass vulnerability that allows low-privilege authenticated users to read proxy-wide spend data via the GET /spend/tags endpoint. Users with internal_user or internal_user_viewer roles can query the endpoint to obtain every tenant's request tags, request counts, and total spend, revealing customer and project cost information. CVSS 5.3 MEDIUM. Published 2026-12-09.",
+    "cve_ids": [
+      "CVE-2026-147678"
+    ],
+    "discovered_at": "2026-12-09T20:57:01.511Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.3,
+      "kev": false,
+      "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-09",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "2fd3b4ce081c3013",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147677",
+    "title": "CVE-2026-147677: LiteLLM from 1.83.6 before 1.108.0 contains a missing authorization vulnerability that allows authenticated internal_user or…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "LiteLLM from 1.83.6 before 1.108.0 contains a missing authorization vulnerability that allows authenticated internal_user or organization admin users to view proxy-wide activity via the /global/activity/cache_hits endpoint. Attackers can query the endpoint or abuse its key_aliases filter to enumerate every virtual key alias and model, and view other users' request, cache hit and failure counts. CVSS 5.3 MEDIUM. Published 2026-12-09.",
+    "cve_ids": [
+      "CVE-2026-147677"
+    ],
+    "discovered_at": "2026-12-09T20:57:01.511Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.3,
+      "kev": false,
+      "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-09",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "018df9dbeeced300",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147683",
+    "title": "CVE-2026-147683: BerriAI LiteLLM from 1.81.9 before 1.89.0 contains an information disclosure vulnerability that allows unauthenticated attackers…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "BerriAI LiteLLM from 1.81.9 before 1.89.0 contains an information disclosure vulnerability that allows unauthenticated attackers to enumerate registered MCP servers via the /public/mcp_hub endpoint. Attackers can retrieve server names, aliases, IDs, transports, auth types, spec paths and internal target URLs to map internal infrastructure and target other MCP endpoints. CVSS 6.9 MEDIUM. Published 2026-12-09.",
+    "cve_ids": [
+      "CVE-2026-147683"
+    ],
+    "discovered_at": "2026-12-09T20:57:01.511Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.9,
+      "kev": false,
+      "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-09",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9226862151521348",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147680",
+    "title": "CVE-2026-147680: LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the router's shared deployment list. Authenticated attackers can redirect other users' traffic to attacker-controlled servers, capturing prompts and the operator's provider API key or forcing usage of their own keys. CVSS 8.9 HIGH. Published 2026-12-09.",
+    "cve_ids": [
+      "CVE-2026-147680"
+    ],
+    "discovered_at": "2026-12-09T20:57:01.511Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.9,
+      "kev": false,
+      "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-09",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "47468db66cc176e9",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147679",
+    "title": "CVE-2026-147679: BerriAI LiteLLM from 1.83.0 before 1.104.0 contains a plaintext password storage vulnerability in POST /user/bulk_update when…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "BerriAI LiteLLM from 1.83.0 before 1.104.0 contains a plaintext password storage vulnerability in POST /user/bulk_update when all_users is true and a password field is set. Attackers with read access to the database or its backups can recover the shared password and sign in as any affected user, including admins. CVSS 6.9 MEDIUM. Published 2026-12-09.",
+    "cve_ids": [
+      "CVE-2026-147679"
+    ],
+    "discovered_at": "2026-12-09T20:57:01.511Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.9,
+      "kev": false,
+      "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-09",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "2d9ea2b292e1ebb7",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147798",
+    "title": "CVE-2026-147798: context-mode 1.0.0 before 2.0.0 contains an OS command injection vulnerability in the build tool redirect logic of the PreToolUse…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "context-mode 1.0.0 before 2.0.0 contains an OS command injection vulnerability in the build tool redirect logic of the PreToolUse hook in hooks/core/routing.mjs that allows attackers who can influence a suggested build command to execute arbitrary commands with the developer's privileges by embedding command substitution such as $(...) inside a single-quoted argument to a gradle, mvn or sbt command. The hook rewrites the approved command into a double-quoted echo string while escaping only backslashes and double quotes, so text that was inert in the approved command is evaluated by the shell…",
+    "cve_ids": [
+      "CVE-2026-147798"
+    ],
+    "discovered_at": "2026-12-09T20:59:27.677Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.5,
+      "kev": false,
+      "matched_keyword": "Gemini CLI",
+      "incident_date": "2026-12-09",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bfe4e6a707c0550b",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149106",
+    "title": "CVE-2026-149106: SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated attackers to crash the server by…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated attackers to crash the server by submitting token IDs outside the model vocabulary. Attackers can send an input_ids value of vocab_size or greater to POST /generate or /v1/completions, triggering a CUDA device-side assert that terminates the server and aborts in-flight requests. CVSS 8.7 HIGH. Published 2026-12-09.",
+    "cve_ids": [
+      "CVE-2026-149106"
+    ],
+    "discovered_at": "2026-12-09T21:00:23.801Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.7,
+      "kev": false,
+      "matched_keyword": "SGLang",
+      "incident_date": "2026-12-09",
+      "ai_hint": false
+    }
   }
 ]
