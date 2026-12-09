@@ -15,21 +15,6 @@
     }
   },
   {
-    "key": "128c75797bb7b1d7",
-    "source_id": "securityweek",
-    "origin": "news",
-    "url": "https://securityweek.com/researcher-earns-75000-for-google-com-vulnerability",
-    "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-    "published_at": "2026-12-08",
-    "publisher": "SecurityWeek",
-    "hint": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.",
-    "cve_ids": [],
-    "discovered_at": "2026-12-08T13:17:50.049Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
     "key": "124b55580dd85d66",
     "source_id": "securityweek",
     "origin": "news",
@@ -38,6 +23,21 @@
     "published_at": "2026-12-08",
     "publisher": "SecurityWeek",
     "hint": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-08T13:17:50.049Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "128c75797bb7b1d7",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/researcher-earns-75000-for-google-com-vulnerability",
+    "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+    "published_at": "2026-12-08",
+    "publisher": "SecurityWeek",
+    "hint": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.",
     "cve_ids": [],
     "discovered_at": "2026-12-08T13:17:50.049Z",
     "extra": {
@@ -188,6 +188,51 @@
     }
   },
   {
+    "key": "7c7d8afad9fa8ade",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display",
+    "title": "New macOS malware hides remote access behind virtual display",
+    "published_at": "2026-12-08",
+    "publisher": "BleepingComputer",
+    "hint": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T00:11:37.410Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "11eca04d8452f60f",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update",
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "published_at": "2026-12-08",
+    "publisher": "BleepingComputer",
+    "hint": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T00:11:37.410Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bf28d7a408d1c8a2",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "published_at": "2026-12-08",
+    "publisher": "BleepingComputer",
+    "hint": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T00:11:37.410Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
     "key": "bb7f84bed7a54dfe",
     "source_id": "bleepingcomputer",
     "origin": "news",
@@ -233,21 +278,6 @@
     }
   },
   {
-    "key": "7c7d8afad9fa8ade",
-    "source_id": "bleepingcomputer",
-    "origin": "news",
-    "url": "https://bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display",
-    "title": "New macOS malware hides remote access behind virtual display",
-    "published_at": "2026-12-08",
-    "publisher": "BleepingComputer",
-    "hint": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers.…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-09T00:11:37.410Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
     "key": "35f0e7cc61ff91be",
     "source_id": "bleepingcomputer",
     "origin": "news",
@@ -256,36 +286,6 @@
     "published_at": "2026-12-08",
     "publisher": "BleepingComputer",
     "hint": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data.…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-09T00:11:37.410Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
-    "key": "11eca04d8452f60f",
-    "source_id": "bleepingcomputer",
-    "origin": "news",
-    "url": "https://bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update",
-    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-    "published_at": "2026-12-08",
-    "publisher": "BleepingComputer",
-    "hint": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes.…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-09T00:11:37.410Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
-    "key": "bf28d7a408d1c8a2",
-    "source_id": "bleepingcomputer",
-    "origin": "news",
-    "url": "https://bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
-    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-    "published_at": "2026-12-08",
-    "publisher": "BleepingComputer",
-    "hint": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts.…",
     "cve_ids": [],
     "discovered_at": "2026-12-09T00:11:37.410Z",
     "extra": {
@@ -795,6 +795,272 @@
       "matched_keyword": "NVIDIA NeMo",
       "incident_date": "2026-12-08",
       "ai_hint": false
+    }
+  },
+  {
+    "key": "2e324e0132d8fdfa",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T05:43:14.074Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "42b5eac3b7523e9b",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains",
+    "title": "Cargo thieves are bringing highway hijackings to the inbox",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "Criminal networks are making off with truckloads of steel, coffee and cheese in Europe by emailing cargo owners from addresses that copy those of established hauliers, with a small tweak to the domain, Europol warned. The lookalike emails are one part of a wider change. In a Spotlight report on cargo fraud, the EU’s law enforcement agency describes cargo crime as moving “from the asphalt to cyberspace.” Hijackings and thefts at motorway rest areas still … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T05:43:14.442Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7007220c7cf3d94b",
+    "source_id": "krebs",
+    "origin": "news",
+    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "published_at": "2026-12-09",
+    "publisher": "Krebs on Security",
+    "hint": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T05:43:14.708Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0a8b77e033284313",
+    "source_id": "atlas",
+    "origin": "seed_atlas",
+    "url": "https://atlas.mitre.org/studies/AML.CS0079",
+    "title": "GPUHammer: Rowhammer-Based Bit-Flip Attacks",
+    "published_at": "2026-11-27",
+    "publisher": "MITRE ATLAS",
+    "hint": "University of Toronto researchers demonstrated GPUHammer, a Rowhammer attack that repeatedly accessed GPU memory to induce bit flips in model weights, degrading inference accuracy. The attack ran user-level CUDA code through the normal NVIDIA driver on an RTX A6000 GPU with error-correcting code (ECC) disabled. Researchers used RAPIDS Memory Manager and a custom PyTorch allocator to place weights at vulnerable memory locations. This controlled setup did not establish equivalent placement against an independently configured victim. Researchers evaluated five FP16 image classification models on…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T05:43:18.305Z",
+    "extra": {
+      "classifier_hint": "MITRE ATLAS case study. Type 'Incident' = real-world event (severity 3 or 4 depending on impact); type 'Exercise' = red-team or research demonstration (severity 1). incident_date is given in the note. incident_date: 2016-01-01 (granularity unknown).",
+      "atlas_id": "AML.CS0079",
+      "case_study_type": "Research",
+      "incident_date": "2016-01-01",
+      "additional_sources": [
+        {
+          "url": "https://arxiv.org/html/2507.08166v2",
+          "publisher": "arXiv",
+          "title": "GPUHammer: Rowhammer Attacks on GPU Memories are Practical",
+          "published_at": "2026-11-27"
+        },
+        {
+          "url": "https://github.com/sith-lab/gpuhammer",
+          "publisher": "GitHub",
+          "title": "GPUHammer research artifact",
+          "published_at": "2026-11-27"
+        }
+      ],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "12d99a4df52428e6",
+    "source_id": "atlas",
+    "origin": "seed_atlas",
+    "url": "https://atlas.mitre.org/studies/AML.CS0081",
+    "title": "LeftoverLocals: Reconstructing LLM Responses from Residual GPU Memory",
+    "published_at": "2026-11-27",
+    "publisher": "MITRE ATLAS",
+    "hint": "Trail of Bits researchers demonstrated LeftoverLocals, a vulnerability that exposed data remaining in GPU local memory to another process using the same GPU. A co-resident listener recovered intermediate model data and used it to reconstruct responses from another user's interactive LLM session.[[leftoverlocals]][[cve]] The attack required permission to execute GPU compute code on an affected device, typically without elevated privileges. The demonstration used WizardLM-7B through llama.cpp on an AMD Radeon RX 7900 XT. Researchers modified the victim's matrix-vector multiplication…",
+    "cve_ids": [
+      "CVE-2023-4969"
+    ],
+    "discovered_at": "2026-12-09T05:43:18.305Z",
+    "extra": {
+      "classifier_hint": "MITRE ATLAS case study. Type 'Incident' = real-world event (severity 3 or 4 depending on impact); type 'Exercise' = red-team or research demonstration (severity 1). incident_date is given in the note. incident_date: 2016-01-01 (granularity unknown).",
+      "atlas_id": "AML.CS0081",
+      "case_study_type": "Research",
+      "incident_date": "2016-01-01",
+      "additional_sources": [
+        {
+          "url": "https://blog.trailofbits.com/2024/01/16/leftoverlocals-listening-to-llm-responses-through-leaked-gpu-local-memory",
+          "publisher": "Trail of Bits",
+          "title": "LeftoverLocals: Listening to LLM responses through leaked GPU local memory",
+          "published_at": "2026-11-27"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2023-4969",
+          "publisher": "NVD",
+          "title": "CVE-2023-4969",
+          "published_at": "2026-11-27"
+        }
+      ],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "2bc6e17a8e1d4228",
+    "source_id": "atlas",
+    "origin": "seed_atlas",
+    "url": "https://atlas.mitre.org/studies/AML.CS0083",
+    "title": "VAPOR PANDA Uses ARTEX to Coordinate Parallel Intrusions",
+    "published_at": "2026-11-27",
+    "publisher": "MITRE ATLAS",
+    "hint": "Beginning October 17, 2026, CrowdStrike observed [VAPOR PANDA](/entities/AML.E0046) using [ARTEX](/software/AML.S0038) to coordinate concurrent intrusions against government and private-sector targets. ARTEX is an LLM-driven multi-agent penetration testing framework. VAPOR PANDA operated it primarily with DeepSeek, supplemented by a second subscription-based commercial LLM that CrowdStrike could not identify. Over an 11-day period, CrowdStrike observed activity from a single ARTEX controller directed at organizations in at least 14 countries. The controller intermittently exposed adversary…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T05:43:18.305Z",
+    "extra": {
+      "classifier_hint": "MITRE ATLAS case study. Type 'Incident' = real-world event (severity 3 or 4 depending on impact); type 'Exercise' = red-team or research demonstration (severity 1). incident_date is given in the note. incident_date: 2016-01-01 (granularity unknown).",
+      "atlas_id": "AML.CS0083",
+      "case_study_type": "Incident",
+      "incident_date": "2016-01-01",
+      "additional_sources": [
+        {
+          "url": "https://crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign",
+          "publisher": "CrowdStrike",
+          "title": "VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign - CrowdStrike",
+          "published_at": "2026-11-27"
+        }
+      ],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b54595dc9b1b4bfc",
+    "source_id": "atlas",
+    "origin": "seed_atlas",
+    "url": "https://atlas.mitre.org/studies/AML.CS0077",
+    "title": "Breaking SafetyCore: On-Device Model Extraction and Adversarial Evasion",
+    "published_at": "2026-11-27",
+    "publisher": "MITRE ATLAS",
+    "hint": "[Skyld](/entities/AML.E0028) researchers extracted Google SafetyCore's on-device image classifier and used it to develop adversarial images that caused misclassification. Google SafetyCore is an Android system service that performs on-device detection of sensitive image content. The exercise used a Google Pixel 6 running Android 15 with SafetyCore version 1.0.757930370. In the tested configuration, Google Messages used SafetyCore to identify images containing nudity and apply blurring and warnings. The researchers targeted this filtering behavior by recovering the deployed TensorFlow Lite…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T05:43:18.305Z",
+    "extra": {
+      "classifier_hint": "MITRE ATLAS case study. Type 'Incident' = real-world event (severity 3 or 4 depending on impact); type 'Exercise' = red-team or research demonstration (severity 1). incident_date is given in the note. incident_date: 2016-01-01 (granularity unknown).",
+      "atlas_id": "AML.CS0077",
+      "case_study_type": "Exercise",
+      "incident_date": "2016-01-01",
+      "additional_sources": [
+        {
+          "url": "https://arxiv.org/abs/2509.06371",
+          "publisher": "arXiv",
+          "title": "Breaking SafetyCore: Exploring the Risks of On-Device AI Deployment",
+          "published_at": "2026-11-27"
+        }
+      ],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b1ec8b70c70ca79c",
+    "source_id": "atlas",
+    "origin": "seed_atlas",
+    "url": "https://atlas.mitre.org/studies/AML.CS0082",
+    "title": "Hardware-Trojan Backdoors in Traffic-Sign Recognition",
+    "published_at": "2026-11-27",
+    "publisher": "MITRE ATLAS",
+    "hint": "Researchers demonstrated a hardware trojan that substituted selected model weights inside an FPGA-based AI accelerator, causing traffic sign images with a visual backdoor trigger to be misclassified. The model artifact and software outside the accelerator remained unchanged, concealing the backdoor from checks limited to those components.[[evil-from-within]] The researchers modified the Xilinx Vitis AI accelerator's hardware design and developed a backdoor requiring few weight changes. They loaded replacement values through an FPGA bitstream update. During inference, the malicious logic…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T05:43:18.305Z",
+    "extra": {
+      "classifier_hint": "MITRE ATLAS case study. Type 'Incident' = real-world event (severity 3 or 4 depending on impact); type 'Exercise' = red-team or research demonstration (severity 1). incident_date is given in the note. incident_date: 2016-01-01 (granularity unknown).",
+      "atlas_id": "AML.CS0082",
+      "case_study_type": "Research",
+      "incident_date": "2016-01-01",
+      "additional_sources": [
+        {
+          "url": "https://arxiv.org/abs/2304.08411v3",
+          "publisher": "arXiv",
+          "title": "Evil from Within: Machine Learning Backdoors through Hardware Trojans",
+          "published_at": "2026-11-27"
+        }
+      ],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ca2c46ccbaae7955",
+    "source_id": "atlas",
+    "origin": "seed_atlas",
+    "url": "https://atlas.mitre.org/studies/AML.CS0080",
+    "title": "AI Assistant Response Leakage via Token-Length Side Channel",
+    "published_at": "2026-11-27",
+    "publisher": "MITRE ATLAS",
+    "hint": "Ben-Gurion University researchers demonstrated a token length side-channel attack that reconstructed portions of AI assistant responses from encrypted network traffic. They extracted token length sequences from streamed message sizes and used two finetuned language models to infer the response text. One model reconstructed the opening segment, and the other reconstructed subsequent segments using previously inferred text as context.[[what-was-your-prompt]][[gpt-keylogger]] The attack required visibility into traffic between the user and a service whose streaming behavior exposed token…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T05:43:18.305Z",
+    "extra": {
+      "classifier_hint": "MITRE ATLAS case study. Type 'Incident' = real-world event (severity 3 or 4 depending on impact); type 'Exercise' = red-team or research demonstration (severity 1). incident_date is given in the note. incident_date: 2016-01-01 (granularity unknown).",
+      "atlas_id": "AML.CS0080",
+      "case_study_type": "Exercise",
+      "incident_date": "2016-01-01",
+      "additional_sources": [
+        {
+          "url": "https://usenix.org/conference/usenixsecurity24/presentation/weiss",
+          "publisher": "usenix.org",
+          "title": "What Was Your Prompt? A Remote Keylogging Attack on AI Assistants",
+          "published_at": "2026-11-27"
+        },
+        {
+          "url": "https://github.com/royweiss1/GPT_Keylogger",
+          "publisher": "GitHub",
+          "title": "GPT Keylogger: Official Research Artifact",
+          "published_at": "2026-11-27"
+        }
+      ],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d357f1cc7ee4fb73",
+    "source_id": "atlas",
+    "origin": "seed_atlas",
+    "url": "https://atlas.mitre.org/studies/AML.CS0084",
+    "title": "AI-Driven ARTEX Attack Targeting South Korean Financial Organizations",
+    "published_at": "2026-11-27",
+    "publisher": "MITRE ATLAS",
+    "hint": "An adversary later designated as [TAG-217](/entities/AML.E0047) used [ARTEX](/software/AML.S0038), an open-source, Chinese-language agentic penetration testing tool, alongside [Claude Code](/software/AML.S0022) during a campaign against South Korean financial institutions that resulted in data theft. ARTEX agents autonomously identified and probed peripheral public-facing applications at the target financial institutions. They exploited vulnerabilities including SQL injection and authentication bypass to obtain unauthorized access. TAG-217 used multiple language models across its ARTEX and…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T05:43:18.306Z",
+    "extra": {
+      "classifier_hint": "MITRE ATLAS case study. Type 'Incident' = real-world event (severity 3 or 4 depending on impact); type 'Exercise' = red-team or research demonstration (severity 1). incident_date is given in the note. incident_date: 2016-01-01 (granularity unknown).",
+      "atlas_id": "AML.CS0084",
+      "case_study_type": "Incident",
+      "incident_date": "2016-01-01",
+      "additional_sources": [
+        {
+          "url": "https://crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance",
+          "publisher": "CrowdStrike",
+          "title": "Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance - CrowdStrike",
+          "published_at": "2026-11-27"
+        },
+        {
+          "url": "https://recordedfuture.com/blog/tag-217-artex-south-korean-banks",
+          "publisher": "recordedfuture.com",
+          "title": "TAG-217 Targets South Korean Financial Services with ARTEX - Recorded Future",
+          "published_at": "2026-11-27"
+        },
+        {
+          "url": "https://zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean",
+          "publisher": "zscaler.com",
+          "title": "Threat Actor Abuses Agentic AI Pentesting Framework to Target South Korean Financial Institutions - Zscaler ThreatLabz",
+          "published_at": "2026-11-27"
+        }
+      ],
+      "ai_hint": true
     }
   }
 ]

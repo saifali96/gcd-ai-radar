@@ -115888,9 +115888,15 @@
         "publisher": "NVD",
         "title": "CVE-2026-45829: A pre-authentication, code injection vulnerability in version 1.0.0 or later of the ChromaDB Python project allows an…",
         "published_at": "2026-05-18"
+      },
+      {
+        "url": "https://atlas.mitre.org/studies/AML.CS0078",
+        "publisher": "MITRE ATLAS",
+        "title": "ChromaToast: Pre-Auth RCE via Malicious Model Loading in ChromaDB",
+        "published_at": "2026-11-27"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_ghsa",
@@ -115900,7 +115906,7 @@
       "chromadb"
     ],
     "created_at": "2026-10-18T06:33:31.967Z",
-    "updated_at": "2026-10-18T10:04:21.885Z",
+    "updated_at": "2026-12-09T05:47:39.104Z",
     "lane": "patch",
     "state": "closed",
     "closed_at": "2026-05-18",
@@ -115922,6 +115928,12 @@
         "title": "CVE-2026-45829: A pre-authentication, code injection vulnerability in version 1.0.0 or later of the ChromaDB Python project allows an…",
         "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45829",
         "added_at": "2026-10-18T06:33:31.967Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "ChromaToast: Pre-Auth RCE via Malicious Model Loading in ChromaDB",
+        "source_url": "https://atlas.mitre.org/studies/AML.CS0078",
+        "added_at": "2026-12-09T05:47:39.104Z"
       }
     ],
     "action": "",
