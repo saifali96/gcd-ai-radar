@@ -2100,6 +2100,31 @@
     }
   },
   {
+    "key": "a1bc60ff13b72486",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748",
+    "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
+    "published_at": "2026-12-09",
+    "publisher": "CISA",
+    "hint": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-09: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in…",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-09T20:56:15.173Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-09",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-12",
+      "ransomware": false,
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "ai_hint": false
+    }
+  },
+  {
     "key": "f2e9971cd866c7ff",
     "source_id": "kev",
     "origin": "seed_nvd",
@@ -2171,31 +2196,6 @@
       "ransomware": false,
       "vendor": "F5",
       "product": "BIG-IP APM",
-      "ai_hint": false
-    }
-  },
-  {
-    "key": "a1bc60ff13b72486",
-    "source_id": "kev",
-    "origin": "seed_nvd",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748",
-    "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
-    "published_at": "2026-12-09",
-    "publisher": "CISA",
-    "hint": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-09: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in…",
-    "cve_ids": [
-      "CVE-2026-142748"
-    ],
-    "discovered_at": "2026-12-09T20:56:15.173Z",
-    "extra": {
-      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
-      "kev": true,
-      "incident_date": "2026-12-09",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "due_date": "2026-12-12",
-      "ransomware": false,
-      "vendor": "Microsoft",
-      "product": ".NET Framework",
       "ai_hint": false
     }
   },
