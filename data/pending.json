@@ -1511,21 +1511,6 @@
     }
   },
   {
-    "key": "71c51444667fa767",
-    "source_id": "therecord",
-    "origin": "news",
-    "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
-    "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-    "published_at": "2026-12-09",
-    "publisher": "The Record",
-    "hint": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
-    "cve_ids": [],
-    "discovered_at": "2026-12-09T20:56:10.326Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
     "key": "73e090e83b0cf31f",
     "source_id": "therecord",
     "origin": "news",
@@ -1538,6 +1523,21 @@
     "discovered_at": "2026-12-09T20:56:10.326Z",
     "extra": {
       "ai_hint": true
+    }
+  },
+  {
+    "key": "71c51444667fa767",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+    "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+    "published_at": "2026-12-09",
+    "publisher": "The Record",
+    "hint": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.326Z",
+    "extra": {
+      "ai_hint": false
     }
   },
   {
@@ -2410,6 +2410,300 @@
       "CVE-2026-149106"
     ],
     "discovered_at": "2026-12-09T21:00:23.801Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.7,
+      "kev": false,
+      "matched_keyword": "SGLang",
+      "incident_date": "2026-12-09",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "51877aa35a8004fd",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability",
+    "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+    "published_at": "2026-12-10",
+    "publisher": "SecurityWeek",
+    "hint": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges.",
+    "cve_ids": [
+      "CVE-2026-131530"
+    ],
+    "discovered_at": "2026-12-10T09:35:26.706Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e0d96df1dbe6465b",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks",
+    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+    "published_at": "2026-12-10",
+    "publisher": "BleepingComputer",
+    "hint": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:26.765Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a8629318d56723d4",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:26.765Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "cfd313c4a4a20a37",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:26.765Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9d64297c3331ca3d",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark",
+    "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+    "published_at": "2026-12-10",
+    "publisher": "BleepingComputer",
+    "hint": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:26.765Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "921bc8301b099a2b",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "published_at": "2026-12-10",
+    "publisher": "The Hacker News",
+    "hint": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:26.842Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5023c3acf983c4e7",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "published_at": "2026-12-10",
+    "publisher": "The Hacker News",
+    "hint": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:26.842Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d9556e38583ac45e",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "published_at": "2026-12-10",
+    "publisher": "The Hacker News",
+    "hint": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+    "cve_ids": [
+      "CVE-2026-144435"
+    ],
+    "discovered_at": "2026-12-10T09:35:26.843Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "226662514f447c08",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+    "published_at": "2026-12-10",
+    "publisher": "The Hacker News",
+    "hint": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+    "cve_ids": [
+      "CVE-2026-131530"
+    ],
+    "discovered_at": "2026-12-10T09:35:26.843Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7251263368bfc7eb",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited",
+    "title": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+    "published_at": "2026-12-09",
+    "publisher": "CyberScoop",
+    "hint": "Security firms are sounding the alarm as honeypots light up across the globe and warn that this vulnerability is worth urgent attention.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:27.029Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "35a00f0ced5a2db3",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+    "published_at": "2026-12-09",
+    "publisher": "Dark Reading",
+    "hint": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-10T09:35:27.331Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "607d8797ba453ca9",
+    "source_id": "unit42",
+    "origin": "news",
+    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+    "published_at": "2026-12-09",
+    "publisher": "Unit 42",
+    "hint": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance.",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-10T09:35:29.199Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "6329cbb9aad8b716",
+    "source_id": "talos",
+    "origin": "news",
+    "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
+    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+    "published_at": "2026-12-10",
+    "publisher": "Cisco Talos",
+    "hint": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed “",
+    "cve_ids": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "discovered_at": "2026-12-10T09:35:29.269Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1969382d56812dda",
+    "source_id": "fortinet-psirt",
+    "origin": "news",
+    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+    "title": "Authentication bypass in administrative interface",
+    "published_at": "2026-12-09",
+    "publisher": "Fortinet",
+    "hint": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added file:/tmp/a_auth_keys.bakYou can check it with the command: \"diagnose system filesystem list tmp\" Revised on 2026-12-09 00:00:00",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:30.763Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "6ab77489b873deda",
+    "source_id": "fortinet-psirt",
+    "origin": "news",
+    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+    "title": "Path confusion vulnerability in GUI",
+    "published_at": "2026-12-09",
+    "publisher": "Fortinet",
+    "hint": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-09 00:00:00",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:30.764Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bf9def9fade14178",
+    "source_id": "fortinet-psirt",
+    "origin": "news",
+    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
+    "title": "Weak password recovery mechanism for forgotten password",
+    "published_at": "2026-12-09",
+    "publisher": "Fortinet",
+    "hint": "CVSSv3 Score: 9.1 A Weak Password Recovery Mechanism for Forgotten Password [CWE-640] vulnerability may allow an unauthenticated attacker to gain unauthorized access to user accounts. Revised on 2026-12-09 00:00:00",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:30.764Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2c771a7280adf71c",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://legostormtroopr.substack.com/p/woolworths-and-the-four-billion-dollar",
+    "title": "Woolworths and the Four Billion Dollar Data Breach",
+    "published_at": "2026-12-10",
+    "publisher": "legostormtroopr.substack.com",
+    "hint": "",
+    "cve_ids": [],
+    "discovered_at": "2026-12-10T09:35:32.922Z",
+    "extra": {
+      "hn_id": "50831284",
+      "points": 2,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4ee5e0b04c3839b1",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149140",
+    "title": "CVE-2026-149140: SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the server…",
+    "published_at": "2026-12-09",
+    "publisher": "NVD",
+    "hint": "SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the server by supplying unvalidated multi_item_delimiter_indices when multi-item scoring is enabled. Attackers can send a single prefill-only logprob request to POST /generate or /v1/score with empty or out-of-range delimiter positions, triggering uncaught exceptions that terminate the scheduler and server process tree. CVSS 8.7 HIGH. Published 2026-12-09.",
+    "cve_ids": [
+      "CVE-2026-149140"
+    ],
+    "discovered_at": "2026-12-10T09:39:44.398Z",
     "extra": {
       "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
       "cvss": 8.7,
