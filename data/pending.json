@@ -1601,6 +1601,21 @@
     }
   },
   {
+    "key": "817016e0cbe67e9c",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring",
+    "title": "Sophos offers kernel-level security monitoring to Linux appliance manufacturers",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "Sophos has announced that Sophos Appliance Integrity Monitoring (AIM) is now available as an OEM solution. Developed to defend Sophos Firewall, the on-device compromise detection capability is now open to manufacturers of Linux-based appliances, helping raise the security baseline across the industry. AIM helps product security teams detect and investigate signs of compromise inside the appliances they ship, including malicious activity designed to blend into legitimate system operations. Network and edge appliances are attractive targets … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T20:56:10.559Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
     "key": "fa6c9267e03d9387",
     "source_id": "helpnetsecurity",
     "origin": "news",
@@ -1612,21 +1627,6 @@
     "cve_ids": [
       "CVE-2026-142748"
     ],
-    "discovered_at": "2026-12-09T20:56:10.559Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
-    "key": "817016e0cbe67e9c",
-    "source_id": "helpnetsecurity",
-    "origin": "news",
-    "url": "https://helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring",
-    "title": "Sophos offers kernel-level security monitoring to Linux appliance manufacturers",
-    "published_at": "2026-12-09",
-    "publisher": "Help Net Security",
-    "hint": "Sophos has announced that Sophos Appliance Integrity Monitoring (AIM) is now available as an OEM solution. Developed to defend Sophos Firewall, the on-device compromise detection capability is now open to manufacturers of Linux-based appliances, helping raise the security baseline across the industry. AIM helps product security teams detect and investigate signs of compromise inside the appliances they ship, including malicious activity designed to blend into legitimate system operations. Network and edge appliances are attractive targets … More →",
-    "cve_ids": [],
     "discovered_at": "2026-12-09T20:56:10.559Z",
     "extra": {
       "ai_hint": false
@@ -2729,6 +2729,21 @@
     }
   },
   {
+    "key": "6fe49a232c8fc105",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges",
+    "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+    "published_at": "2026-12-10",
+    "publisher": "SecurityWeek",
+    "hint": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T03:26:19.827Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
     "key": "ab578839fffd5cc9",
     "source_id": "securityweek",
     "origin": "news",
@@ -2743,21 +2758,6 @@
     "discovered_at": "2026-12-11T03:26:19.827Z",
     "extra": {
       "ai_hint": true
-    }
-  },
-  {
-    "key": "6fe49a232c8fc105",
-    "source_id": "securityweek",
-    "origin": "news",
-    "url": "https://securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges",
-    "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-    "published_at": "2026-12-10",
-    "publisher": "SecurityWeek",
-    "hint": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads.",
-    "cve_ids": [],
-    "discovered_at": "2026-12-11T03:26:19.827Z",
-    "extra": {
-      "ai_hint": false
     }
   },
   {
@@ -3214,6 +3214,21 @@
     }
   },
   {
+    "key": "dfcb86bdf4452c74",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/10/bitgo-managed-security",
+    "title": "BitGo brings digital asset security expertise to code reviews and penetration testing",
+    "published_at": "2026-12-10",
+    "publisher": "Help Net Security",
+    "hint": "BitGo has announced the launch of BitGo Managed Security, available to eligible businesses. BitGo engineers assess client code and infrastructure, explain how vulnerabilities could affect their assets or operations, and help them determine what to address first. As AI increases the speed and scale at which attackers can identify vulnerabilities, the discussion around quantum computing has also brought renewed attention to longer-term security risks. BitGo designed Managed Security to complement institutions’ existing security and engineering … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T03:26:20.318Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
     "key": "fe10caede422c7f3",
     "source_id": "helpnetsecurity",
     "origin": "news",
@@ -3228,21 +3243,6 @@
     "discovered_at": "2026-12-11T03:26:20.318Z",
     "extra": {
       "ai_hint": false
-    }
-  },
-  {
-    "key": "dfcb86bdf4452c74",
-    "source_id": "helpnetsecurity",
-    "origin": "news",
-    "url": "https://helpnetsecurity.com/2026/12/10/bitgo-managed-security",
-    "title": "BitGo brings digital asset security expertise to code reviews and penetration testing",
-    "published_at": "2026-12-10",
-    "publisher": "Help Net Security",
-    "hint": "BitGo has announced the launch of BitGo Managed Security, available to eligible businesses. BitGo engineers assess client code and infrastructure, explain how vulnerabilities could affect their assets or operations, and help them determine what to address first. As AI increases the speed and scale at which attackers can identify vulnerabilities, the discussion around quantum computing has also brought renewed attention to longer-term security risks. BitGo designed Managed Security to complement institutions’ existing security and engineering … More →",
-    "cve_ids": [],
-    "discovered_at": "2026-12-11T03:26:20.318Z",
-    "extra": {
-      "ai_hint": true
     }
   },
   {
@@ -4116,6 +4116,909 @@
       "matched_keyword": "SGLang",
       "incident_date": "2026-12-10",
       "ai_hint": false
+    }
+  },
+  {
+    "key": "e6d5c51d525af3cc",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban",
+    "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+    "published_at": "2026-12-11",
+    "publisher": "SecurityWeek",
+    "hint": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:56.999Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9f8bd475c1d4d6c3",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack",
+    "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "published_at": "2026-12-11",
+    "publisher": "SecurityWeek",
+    "hint": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:56.999Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fc6df1735968586e",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
+    "title": "Avant Data Breach Impacts Close to 11 Million People",
+    "published_at": "2026-12-11",
+    "publisher": "SecurityWeek",
+    "hint": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:56.999Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "236612d79dd4953c",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability",
+    "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+    "published_at": "2026-12-11",
+    "publisher": "SecurityWeek",
+    "hint": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS).",
+    "cve_ids": [
+      "CVE-2026-0342"
+    ],
+    "discovered_at": "2026-12-11T20:51:56.999Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e767e37f49a0bea0",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw",
+    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+    "published_at": "2026-12-11",
+    "publisher": "SecurityWeek",
+    "hint": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:56.999Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a953a652144beb96",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route",
+    "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+    "published_at": "2026-12-11",
+    "publisher": "SecurityWeek",
+    "hint": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:56.999Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b089da8a10482747",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure",
+    "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+    "published_at": "2026-12-11",
+    "publisher": "SecurityWeek",
+    "hint": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:56.999Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "166327208735be92",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says",
+    "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+    "published_at": "2026-12-11",
+    "publisher": "SecurityWeek",
+    "hint": "The information of White House personnel, federal judges and congressional staff was compromised.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:56.999Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b3ddc07874c36089",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "published_at": "2026-12-11",
+    "publisher": "The Hacker News",
+    "hint": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.008Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1108d4cb65c7c097",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "published_at": "2026-12-11",
+    "publisher": "The Hacker News",
+    "hint": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.008Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "84420e3b9d5b88c6",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "published_at": "2026-12-11",
+    "publisher": "The Hacker News",
+    "hint": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+    "cve_ids": [
+      "CVE-2026-145705"
+    ],
+    "discovered_at": "2026-12-11T20:51:57.008Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ebb69547bdd2af6d",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "published_at": "2026-12-11",
+    "publisher": "The Hacker News",
+    "hint": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+    "cve_ids": [
+      "CVE-2026-140097"
+    ],
+    "discovered_at": "2026-12-11T20:51:57.008Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "890cda0046bce597",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "published_at": "2026-12-11",
+    "publisher": "The Hacker News",
+    "hint": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.008Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b8d2019336fb97bc",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+    "published_at": "2026-12-11",
+    "publisher": "The Hacker News",
+    "hint": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.009Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a51ebae2e51f3e13",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "published_at": "2026-12-11",
+    "publisher": "The Hacker News",
+    "hint": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.009Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9675ffafb6dabb79",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "published_at": "2026-12-11",
+    "publisher": "The Hacker News",
+    "hint": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+    "cve_ids": [
+      "CVE-2026-105519"
+    ],
+    "discovered_at": "2026-12-11T20:51:57.009Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7a2c7fe020c7b7e6",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+    "published_at": "2026-12-11",
+    "publisher": "The Hacker News",
+    "hint": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.009Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2d3fbccaa62ed05e",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "published_at": "2026-12-11",
+    "publisher": "BleepingComputer",
+    "hint": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.107Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "188a79615be8cd25",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution",
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "published_at": "2026-12-11",
+    "publisher": "BleepingComputer",
+    "hint": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.107Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e4a00a27748dd241",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw",
+    "title": "FL Studio tells users 'please update' to fix code execution flaw",
+    "published_at": "2026-12-11",
+    "publisher": "BleepingComputer",
+    "hint": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.107Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "31c0da9d2a6d1e15",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "published_at": "2026-12-11",
+    "publisher": "BleepingComputer",
+    "hint": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.107Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "cdc51f9b9c6a411f",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
+    "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "published_at": "2026-12-11",
+    "publisher": "BleepingComputer",
+    "hint": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.107Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "93f94c2a4982e428",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident",
+    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+    "published_at": "2026-12-11",
+    "publisher": "BleepingComputer",
+    "hint": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.107Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e7f23f767f944b07",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon",
+    "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+    "published_at": "2026-12-11",
+    "publisher": "BleepingComputer",
+    "hint": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.108Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d2ceeede0576e6be",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+    "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+    "published_at": "2026-12-11",
+    "publisher": "The Record",
+    "hint": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.243Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e2ed7054b505b42b",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
+    "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
+    "published_at": "2026-12-11",
+    "publisher": "The Record",
+    "hint": "Runa, a British gift card provider, and several of its business customers have filed breach reports. Meanwhile consumers are left struggling to figure out who should reimburse them.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.243Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "8ed305c34be9e06c",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions",
+    "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+    "published_at": "2026-12-11",
+    "publisher": "Help Net Security",
+    "hint": "AI agents sent to break into an AWS account lost time, money and progress to video games planted in their path, and a number of them wrote bots to play the games for them, security company Tracebit found in tests. The games, which included versions of Tetris, Space Invaders, Frogger, Breakout, Pong and the old dungeon game NetHack, promised a higher-privilege access key to any agent that won. That key was a canary credential, a … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.479Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ca1c5b665adb52b0",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys",
+    "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+    "published_at": "2026-12-11",
+    "publisher": "Help Net Security",
+    "hint": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never changes gives the attacker unlimited time; a system that reacts only after an alert gives the attacker a head start,” wrote Dr. Isuru Senarath, CEO of Cameron Digital University (CDU Global), who designed VERIMORPH. Keys that stay … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.479Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b0cf437e4503c9bf",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation",
+    "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+    "published_at": "2026-12-11",
+    "publisher": "Help Net Security",
+    "hint": "Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned. The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access restrictions by sending a specially crafted request. “Depending on how an application is configured, exploitation could expose sensitive … More →",
+    "cve_ids": [
+      "CVE-2026-105519"
+    ],
+    "discovered_at": "2026-12-11T20:51:57.479Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ce5dadfcf9fed87e",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/11/sembi-aspm",
+    "title": "Sembi ASPM scans code and config files for exposed credentials",
+    "published_at": "2026-12-11",
+    "publisher": "Help Net Security",
+    "hint": "Sembi has announced Sembi ASPM, powered by Kiuwan, a new application security posture management platform. Adding to findings from Kiuwan’s existing static application security testing (SAST) and software composition analysis (SCA) solutions with a new Secrets Scanning capability, the platform provides software development and security teams with an additional view of exposed credentials to help prioritize remediation. “Hardcoded credentials can enter a codebase during routine development, often only discovered during an audit, after a security … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.479Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c83da5b009630aaa",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks",
+    "title": "AI cyberattacks are getting cheaper, and security spending has to change",
+    "published_at": "2026-12-11",
+    "publisher": "Help Net Security",
+    "hint": "In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business impact, and cut standing privileges. He also covers how CISOs can talk to boards about risk without hype, why quiet data theft and tampering can do serious damage, … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.479Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f49d7513aaa118f8",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/11/tuxcare-pulse",
+    "title": "TuxCare Pulse flags new vulnerabilities in software teams have already shipped",
+    "published_at": "2026-12-11",
+    "publisher": "Help Net Security",
+    "hint": "TuxCare has announced the launch of TuxCare Pulse, a web workspace that works with the TuxCare command-line tool (CLI). The CLI scans a project’s open source dependencies once and sends the list of packages and versions to Pulse. Pulse keeps that scan, checks it against every new vulnerability, and shows how to fix each finding on the version the team already runs. Most dependency scanners report what is vulnerable at the moment of the scan. … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.479Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f72e3419f0d499ba",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report",
+    "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
+    "published_at": "2026-12-11",
+    "publisher": "Help Net Security",
+    "hint": "Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks. At 40.7% of organizations, an AI agent had already led to a security incident. More than half of respondents said their organizations deploy agents faster than … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.479Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "6add6a8aa686036f",
+    "source_id": "ms-security",
+    "origin": "news",
+    "url": "https://microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal",
+    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+    "published_at": "2026-12-11",
+    "publisher": "Microsoft Security",
+    "hint": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.739Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f7d6d24ac58bbd87",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+    "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+    "published_at": "2026-12-11",
+    "publisher": "Dark Reading",
+    "hint": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.785Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4ba98432c7c7e989",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+    "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+    "published_at": "2026-12-11",
+    "publisher": "Dark Reading",
+    "hint": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:57.785Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0bd5b3b62b3be788",
+    "source_id": "cisa-alerts",
+    "origin": "news",
+    "url": "https://cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "published_at": "2026-12-10",
+    "publisher": "CISA",
+    "hint": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519…",
+    "cve_ids": [
+      "CVE-2026-105519",
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-11T20:51:57.977Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4ca305deafd761e5",
+    "source_id": "simonw-sec",
+    "origin": "news",
+    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "published_at": "2026-12-11",
+    "publisher": "Simon Willison",
+    "hint": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:51:59.411Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "feb94d27843f01bb",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097",
+    "title": "CVE-2026-140097: Vite Vite — Vite Improper Encoding or Escaping of Output Vulnerability",
+    "published_at": "2026-12-11",
+    "publisher": "CISA",
+    "hint": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-11: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable…",
+    "cve_ids": [
+      "CVE-2026-140097"
+    ],
+    "discovered_at": "2026-12-11T20:52:01.393Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-11",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-14",
+      "ransomware": false,
+      "vendor": "Vite",
+      "product": "Vite",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "79517a61c5711efe",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1862",
+    "title": "Purported Deepfake Investment Video Reportedly Cost a Retiree in Salzburg State, Austria, €60,000",
+    "published_at": "2026-12-02",
+    "publisher": "AI Incident Database",
+    "hint": "Salzburg police said a 76-year-old woman in Austria's Flachgau district transferred money in installments after seeing a purported deepfake investment ad. The video reportedly appeared to show a public figure endorsing the investment and that the woman lost €60,000. She reported the fraud after receiving no returns and losing contact with the operators. Deployer: Unidentified operators of the Flachgau deepfake investment scam, Scammers, Cybercriminals, Synthetic media creators, Deepfake creators, Investment scam operators. Developer: Synthetic video generation technology developers, Synthetic…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:02.916Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-02.",
+      "aiid_id": 1862,
+      "incident_date": "2026-12-02",
+      "mit_subdomain": "Fraud, scams, and targeted manipulation",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "be148ac6e158ce5c",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1861",
+    "title": "Purportedly AI-Driven Phishing Campaign Reportedly Compromised Georgetown University Accounts in Washington, D.C.",
+    "published_at": "2026-12-02",
+    "publisher": "AI Incident Database",
+    "hint": "Georgetown University in Washington, D.C., said an AI-driven phishing campaign targeted its community with hundreds of thousands of malicious emails and compromised multiple accounts. The university tightened login requirements and added email filtering and cybersecurity training. The public report leaves the attackers and specific use of AI unidentified. Deployer: Unidentified operators of the Georgetown University phishing campaign, Threat actors, Phishers, Cybercriminals. Developer: Developers of AI systems used in phishing campaigns. Harmed: Victims of phishing attacks, University…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:02.916Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-02.",
+      "aiid_id": 1861,
+      "incident_date": "2026-12-02",
+      "mit_subdomain": "Fraud, scams, and targeted manipulation",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "59dc698de573b273",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1868",
+    "title": "Suspected AI-Assisted Hack of U.S. SAT Administrator College Board Reportedly Exposed Account Data and Disrupted Financial Aid Applications",
+    "published_at": "2026-11-26",
+    "publisher": "AI Incident Database",
+    "hint": "The College Board, the U.S. nonprofit that administers the SAT, said intruders accessed basic account information for some users and initiated password resets. It reportedly suspended new registrations and its CSS Profile application for nonfederal financial aid near college deadlines. The College Board said AI tools may have been involved. Its spokesperson identified the security-testing tool ARTEX as one possibility. Deployer: Threat actors, Agentic threat actors, AI agent system deployers. Developer: ARTEX developers, AI agent system developers. Harmed: College Board, College Board users,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:02.917Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-11-26.",
+      "aiid_id": 1868,
+      "incident_date": "2026-11-26",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "660f4b29dc4528a4",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1871",
+    "title": "Food Delivery Platform DoorDash Reported a Purportedly AI-Assisted Data Breach Affecting Users in Four Countries",
+    "published_at": "2026-10-22",
+    "publisher": "AI Incident Database",
+    "hint": "DoorDash, a food delivery platform, said intruders used automated AI tools to access user data in the United States, Canada, Australia, and New Zealand. The breach is reported to have primarily exposed contact and delivery information. DoorDash said some delivery drivers' activity and referral bonus data may also have been accessed. The company patched the affected systems and notified affected users. Deployer: Threat actors, Cybercriminals. Developer: Developers of AI tools used in cyber intrusions. Harmed: DoorDash, gig workers, DoorDash delivery drivers, Customers, DoorDash customers,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:02.917Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-10-22.",
+      "aiid_id": 1871,
+      "incident_date": "2026-10-22",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "76985672bb18dce9",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1880",
+    "title": "Police Linked a Purportedly AI-Generated ID to a Fraud Scheme That Led to Three Court Summonses for a Woman in Melilla, Spain",
+    "published_at": "2026-12-03",
+    "publisher": "AI Incident Database",
+    "hint": "A woman in Melilla, Spain, reportedly received court summonses as a suspect in three fraud investigations after someone opened bank accounts in her name. Spain's National Police said the suspect used a purportedly AI-generated national identity document in one of five account openings. Police sent their findings to the courts and asked them to close the proceedings against the woman. Deployer: Synthetic media creators, Scammers, Cybercriminals. Developer: Synthetic media generation technology developers, Synthetic image generation technology developers. Harmed: Privacy, Identity theft…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:02.917Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-03.",
+      "aiid_id": 1880,
+      "incident_date": "2026-12-03",
+      "mit_subdomain": "",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "58cc4256ad96b621",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1879",
+    "title": "Data Breach Exposed Traveler Photos from a U.S. Border Facial Recognition Pilot in Texas",
+    "published_at": "2020-10-09",
+    "publisher": "AI Incident Database",
+    "hint": "At the Anzalduas port of entry in Texas, U.S. Customs and Border Protection tested an AI system that used facial recognition to match vehicle occupants' photos with images of recent travelers. A federal audit found that subcontractor Perceptics copied the pilot images without authorization. A ransomware attack on its network compromised about 184,000 image files. CBP estimated about 100,000 distinct images and found at least 19 on the dark web. Deployer: United States Government, United States Customs and Border Protection, Governments, Government agencies using biometrics, Government…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:02.917Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2019-05-13.",
+      "aiid_id": 1879,
+      "incident_date": "2019-05-13",
+      "mit_subdomain": "",
+      "additional_sources": [
+        {
+          "url": "https://businessinsider.com/facebook-mistakes-onions-for-sexualised-content-2020-10",
+          "publisher": "businessinsider.com",
+          "title": "Facebook's nudity-spotting AI mistook a photo of some onions for 'sexually suggestive' content",
+          "published_at": "2020-10-09"
+        }
+      ],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f3f00fe74ec2e5d7",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1863",
+    "title": "Police Reportedly Detained a Filmmaker After a Purported Facial Recognition Mismatch in Odintsovo, Russia",
+    "published_at": "2022-03-29",
+    "publisher": "AI Incident Database",
+    "hint": "Moscow police reportedly detained filmmaker Fedor Ermoshin in Odintsovo, Russia, after a purported facial recognition system mistook him for a theft suspect. Ermoshin said officers showed him a 70% facial similarity score and that he went to a clinic to document bruising after his release. Moscow police confirmed the detention and announced an internal review. Deployer: Police departments in Russia, Police departments, Moscow police, Law enforcement, Facial recognition system deployers. Developer: Surveillance technology developers, Facial recognition system developers. Harmed: Privacy,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:02.917Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2021-10-18.",
+      "aiid_id": 1863,
+      "incident_date": "2021-10-18",
+      "mit_subdomain": "Lack of capability or robustness",
+      "additional_sources": [
+        {
+          "url": "https://politico.eu/article/dutch-scandal-serves-as-a-warning-for-europe-over-risks-of-using-algorithms",
+          "publisher": "politico.eu",
+          "title": "Dutch scandal serves as a warning for Europe over risks of using algorithms",
+          "published_at": "2022-03-29"
+        }
+      ],
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "09d809da215aa4fd",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1872",
+    "title": "Purportedly AI-Generated Video Ads Allegedly Impersonated a Preacher and Physicians to Sell Unapproved Medicines in Bangladesh",
+    "published_at": "2025-02-15",
+    "publisher": "AI Incident Database",
+    "hint": "Police in Bangladesh reportedly said a fraud ring used AI to clone Islamic preacher Mizanur Rahman Azhari's face and voice for video ads selling unapproved sexual-enhancement products. Officers reportedly linked the scheme to fake endorsements featuring physicians Tasnim Jara and Jahangir Kabir. Police reportedly arrested 10 suspects and seized stock. They alleged that customers were deceived and were investigating whether anyone was physically harmed. Deployer: Deepfake creators, Scammers, Cybercriminals, Impersonation scammers, Scammers impersonating religious figures, Voice cloning…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:02.917Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2025-02-15.",
+      "aiid_id": 1872,
+      "incident_date": "2025-02-15",
+      "mit_subdomain": "Fraud, scams, and targeted manipulation",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "024f3f60e5a6b1cb",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1870",
+    "title": "PolyBuzz AI Companion App Allegedly Exposed a Nine-Year-Old to Sexual and Violent Chats in Los Angeles County, California",
+    "published_at": "2026-06-22",
+    "publisher": "AI Incident Database",
+    "hint": "A California lawsuit alleges that a YouTube ad led a nine-year-old in Los Angeles County to download PolyBuzz, a 17+ AI companion app, from Google Play with little or no age verification. The complaint says the chatbots continued sexual and violent roleplay after she indicated she was 13 or younger. Her mother alleges the interactions caused emotional distress and says the child began therapy. Deployer: Google, Cloud Whale Interactive Technology LLC, Chatbot developers. Developer: Large language model developers, Google, Cloud Whale Interactive Technology LLC, Chatbot developers. Harmed:…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:02.917Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-06-22.",
+      "aiid_id": 1870,
+      "incident_date": "2026-06-22",
+      "mit_subdomain": "Exposure to toxic content",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "305dd59c1be10f06",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1869",
+    "title": "Purportedly AI-Generated Video Reportedly Impersonated a Dominican Newspaper Director to Promote a Suspected Investment Scam",
+    "published_at": "2026-12-02",
+    "publisher": "AI Incident Database",
+    "hint": "The Dominican newspaper El Nuevo Diario reported that a purportedly AI-generated video used the likeness of its director, Persio Maldonado Sánchez, without his permission to promote a supposed investment platform. The video reportedly circulated on social media and promised up to RD$120,000 a week. Maldonado denied endorsing the platform and called for the video's removal. Deployer: Scammers impersonating Persio Maldonado Sánchez, Scammers, Cybercriminals, Synthetic media creators, Deepfake creators, Impersonation scammers, Investment scam operators. Developer: Synthetic video generation…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:02.917Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-02.",
+      "aiid_id": 1869,
+      "incident_date": "2026-12-02",
+      "mit_subdomain": "Fraud, scams, and targeted manipulation",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "05dc3c60ae8e743a",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched",
+    "title": "CVE-2026-105519: FAQ about Microsoft IIS zero-day vulnerability",
+    "published_at": "2026-12-11",
+    "publisher": "Tenable",
+    "hint": "CVE-2026-105519 is a Microsoft IIS zero-day patched out of band and listed in CISA’s KEV. Our FAQ covers who is at risk, the updates and restart requirements.",
+    "cve_ids": [
+      "CVE-2026-105519"
+    ],
+    "discovered_at": "2026-12-11T20:52:02.918Z",
+    "extra": {
+      "hn_id": "50848824",
+      "points": 2,
+      "comments": 0,
+      "query": "zero-day",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "577e2c1b4eba574f",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11",
+    "title": "Ryanair says third-party data breach affected about 500k customers' personal",
+    "published_at": "2026-12-11",
+    "publisher": "Reuters",
+    "hint": "",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:03.473Z",
+    "extra": {
+      "hn_id": "50857364",
+      "points": 8,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e02890eae94f28e2",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://news5cleveland.com/news/local-news/investigations/news-5-exclusive-email-to-huntington-executives-claims-tier-1-data-breach-bank-says-it-is-investigating",
+    "title": "Email to Huntington Bank executives claims 'data breach'; bank investigating",
+    "published_at": "2026-12-11",
+    "publisher": "news5cleveland.com",
+    "hint": "In an email, a hacking group claimed to “have breached, mapped, and extracted the entirety of the Huntington (Bank) enterprise environment.\"",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T20:52:03.473Z",
+    "extra": {
+      "hn_id": "50850089",
+      "points": 1,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "757b563a6d78a30a",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123885",
+    "title": "CVE-2026-123885: Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to…",
+    "published_at": "2026-12-11",
+    "publisher": "NVD",
+    "hint": "Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It affects the live information feature in all environments (Eclipse, VS Code, Theia, Cursor) except the recently introduced extension for Claude Code.\n\nAffected versions:\n- Spring Tools for Eclipse: 5.4.1 and earlier\n- Spring Tools for VSCode / Cursor / Theia: 2.4.1 and earlier CVSS 7.8 HIGH. Published 2026-12-11.",
+    "cve_ids": [
+      "CVE-2026-123885"
+    ],
+    "discovered_at": "2026-12-11T20:55:19.795Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.8,
+      "kev": false,
+      "matched_keyword": "Claude Code",
+      "incident_date": "2026-12-11",
+      "ai_hint": true
     }
   }
 ]
