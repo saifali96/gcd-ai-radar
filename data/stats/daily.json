@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T03:31:12.493Z",
+ "fetched_at": "2026-12-12T11:10:04.519Z",
  "source": {"name":"NVD","url":"https://nvd.nist.gov/developers/vulnerabilities","license":"NIST data, public domain. This product uses data from the NVD API but is not endorsed or certified by the NVD."},
  "days": {
   "2026-10-15": {"cves":546,"critical":48},
@@ -57,7 +57,8 @@
   "2026-12-06": {"cves":188,"critical":16},
   "2026-12-07": {"cves":827,"critical":45},
   "2026-12-08": {"cves":2436,"critical":150},
-  "2026-12-09": {"cves":1398,"critical":160},
-  "2026-12-10": {"cves":852,"critical":69}
+  "2026-12-09": {"cves":1397,"critical":160},
+  "2026-12-10": {"cves":852,"critical":70},
+  "2026-12-11": {"cves":444,"critical":54}
  }
 }
