@@ -5285,5 +5285,39 @@
       "incident_date": "2026-12-12",
       "ai_hint": false
     }
+  },
+  {
+    "key": "56a924eb7a65c88e",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "published_at": "2026-12-13",
+    "publisher": "The Hacker News",
+    "hint": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+    "cve_ids": [],
+    "discovered_at": "2026-12-13T17:39:27.698Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1366582e447eead7",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://ibtimes.sg/samsung-electronics-hit-by-major-data-breach-hackers-leak-10gb-internal-documents-97445",
+    "title": "Samsung Electronics Major Data Breach: Hackers Leak 10GB of Internal Documents",
+    "published_at": "2026-12-13",
+    "publisher": "ibtimes.sg",
+    "hint": "Samsung Electronics is investigating a major data breach after hackers reportedly accessed its cloud environment and leaked more than 10GB of internal documents.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-13T17:39:34.927Z",
+    "extra": {
+      "hn_id": "50874028",
+      "points": 5,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
   }
 ]

@@ -4,180 +4,180 @@
    "last_success_at": "2026-12-11T20:52:02.917Z"
   },
   "anthropic": {
-   "last_success_at": "2026-12-12T11:05:06.653Z"
+   "last_success_at": "2026-12-13T17:39:28.853Z"
   },
   "arxiv-cscr": {
-   "last_success_at": "2026-12-12T11:05:08.373Z",
-   "etag": "78cd65106024a8925d68a803cb5b93a4349db35bc85385edab58917892324f24"
+   "last_success_at": "2026-12-13T17:39:31.727Z",
+   "etag": "33bc5764d29b849ea43eaf57d19f088055b3827eeb17a3ed21363ee2830a2d93"
   },
   "atlas": {
    "last_success_at": "2026-12-09T05:43:18.306Z"
   },
   "bleepingcomputer": {
-   "last_success_at": "2026-12-13T02:53:59.025Z",
-   "etag": "30e6f825722a36f38fd1c04bd3351a7f",
-   "last_modified": "Sun, 13 Dec 2026 02:49:25 GMT"
+   "last_success_at": "2026-12-13T17:39:27.710Z",
+   "etag": "f0b218847d8226b90107a573ced3aadf",
+   "last_modified": "Sun, 13 Dec 2026 17:35:02 GMT"
   },
   "cert-eu": {
-   "last_success_at": "2026-12-12T11:05:09.467Z"
+   "last_success_at": "2026-12-13T17:39:30.681Z"
   },
   "checkmarx-zero": {
-   "last_success_at": "2026-12-13T02:54:02.198Z",
-   "etag": "\"104d1d9cff087782428baa8e8182806f\"",
-   "last_modified": "Thu, 10 Dec 2026 16:10:22 GMT"
+   "last_success_at": "2026-12-13T17:39:31.677Z",
+   "etag": "\"20c2fbd92a61b8a3979d0299c869676d\"",
+   "last_modified": "Sun, 13 Dec 2026 12:38:18 GMT"
   },
   "cisa-alerts": {
-   "last_success_at": "2026-12-13T02:53:59.898Z"
+   "last_success_at": "2026-12-13T17:39:29.921Z"
   },
   "cisco-psirt": {
-   "last_success_at": "2026-12-13T02:54:00.124Z"
+   "last_success_at": "2026-12-13T17:39:30.489Z"
   },
   "cyberscoop": {
-   "last_success_at": "2026-12-13T02:53:59.209Z",
+   "last_success_at": "2026-12-13T17:39:28.193Z",
    "etag": "W/\"f0296c2d04d2babeb0fee99945b01146\"",
    "last_modified": "Fri, 11 Dec 2026 22:10:19 GMT"
   },
   "darkreading": {
-   "last_success_at": "2026-12-13T02:53:59.417Z",
-   "last_modified": "Sun, 13 Dec 2026 02:53:59 GMT"
+   "last_success_at": "2026-12-13T17:39:28.137Z",
+   "last_modified": "Sun, 13 Dec 2026 17:39:28 GMT"
   },
   "deepmind": {
-   "last_success_at": "2026-12-13T02:53:59.615Z",
-   "etag": "\"FbyhtA\""
+   "last_success_at": "2026-12-13T17:39:28.601Z",
+   "etag": "\"CBNhlQ\""
   },
   "embracethered": {
-   "last_success_at": "2026-12-13T02:54:00.719Z",
+   "last_success_at": "2026-12-13T17:39:30.937Z",
    "etag": "W/\"6acec2fd-4c1cd\"",
    "last_modified": "Tue, 13 Oct 2026 23:47:09 GMT"
   },
   "fortinet-psirt": {
-   "last_success_at": "2026-12-13T02:54:01.129Z",
-   "etag": "\"6b1e06b6-c281\"",
-   "last_modified": "Sun, 13 Dec 2026 02:45:10 GMT"
+   "last_success_at": "2026-12-13T17:39:31.714Z",
+   "etag": "\"6b1ed622-c281\"",
+   "last_modified": "Sun, 13 Dec 2026 17:30:10 GMT"
   },
   "gdelt": {
    "last_success_at": "2026-12-13T09:26:27.019Z"
   },
   "ghsa": {
-   "last_success_at": "2026-12-13T02:54:02.956Z"
+   "last_success_at": "2026-12-13T17:39:32.532Z"
   },
   "google-security": {
-   "last_success_at": "2026-12-13T02:53:59.617Z",
+   "last_success_at": "2026-12-13T17:39:29.444Z",
    "etag": "W/\"a7e9faa9c6ff8357616191d06dfed82015988806c6f8ee0b5125922cca706e21\"",
    "last_modified": "Wed, 09 Dec 2026 21:46:25 GMT"
   },
   "gtig": {
-   "last_success_at": "2026-12-13T02:54:01.742Z"
+   "last_success_at": "2026-12-13T17:39:30.080Z"
   },
   "helpnetsecurity": {
-   "last_success_at": "2026-12-13T02:53:59.360Z",
-   "last_modified": "Sat, 12 Dec 2026 05:46:50 GMT"
+   "last_success_at": "2026-12-13T17:39:28.243Z",
+   "last_modified": "Sun, 13 Dec 2026 10:12:54 GMT"
   },
   "hibp": {
-   "last_success_at": "2026-12-13T02:54:02.881Z"
+   "last_success_at": "2026-12-13T17:39:32.077Z"
   },
   "hiddenlayer": {
-   "last_success_at": "2026-12-12T11:05:08.293Z"
+   "last_success_at": "2026-12-13T17:39:31.644Z"
   },
   "hn": {
-   "last_success_at": "2026-12-13T02:54:05.742Z"
+   "last_success_at": "2026-12-13T17:39:35.320Z"
   },
   "kev": {
-   "last_success_at": "2026-12-13T02:54:02.240Z",
+   "last_success_at": "2026-12-13T17:39:31.775Z",
    "last_modified": "Fri, 11 Dec 2026 20:18:40 GMT"
   },
   "krebs": {
-   "last_success_at": "2026-12-13T02:53:58.904Z",
-   "last_modified": "Sat, 12 Dec 2026 10:56:29 GMT"
+   "last_success_at": "2026-12-13T17:39:28.077Z",
+   "last_modified": "Sun, 13 Dec 2026 17:27:13 GMT"
   },
   "meta-eng": {
-   "last_success_at": "2026-12-13T02:53:59.791Z",
+   "last_success_at": "2026-12-13T17:39:29.893Z",
    "etag": "W/\"08fab5b34fab789baadf61aa3852c392\"",
    "last_modified": "Fri, 11 Dec 2026 18:38:23 GMT"
   },
   "ms-ai": {
-   "last_success_at": "2026-12-13T02:53:59.822Z",
+   "last_success_at": "2026-12-13T17:39:29.139Z",
    "etag": "\"beac5b26697223db138d00af7645f49a-gzip\"",
    "last_modified": "Sat, 12 Dec 2026 03:20:28 GMT"
   },
   "ms-security": {
-   "last_success_at": "2026-12-13T02:53:59.703Z",
+   "last_success_at": "2026-12-13T17:39:28.887Z",
    "etag": "\"beac5b26697223db138d00af7645f49a-gzip\"",
    "last_modified": "Sat, 12 Dec 2026 03:20:28 GMT"
   },
   "ms-threat-intel": {
-   "last_success_at": "2026-12-13T02:53:59.701Z",
+   "last_success_at": "2026-12-13T17:39:28.916Z",
    "etag": "\"beac5b26697223db138d00af7645f49a-gzip\"",
    "last_modified": "Sat, 12 Dec 2026 03:20:28 GMT"
   },
   "msrc-sug": {
-   "last_success_at": "2026-12-12T11:05:06.161Z",
-   "etag": "\"0x8DF57C81AA3DEC5\"",
-   "last_modified": "Fri, 11 Dec 2026 20:48:26 GMT"
+   "last_success_at": "2026-12-13T17:39:29.869Z",
+   "etag": "\"0x8DF5873ACF58A85\"",
+   "last_modified": "Sat, 12 Dec 2026 17:16:35 GMT"
   },
   "ncsc-uk": {
-   "last_success_at": "2026-12-12T11:05:06.723Z",
+   "last_success_at": "2026-12-13T17:39:30.122Z",
    "etag": "W/\"1797004162\"",
    "last_modified": "Fri, 11 Dec 2026 15:49:22 GMT"
   },
   "nvd": {
-   "last_success_at": "2026-12-13T02:59:52.206Z"
+   "last_success_at": "2026-12-13T17:43:45.378Z"
   },
   "openai": {
-   "last_success_at": "2026-12-13T02:53:59.527Z"
+   "last_success_at": "2026-12-13T17:39:28.384Z"
   },
   "owasp-genai": {
-   "last_success_at": "2026-12-13T02:54:01.419Z",
+   "last_success_at": "2026-12-13T17:39:31.285Z",
    "etag": "W/\"96a81f19f741cf33c9e37fee0060ab62\"",
    "last_modified": "Fri, 11 Dec 2026 08:44:29 GMT"
   },
   "paloalto-psirt": {
-   "last_success_at": "2026-12-13T02:54:00.027Z",
-   "etag": "W/\"2139-eeHcGBVCazWSyXAQKBjwSvM37RU\""
+   "last_success_at": "2026-12-13T17:39:30.317Z",
+   "etag": "W/\"214b-mQaqqocBvVl+rspX6Q5jJSVJYds\""
   },
   "securityweek": {
-   "last_success_at": "2026-12-13T02:53:58.853Z",
+   "last_success_at": "2026-12-13T17:39:27.608Z",
    "etag": "\"16b5cce560a745d9a09f8319ef826750\"",
    "last_modified": "Sat, 12 Dec 2026 10:08:59 GMT"
   },
   "simonw-pi": {
-   "last_success_at": "2026-12-13T02:54:00.239Z",
+   "last_success_at": "2026-12-13T17:39:30.795Z",
    "last_modified": "Sun, 29 Nov 2026 23:58:09 GMT"
   },
   "simonw-sec": {
-   "last_success_at": "2026-12-13T02:54:00.540Z",
+   "last_success_at": "2026-12-13T17:39:30.988Z",
    "last_modified": "Fri, 11 Dec 2026 08:30:19 GMT"
   },
   "straiker": {
-   "last_success_at": "2026-12-13T02:54:01.553Z",
+   "last_success_at": "2026-12-13T17:39:31.408Z",
    "last_modified": "Fri, 11 Dec 2026 08:36:42 GMT"
   },
   "talos": {
-   "last_success_at": "2026-12-13T02:54:01.308Z",
+   "last_success_at": "2026-12-13T17:39:31.300Z",
    "etag": "W/\"92584-BZrREYdopm8nnsF4oe7GGfNK+o8\""
   },
   "therecord": {
-   "last_success_at": "2026-12-13T02:53:59.283Z"
+   "last_success_at": "2026-12-13T17:39:28.176Z"
   },
   "thn": {
-   "last_success_at": "2026-12-13T02:53:58.955Z",
-   "last_modified": "Sun, 13 Dec 2026 02:15:26 GMT"
+   "last_success_at": "2026-12-13T17:39:27.699Z",
+   "last_modified": "Sun, 13 Dec 2026 17:19:48 GMT"
   },
   "trailofbits": {
-   "last_success_at": "2026-12-13T02:54:00.977Z",
+   "last_success_at": "2026-12-13T17:39:31.120Z",
    "etag": "W/\"663556e7bd9122da2e320b82baa5b66a-ssl\""
   },
   "trendmicro": {
-   "last_success_at": "2026-12-12T11:05:08.156Z",
-   "last_modified": "Fri, 4 Dec 2026 16:18:32 GMT"
+   "last_success_at": "2026-12-13T17:39:31.458Z",
+   "last_modified": "Sat, 12 Dec 2026 23:40:36 GMT"
   },
   "unit42": {
-   "last_success_at": "2026-12-13T02:54:01.206Z",
+   "last_success_at": "2026-12-13T17:39:31.173Z",
    "etag": "\"d2b77e354f0620776af9bdb686fc8fd9-gzip\"",
    "last_modified": "Sun, 13 Dec 2026 00:57:31 GMT"
   },
   "unit42-ai": {
-   "last_success_at": "2026-12-13T02:54:02.047Z",
+   "last_success_at": "2026-12-13T17:39:31.171Z",
    "etag": "\"d2b77e354f0620776af9bdb686fc8fd9-gzip\"",
    "last_modified": "Sun, 13 Dec 2026 00:57:31 GMT"
   }
