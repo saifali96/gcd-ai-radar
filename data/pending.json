@@ -3415,23 +3415,6 @@
     }
   },
   {
-    "key": "7929f2217d56542d",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.14289",
-    "title": "Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control",
-    "published_at": "2026-12-10",
-    "publisher": "arXiv",
-    "hint": "Autonomous AI agents deployed in enterprises hold valid credentials, operate inside organizational trust boundaries, and execute consequential actions without per-action human approval: the same structural conditions that insider threat research identifies as preconditions for insider risk. We introduce the Multi-Agent Socio-Technical Insider Threat Model (MA-STITM), which maps the five CERT insider threat categories to agentic equivalents, adds a sixth agent-specific category (the Cascading Amplifier), and proposes six agentic overlay controls…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-11T03:26:23.996Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
     "key": "347818511ca0773d",
     "source_id": "arxiv-cscr",
     "origin": "news",
@@ -3446,6 +3429,23 @@
       "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
       "announce_type": "new",
       "ai_hint": false
+    }
+  },
+  {
+    "key": "7929f2217d56542d",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.14289",
+    "title": "Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control",
+    "published_at": "2026-12-10",
+    "publisher": "arXiv",
+    "hint": "Autonomous AI agents deployed in enterprises hold valid credentials, operate inside organizational trust boundaries, and execute consequential actions without per-action human approval: the same structural conditions that insider threat research identifies as preconditions for insider risk. We introduce the Multi-Agent Socio-Technical Insider Threat Model (MA-STITM), which maps the five CERT insider threat categories to agentic equivalents, adds a sixth agent-specific category (the Cascading Amplifier), and proposes six agentic overlay controls…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T03:26:23.996Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
     }
   },
   {
@@ -5317,6 +5317,51 @@
       "points": 5,
       "comments": 0,
       "query": "data breach",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0a0ee49693b7d9f2",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report",
+    "title": "Healthcare’s median ransom payment hits $1.5 million",
+    "published_at": "2026-12-14",
+    "publisher": "Help Net Security",
+    "hint": "Compromised credentials were the leading technical cause of ransomware attacks reported by healthcare organizations, accounting for 32% of incidents, according to Sophos’s State of Ransomware in Healthcare 2026. The survey drew on responses from IT and cybersecurity leaders whose organizations had experienced ransomware attacks in the previous year. “Identity-based vectors, including malicious email, phishing, compromised credentials, and brute force, initiated 77% of attacks against healthcare. 75% of healthcare victims said their ransomware attack was also … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-14T07:52:32.174Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0ad4608a0dd445b2",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials",
+    "title": "Digital identity bribery is possible with EU wallet credentials, researchers show",
+    "published_at": "2026-12-14",
+    "publisher": "Help Net Security",
+    "hint": "Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other. The people exposed are wallet holders, along with the services that collect their data. EU member … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-14T07:52:32.174Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "27bee381abac4d89",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey",
+    "title": "Job seekers hesitate to ask the questions that could protect them from scams",
+    "published_at": "2026-12-14",
+    "publisher": "Help Net Security",
+    "hint": "Nearly one in three US professionals say they have been taken in by a job scam, with Gen Z reporting the highest rate of any generation, LinkedIn found in its latest Safe Job Search Guide. The FBI’s Internet Crime Complaint Center (IC3), which collects reports of online fraud, received employment scam complaints in 2025 with reported losses in the hundreds of millions of dollars. The Better Business Bureau ranks job scams among the three riskiest … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-14T07:52:32.174Z",
+    "extra": {
       "ai_hint": false
     }
   }
