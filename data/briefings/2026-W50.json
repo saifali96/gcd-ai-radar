@@ -1,0 +1,158 @@
+{
+  "week": "2026-W50",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "counts": {
+    "records": 32,
+    "incidents": 23,
+    "real_world": 2,
+    "disclosed_vulnerabilities": 9,
+    "by_type": {
+      "attack_on_ai": 21,
+      "ai_enabled_attack": 2
+    },
+    "by_family": {
+      "injection": 8,
+      "infra": 1,
+      "exposure": 3,
+      "agent": 4,
+      "supply": 6,
+      "social": 0,
+      "offense": 1,
+      "other": 0
+    },
+    "by_severity": {
+      "1": 20,
+      "2": 1,
+      "3": 2,
+      "4": 0
+    }
+  },
+  "previous": {
+    "week": "2026-W49",
+    "incidents": 59,
+    "real_world": 11,
+    "disclosed_vulnerabilities": 46
+  },
+  "deltas": {
+    "incidents": {
+      "now": 23,
+      "before": 59,
+      "change": -36,
+      "pct": -61.016949152542374
+    },
+    "real_world": {
+      "now": 2,
+      "before": 11,
+      "change": -9,
+      "pct": -81.81818181818183
+    },
+    "disclosed_vulnerabilities": {
+      "now": 9,
+      "before": 46,
+      "change": -37,
+      "pct": -80.43478260869566
+    }
+  },
+  "busiest_family": {
+    "family": "injection",
+    "count": 8
+  },
+  "top_targets": [
+    {
+      "target": "open_weight_model",
+      "count": 15
+    },
+    {
+      "target": "framework_or_tooling",
+      "count": 8
+    },
+    {
+      "target": "enterprise_deployment",
+      "count": 2
+    }
+  ],
+  "notable": [
+    {
+      "id": "AIR-2026-2440",
+      "slug": "apereo-breach-campaign-highlights-ai-assisted-intrusion-tact",
+      "title": "Apereo breach campaign highlights AI-assisted intrusion tactics",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "enterprise_deployment"
+      ],
+      "first_reported": "2026-12-07",
+      "source_count": 3
+    },
+    {
+      "id": "AIR-2026-2469",
+      "slug": "indirect-prompt-injection-campaign-targets-ai-coding-agents",
+      "title": "Indirect prompt injection campaign targets AI coding agents across 531 domains",
+      "type": "ai_enabled_attack",
+      "category": "prompt_injection",
+      "family": "injection",
+      "severity": 3,
+      "targets": [
+        "framework_or_tooling"
+      ],
+      "first_reported": "2026-12-08",
+      "source_count": 1
+    },
+    {
+      "id": "AIR-2026-2430",
+      "slug": "cve-2026-129817-apache-submarine-critical-authentication-byp",
+      "title": "CVE-2026-129817: Apache Submarine Critical Authentication Bypass",
+      "type": "attack_on_ai",
+      "category": "infra_vuln",
+      "family": "infra",
+      "severity": 2,
+      "targets": [
+        "framework_or_tooling"
+      ],
+      "first_reported": "2026-12-07",
+      "source_count": 1
+    },
+    {
+      "id": "AIR-2026-2454",
+      "slug": "charset-induced-smuggling-attack-on-llm-application-pipeline",
+      "title": "Charset‑Induced Smuggling Attack on LLM Application Pipelines",
+      "type": "attack_on_ai",
+      "category": "adversarial_evasion",
+      "family": "supply",
+      "severity": 1,
+      "targets": [
+        "open_weight_model",
+        "framework_or_tooling"
+      ],
+      "first_reported": "2026-12-08",
+      "source_count": 1
+    },
+    {
+      "id": "AIR-2026-2455",
+      "slug": "attacking-llms-with-shared-backbone-decision-models-demonstr",
+      "title": "Attacking LLMs with Shared-backbone Decision Models Demonstrates New Jailbreak Technique",
+      "type": "attack_on_ai",
+      "category": "jailbreak",
+      "family": "injection",
+      "severity": 1,
+      "targets": [
+        "open_weight_model"
+      ],
+      "first_reported": "2026-12-08",
+      "source_count": 1
+    }
+  ],
+  "generated_at": "2026-12-15T02:47:03.430Z",
+  "narrative": null,
+  "notes": [
+    "No language model key was configured when this briefing was generated; the numbers and the list stand on their own."
+  ],
+  "dataset": {
+    "records": 2538,
+    "incidents": 816,
+    "last_collector_run": "2026-12-14T07:57:10.338Z"
+  }
+}

@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-07T20:17:33.432Z",
+  "generated_at": "2026-12-15T02:47:03.440Z",
   "briefings": [
+    {
+      "week": "2026-W50",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "generated_at": "2026-12-15T02:47:03.430Z",
+      "incidents": 23,
+      "real_world": 2,
+      "disclosed_vulnerabilities": 9,
+      "headline": null,
+      "file": "briefings/2026-W50.json"
+    },
     {
       "week": "2026-W49",
       "start": "2026-11-30",
