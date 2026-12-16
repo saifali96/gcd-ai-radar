@@ -4959,9 +4959,15 @@
         "publisher": "The Hacker News",
         "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
         "published_at": "2026-12-05"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072",
+        "publisher": "CISA",
+        "title": "CVE-2026-58072: Veeam Service Provider Console — Veeam Service Provider Console Path Traversal Vulnerability",
+        "published_at": "2026-12-16"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.96,
     "status": "published",
     "origin": "news",
@@ -4970,10 +4976,11 @@
       "cve",
       "exploitation",
       "critical",
-      "CVE-2026-58072"
+      "CVE-2026-58072",
+      "cisa-kev"
     ],
     "created_at": "2026-12-04T10:52:04.626Z",
-    "updated_at": "2026-12-05T11:50:24.484Z",
+    "updated_at": "2026-12-16T21:49:35.144Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -4991,6 +4998,12 @@
         "title": "Hackers now exploiting critical Veeam flaws patched in August",
         "source_url": "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august",
         "added_at": "2026-12-04T10:52:04.626Z"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072",
+        "added_at": "2026-12-16T21:49:35.144Z"
       }
     ],
     "action": "Apply the August security patches for Veeam and ensure all installations are updated.",
