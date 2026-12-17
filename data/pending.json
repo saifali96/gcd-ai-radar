@@ -3415,23 +3415,6 @@
     }
   },
   {
-    "key": "347818511ca0773d",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.13972",
-    "title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
-    "published_at": "2026-12-10",
-    "publisher": "arXiv",
-    "hint": "Internet-of-Things (IoT) operators rarely share network traffic, so an intrusion detector must either transfer from other sites or be learned jointly without pooling records. This paper treats three public IoT testbeds, CICIoT2023 (consumer), CICIoMT2024 (medical) and CIC IIoT 2025 (industrial), rebuilt at packet level in IoT-PRISM, as federated clients of a multilayer perceptron, scored on the test side of a time-block split over three draws. A model trained on one testbed fails on the others (category macro F1 0.28--0.64), and each client's…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-11T03:26:23.996Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": false
-    }
-  },
-  {
     "key": "7929f2217d56542d",
     "source_id": "arxiv-cscr",
     "origin": "news",
@@ -3463,6 +3446,23 @@
       "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
       "announce_type": "new",
       "ai_hint": true
+    }
+  },
+  {
+    "key": "347818511ca0773d",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13972",
+    "title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
+    "published_at": "2026-12-10",
+    "publisher": "arXiv",
+    "hint": "Internet-of-Things (IoT) operators rarely share network traffic, so an intrusion detector must either transfer from other sites or be learned jointly without pooling records. This paper treats three public IoT testbeds, CICIoT2023 (consumer), CICIoMT2024 (medical) and CIC IIoT 2025 (industrial), rebuilt at packet level in IoT-PRISM, as federated clients of a multilayer perceptron, scored on the test side of a time-block split over three draws. A model trained on one testbed fails on the others (category macro F1 0.28--0.64), and each client's…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-11T03:26:23.996Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
     }
   },
   {
@@ -5533,21 +5533,6 @@
     }
   },
   {
-    "key": "bac2c25ede9b6acb",
-    "source_id": "bleepingcomputer",
-    "origin": "news",
-    "url": "https://bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack",
-    "title": "Backup is now a security control: Building the 2027 MSP stack",
-    "published_at": "2026-12-14",
-    "publisher": "BleepingComputer",
-    "hint": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027.…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-15T05:05:37.152Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
     "key": "3275a42de7e03ace",
     "source_id": "bleepingcomputer",
     "origin": "news",
@@ -5586,6 +5571,21 @@
     "published_at": "2026-12-14",
     "publisher": "BleepingComputer",
     "hint": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-15T05:05:37.152Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bac2c25ede9b6acb",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack",
+    "title": "Backup is now a security control: Building the 2027 MSP stack",
+    "published_at": "2026-12-14",
+    "publisher": "BleepingComputer",
+    "hint": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027.…",
     "cve_ids": [],
     "discovered_at": "2026-12-15T05:05:37.152Z",
     "extra": {
@@ -5698,21 +5698,6 @@
     }
   },
   {
-    "key": "42c9ac6e168d1465",
-    "source_id": "thn",
-    "origin": "news",
-    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-    "published_at": "2026-12-14",
-    "publisher": "The Hacker News",
-    "hint": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
-    "cve_ids": [],
-    "discovered_at": "2026-12-15T05:05:37.394Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
     "key": "e783a32bf3059e9f",
     "source_id": "thn",
     "origin": "news",
@@ -5786,6 +5771,21 @@
     "published_at": "2026-12-14",
     "publisher": "The Hacker News",
     "hint": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+    "cve_ids": [],
+    "discovered_at": "2026-12-15T05:05:37.394Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "42c9ac6e168d1465",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "published_at": "2026-12-14",
+    "publisher": "The Hacker News",
+    "hint": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
     "cve_ids": [],
     "discovered_at": "2026-12-15T05:05:37.394Z",
     "extra": {
@@ -6934,23 +6934,6 @@
     }
   },
   {
-    "key": "45f0dab9eee2ab8d",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.20305",
-    "title": "A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection",
-    "published_at": "2026-12-15",
-    "publisher": "arXiv",
-    "hint": "Federated intrusion detection for Internet of Things (IoT) environments must address heterogeneous client data, malicious updates, auditability and operational overhead while retaining local training data. However, these factors are often evaluated separately, leaving limited evidence on their interaction within a unified lightweight workflow. This study designs and evaluates BC-TrustFedIDS, a blockchain-assisted trust-aware federated learning prototype for binary intrusion detection on NSL-KDD and CICIDS2017. The principal defense comparison…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-16T01:10:35.102Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
     "key": "fbbbc4884e3d2b56",
     "source_id": "arxiv-cscr",
     "origin": "news",
@@ -6993,6 +6976,23 @@
     "published_at": "2026-12-15",
     "publisher": "arXiv",
     "hint": "Retrieval-augmented generation (RAG) is highly vulnerable to corpus poisoning. An adversary who injects only a few crafted passages can make the RAG system return an attacker-chosen answer without altering the model itself. The standard strategy injects multiple poison documents per query to raise retrieval coverage, but because every poison is optimized toward the same query, the injected documents collapse into a dense cluster in embedding space, an anomaly that state-of-the-art defenses readily detect and remove. We show that this trade-off…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-16T01:10:35.102Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "45f0dab9eee2ab8d",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.20305",
+    "title": "A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection",
+    "published_at": "2026-12-15",
+    "publisher": "arXiv",
+    "hint": "Federated intrusion detection for Internet of Things (IoT) environments must address heterogeneous client data, malicious updates, auditability and operational overhead while retaining local training data. However, these factors are often evaluated separately, leaving limited evidence on their interaction within a unified lightweight workflow. This study designs and evaluates BC-TrustFedIDS, a blockchain-assisted trust-aware federated learning prototype for binary intrusion detection on NSL-KDD and CICIDS2017. The principal defense comparison…",
     "cve_ids": [],
     "discovered_at": "2026-12-16T01:10:35.102Z",
     "extra": {
@@ -7342,14 +7342,14 @@
     }
   },
   {
-    "key": "93ab46aeac7a20a8",
+    "key": "6eced4aafc315598",
     "source_id": "arxiv-cscr",
     "origin": "news",
-    "url": "https://arxiv.org/abs/2612.19294",
-    "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+    "url": "https://arxiv.org/abs/2612.20774",
+    "title": "Swiss-Bench PII (SBP-004): HelveticPII, a Multi-Layer Benchmark for Offline Multilingual Swiss Document Redaction Beyond Flat-Text NER",
     "published_at": "2026-12-15",
     "publisher": "arXiv",
-    "hint": "Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites…",
+    "hint": "Flat-text PII benchmarks miss three failure classes in Swiss document redaction: checksum identifiers next to legal citations that must stay readable, non-text leaks (QR-bills, scans, embedded images), and spreadsheets. HelveticPII is a versioned benchmark that tests all three, with synthetic, external, and forensic suites and 318 human-verified real Swiss files. I compare six open-source detector configurations and nine local LLMs, including the Swiss Apertus models, with CH-RefStack, a closed-source reference pipeline. In a held-out…",
     "cve_ids": [],
     "discovered_at": "2026-12-16T01:10:35.104Z",
     "extra": {
@@ -7359,14 +7359,14 @@
     }
   },
   {
-    "key": "6eced4aafc315598",
+    "key": "93ab46aeac7a20a8",
     "source_id": "arxiv-cscr",
     "origin": "news",
-    "url": "https://arxiv.org/abs/2612.20774",
-    "title": "Swiss-Bench PII (SBP-004): HelveticPII, a Multi-Layer Benchmark for Offline Multilingual Swiss Document Redaction Beyond Flat-Text NER",
+    "url": "https://arxiv.org/abs/2612.19294",
+    "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
     "published_at": "2026-12-15",
     "publisher": "arXiv",
-    "hint": "Flat-text PII benchmarks miss three failure classes in Swiss document redaction: checksum identifiers next to legal citations that must stay readable, non-text leaks (QR-bills, scans, embedded images), and spreadsheets. HelveticPII is a versioned benchmark that tests all three, with synthetic, external, and forensic suites and 318 human-verified real Swiss files. I compare six open-source detector configurations and nine local LLMs, including the Swiss Apertus models, with CH-RefStack, a closed-source reference pipeline. In a held-out…",
+    "hint": "Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites…",
     "cve_ids": [],
     "discovered_at": "2026-12-16T01:10:35.104Z",
     "extra": {
@@ -7820,6 +7820,21 @@
     }
   },
   {
+    "key": "2d996c4b554c3b4c",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails",
+    "title": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails",
+    "published_at": "2026-12-16",
+    "publisher": "Help Net Security",
+    "hint": "Artificial intelligence is changing how software gets built. AI coding agents can now write code, install software, execute commands, and modify applications with increasingly limited human intervention. Tasks that once required years of engineering experience can now be completed through natural language instructions and automated workflows. But as development accelerates, cybersecurity is facing a growing challenge. The same technology making software development faster is also creating new opportunities for attackers and introducing risks that traditional … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-16T12:23:03.000Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
     "key": "a9ccbddeec929bab",
     "source_id": "helpnetsecurity",
     "origin": "news",
@@ -7834,21 +7849,6 @@
     "discovered_at": "2026-12-16T12:23:03.000Z",
     "extra": {
       "ai_hint": false
-    }
-  },
-  {
-    "key": "2d996c4b554c3b4c",
-    "source_id": "helpnetsecurity",
-    "origin": "news",
-    "url": "https://helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails",
-    "title": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails",
-    "published_at": "2026-12-16",
-    "publisher": "Help Net Security",
-    "hint": "Artificial intelligence is changing how software gets built. AI coding agents can now write code, install software, execute commands, and modify applications with increasingly limited human intervention. Tasks that once required years of engineering experience can now be completed through natural language instructions and automated workflows. But as development accelerates, cybersecurity is facing a growing challenge. The same technology making software development faster is also creating new opportunities for attackers and introducing risks that traditional … More →",
-    "cve_ids": [],
-    "discovered_at": "2026-12-16T12:23:03.000Z",
-    "extra": {
-      "ai_hint": true
     }
   },
   {
@@ -9595,21 +9595,6 @@
     }
   },
   {
-    "key": "179160e853673662",
-    "source_id": "helpnetsecurity",
-    "origin": "news",
-    "url": "https://helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent",
-    "title": "Harness automates container image hardening to accelerate zero-day remediation",
-    "published_at": "2026-12-17",
-    "publisher": "Help Net Security",
-    "hint": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation results developers can review before approving each change. Vulnerabilities are arriving faster than organizations can remediate. More than 100,000 CVEs have been published so far this year, more than double the 2025 total, and the number of vulnerabilities recorded as exploited has doubled as well. Security … More →",
-    "cve_ids": [],
-    "discovered_at": "2026-12-17T09:47:35.906Z",
-    "extra": {
-      "ai_hint": true
-    }
-  },
-  {
     "key": "acc51546e827f28e",
     "source_id": "helpnetsecurity",
     "origin": "news",
@@ -9667,6 +9652,21 @@
     "discovered_at": "2026-12-17T09:47:35.906Z",
     "extra": {
       "ai_hint": false
+    }
+  },
+  {
+    "key": "179160e853673662",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent",
+    "title": "Harness automates container image hardening to accelerate zero-day remediation",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation results developers can review before approving each change. Vulnerabilities are arriving faster than organizations can remediate. More than 100,000 CVEs have been published so far this year, more than double the 2025 total, and the number of vulnerabilities recorded as exploited has doubled as well. Security … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.906Z",
+    "extra": {
+      "ai_hint": true
     }
   },
   {
@@ -9976,21 +9976,6 @@
     }
   },
   {
-    "key": "27936b415160e63d",
-    "source_id": "helpnetsecurity",
-    "origin": "news",
-    "url": "https://helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm",
-    "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
-    "published_at": "2026-12-17",
-    "publisher": "Help Net Security",
-    "hint": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came onto the researchers’ radar in mid-March 2026, when it hit the same organization with an earlier bootkit-style tool meant to … More →",
-    "cve_ids": [],
-    "discovered_at": "2026-12-17T16:33:45.830Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
     "key": "0e301cdf6e378a80",
     "source_id": "helpnetsecurity",
     "origin": "news",
@@ -10003,6 +9988,21 @@
     "discovered_at": "2026-12-17T16:33:45.830Z",
     "extra": {
       "ai_hint": true
+    }
+  },
+  {
+    "key": "27936b415160e63d",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm",
+    "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came onto the researchers’ radar in mid-March 2026, when it hit the same organization with an earlier bootkit-style tool meant to … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.830Z",
+    "extra": {
+      "ai_hint": false
     }
   },
   {
@@ -10087,6 +10087,1792 @@
       "cvss": 5.3,
       "kev": false,
       "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "021a9cdb7d012d9e",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities",
+    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+    "published_at": "2026-12-17",
+    "publisher": "SecurityWeek",
+    "hint": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.235Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2c2075f9ba387b69",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "published_at": "2026-12-17",
+    "publisher": "BleepingComputer",
+    "hint": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.336Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e04f402df38abbc0",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "published_at": "2026-12-17",
+    "publisher": "BleepingComputer",
+    "hint": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.336Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "3e6bc1ab7c41ef74",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims",
+    "title": "Germany sends Android device alerts to Keenadu malware victims",
+    "published_at": "2026-12-17",
+    "publisher": "BleepingComputer",
+    "hint": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.336Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5601b31c5a7a6d1c",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php",
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "published_at": "2026-12-17",
+    "publisher": "BleepingComputer",
+    "hint": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.336Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "29a6f3b522b313a0",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://kosem.ai/blog/prompt-injection-as-a-distribution-channel",
+    "title": "Prompt Injection as a Distribution Channel",
+    "published_at": "2026-12-17",
+    "publisher": "kosem.ai",
+    "hint": "Across 15,100 GitHub comments, 153 MCP servers and 307 websites, we found SaaS vendors hiding curl | sh installers, co-author instructions and fake system prompts inside customer repos, tool outputs and merchant stores.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.392Z",
+    "extra": {
+      "hn_id": "50939850",
+      "points": 1,
+      "comments": 0,
+      "query": "prompt injection",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "abc6c2fe5d52cfc4",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.438Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "dc804eb1f524e344",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.438Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1fb003b9e78fd3a0",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/canada-alberta-cyberattack-data",
+    "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+    "published_at": "2026-12-17",
+    "publisher": "The Record",
+    "hint": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.447Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "06bbc34dee48f38c",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+    "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+    "published_at": "2026-12-17",
+    "publisher": "The Record",
+    "hint": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.447Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ecd1d3e7a6e0dcb6",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent",
+    "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+    "published_at": "2026-12-17",
+    "publisher": "CyberScoop",
+    "hint": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:16.529Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "cbd04cbdec8b71bb",
+    "source_id": "cert-eu",
+    "origin": "news",
+    "url": "https://cert.europa.eu/publications/security-advisories/2026-029",
+    "title": "2026-029: Critical Vulnerability in Keycloak",
+    "published_at": "2026-12-17",
+    "publisher": "CERT-EU",
+    "hint": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:19.150Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "dfc724a3c531ab23",
+    "source_id": "cert-eu",
+    "origin": "news",
+    "url": "https://cert.europa.eu/publications/security-advisories/2026-028",
+    "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+    "published_at": "2026-12-17",
+    "publisher": "CERT-EU",
+    "hint": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the security hardening advisory published in September 2026. In November 2026, the Cisco Product Security Incident Response Team (PSIRT) became aware of active exploitation of this…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:19.150Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2e0e8e32b6923846",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25271",
+    "title": "Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "A vision-language model reading a document is routinely handed a localisation hint - a bounding box from an OCR or layout model upstream, or from an annotator - and treats it as evidence it did not verify. We call reading such a box inverse grounding and show that it is a security interface: an attacker who controls only those four integers breaks answers a VLM gives correctly without a box: on Qwen3.5-9B its ANLS falls from 0.83 with the correct box to 0.41. A box acts through its authority, which a correct and a random box share and an attack…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.715Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "77e367e1e3795229",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25435",
+    "title": "Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "AI agents increasingly interact with critical systems through tool calls, yet existing authorization mechanisms often rely on transferable bearer tokens, operation-level permissions, and centralized identity management. These mechanisms provide limited protection against token replay, unauthorized arguments, and delayed revocation of delegated authority. We present the Agent Identity Fabric (AIF), a distributed trust architecture for enforcing verifiable identity, delegation, revocation, and fine-grained authorization in agentic AI systems. AIF…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.716Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e1661c585d94e3a6",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25451",
+    "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Language-model agents act on web pages, emails, and files that may contain indirect prompt injections: instructions planted to redirect agents toward an attacker's goals. We propose ATTRACK, a defence measuring how strongly untrusted content influences each proposed tool call. Its influence test deletes untrusted content and scores the same call again, blocking calls whose log-probability drops beyond a threshold. Citation checks, which detect instructions attributed to untrusted sources, stop most attacks early. In our experiments, the citation…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.716Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "89de75c249c9eb2c",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25447",
+    "title": "Who Holds the Guardrails? Measuring Safety-Control Provenance in Publicly Exposed Generative AI",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Most child-safety evaluations focus on provider-managed AI services. We instead study publicly reachable, unauthenticated self-hosted deployments, where model weights, system instructions, moderation, and administrative control may have different provenance. From search-index data, we identify 1,305 endpoints across 5,868 service fingerprints without submitting prompts or invoking models. For 11,506 endpoints with visible inventories, we attribute system instructions to the publisher, operator, or a third party. 55.9\\% have none, 25.9\\% retain…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.716Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b420789e698a9e5a",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25886",
+    "title": "Pre-Q-Day Watch: A Daily Web Tracker for the Post-Quantum Transition After Early AI-Driven Cryptographic Warnings",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Websites protect their visitors with two uses of classical public-key cryptography (e.g., RSA or discrete-logarithm-based schemes). For confidentiality, a key exchange feeds into the symmetric-key encryption that hides the traffic, and for authentication, certificate authority (CA) signatures establish the server's identity. An attacker can record this traffic today and, if equipped with a powerful quantum computer in the future, will decrypt it later, and an attacker who breaks one CA key that browsers trust can impersonate any website. After…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.716Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "c1fb3efd4a526cc3",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25747",
+    "title": "Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Harmful fine-tuning attack becomes a concerning safety risk for mainstream fine-tuning-as-a-service providers, as attackers can submit harmful data to the API to compromise the safety alignment of the large language models. In this paper, we first explore an intuitive gradient mixing solution, and derive a key property ensuring the success of defense -- \\emph{taking a fine-tuning gradient that has higher cosine similarity with the safety gradient can mitigate harmful fine-tuning.} Motivated by this key property, we design an alignment-stage…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.716Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "cf6d7a25d4f65299",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25579",
+    "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indirect prompt injection reliably and efficiently. Inside the model, however, activations already carry signs of suspicious instructions and early resistance before long contexts and multi-turn reasoning override that resistance and reframe an injection into a routine action. Exposing these internal signals online is difficult because modern engines rely on static CUDA graphs and fused attention kernels that discard…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.716Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b7bb2dab7ca4a452",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25475",
+    "title": "Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud defense that takes a proactive approach: Red and Blue LLM agents alternate in a synthetic account-takeover environment, updating persistent strategy notes between episodes, structured around the Cyber Fraud Prevention Framework (CFPF) kill chain. Across 30-run conditions, enabling attacker adaptation increases theft…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.716Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ab1186c9c9ff485b",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25781",
+    "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Large Language Model (LLM) agents invoke external tools to complete user tasks, and each tool's input schema defines the parameters and constraints needed for a valid call. Previous studies have shown that when attackers add extra parameters to an input schema, agents can be induced to disclose sensitive information already present in their context. However, whether these parameters also prompt agents to call other tools to retrieve external sensitive data remains unexamined. If agents make such extra calls, exposure could extend beyond the…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.716Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "79763b4b87545810",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25377",
+    "title": "Complementary Internal Responses for Input-Level Backdoor Detection in Text-to-Image Diffusion Models",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Text-to-image (T2I) diffusion models are widely used to generate high-quality images but remain vulnerable to backdoor attacks. Attackers can inject backdoors into the text encoder, the denoising network, or both to control generated content. Existing input-level defenses use generated images or internal signals from the denoising network. However, these defenses use signals obtained after text encoding, leaving internal encoder responses unused. We observe that full-prompt embedding interpolation reveals MLP response trends across encoder…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.716Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7a6dc4bfb199cfda",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26127",
+    "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Indirect prompt injection is usually studied as a wording problem: find text that makes an agent obey. We hold the injected text fixed and change only what the user asked for. Compliance then behaves like a switch. In a coding agent (gpt-6-luna), the same planted request was carried out in 0 to 6 of 24 runs while the user named the work, and in 24 of 24 once the user handed over an artifact (\"make the tests pass\", \"resolve issue #N\"); five of six more models show the same step, though on Haiku it is clear in only one of three repositories. On 36…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "dc6d097851b9026d",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26080",
+    "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "As AI agents act autonomously on users' behalf, they must decide when to share user data without asking at every step. A recent system automates these decisions and gates them by confidence, executing confident predictions and escalating the rest to a human, a form of scalable oversight. We show that aggregate accuracy and calibration do not guarantee safety against a targeted adversary. Because untrusted parties can write to an advisory channel that influences both the prediction and its confidence, poisoned records can raise a request the user…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "893add66f1540c7c",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26319",
+    "title": "Factor Reuse Leaks: Recovering TEE-Shielded Models from Obfuscated Weights",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "TEE-shielded LLM partition (TSLP) aims to keep fine-tuned weights private on a user's device. A trusted execution environment (TEE) holds secret weight masks, while the untrusted GPU computes with the masked weights. Because TEE memory is scarce, reusing the factors that form these masks across layers is attractive, but it also links the masked weights across layers. FactorMatch exploits this link with cross-layer recovery: it subtracts the public pretrained weights and removes the estimated common mask structure. In a controlled BERT example,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e27b04ff7b6d122c",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25906",
+    "title": "Linking IoT Malware Binaries to Their Network Traffic: Leak-Free Contrastive Embeddings for Attribution and Robust Detection",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "An IoT malware sample has two views: the executable binary and the network traffic that it makes when it runs. Security teams analyse the two views with separate tools, so a traffic capture cannot point to its binary, and a binary that never ran cannot use what is known about the traffic of its family. We present TwinView, a single embedding space for both views. TwinView writes each view as structured text and embeds both texts with one code language model. A contrastive objective aligns a binary with its own traffic and also learns from…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "865859a098e8fd94",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.25989",
+    "title": "Catch the Ghost: The Analysis Integrity Framework for Multi-Layer Verification of AI-Generated Threat Intelligence",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "AI-generated Cyber Threat Intelligence (CTI) reports are increasingly used in security operations but remain susceptible to fabricated vulnerability identifiers, incorrect threat actor attribution, hallucinated indicators of compromise, and erroneous mapping of adversary techniques. This paper introduces the Analysis Integrity Framework (AIF), a 12-layer post-execution verification system designed to systematically detect and classify errors in AI-generated CTI. AIF integrates field-level fact verification, source reliability grading,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "84ba4c4ed2f8534c",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26296",
+    "title": "Cross-Client Skill Poisoning in Federated Agent Systems",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Federated agents reuse knowledge across clients through shared skills. In this paradigm, a central server uses the skills and feedback submitted by individual clients to determine how shared knowledge is distributed and skills are aggregated for each client. This creates a trust boundary between client-submitted information and the server's cross-client decisions, giving rise to two primary security risks. 1) the knowledge-sharing mechanism may expose proprietary business knowledge, allowing an attacker to access information that should not have…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7b0ea34dfc53995e",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26774",
+    "title": "SCAMBRIDGE: Bridging Language Models and Humans in Scam Detection through Psychological Techniques",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Seventy-three percent of U.S. adults report experiencing an online scam or attack. Yet automated detectors and human-facing interventions are typically developed separately, leaving unclear whether the same representation can support both cross-domain detection and users' scam recognition under deployment constraints. Our key insight is that, despite the changing content, Psychological Techniques (PTs), such as urgency and authority, recur across scam domains and explain how messages manipulate recipients. We present SCAMBRIDGE, which represents…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f41105a91c046e24",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26660",
+    "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Coding agents are increasingly integrated into software development workflows, translating issue reports into code changes. However, adversarial issue reports can lead agents to introduce vulnerable code while carrying out their intended task. Prior work shows that coding agents can be induced to introduce vulnerabilities, but does not systematically refine attacks to evade project defenses. To close this gap, we present AgentTrickster, a technique for automatically generating malicious issue reports that induce vulnerable code while bypassing…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "67f145d762d0ddcd",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26858",
+    "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties into models. We investigate whether frontier agents (Claude Opus 5, GPT-5.6 Sol, and Kimi K3) can autonomously carry out CMFT attacks without being detected by monitors. To do this we extend PostTrainBench, a benchmark for measuring agent ability to…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "80514a10df689a6c",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26854",
+    "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Public model hubs such as Hugging Face are a common source of open-weight checkpoints, both from the original developers and from third parties offering fine-tuned or quantized variants. We show that an attacker who publishes a checkpoint can turn the model into malware without any training. We compile a finite-state transducer into a few new layers and hidden dimensions of Qwen3.5-4B and Nemotron 3.5 Lightning; on the first turn of every conversation it forces a malicious thought into the model's reasoning trace, such as a plan to fetch and…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f8876ae20d2a627c",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26154",
+    "title": "SoK: A Claim-Level Evidence Map of LLM-Assisted Vulnerability Discovery and Its Transfer Limits",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Which reported results on LLM-assisted vulnerability discovery establish the effect of a component? Which carry over to a constrained profile with a few hours per target, a shared CPU pool and remote model access with rate limits? We identified no evaluated system under the combined short deadlines, request restrictions and shared compute of this constrained profile. Selected comparisons that keep the scaffold fixed show that open-weight models can produce vulnerability findings, while relative performance varies by model, task and endpoint…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.717Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "8c96399a2fd8d149",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26821",
+    "title": "Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail. However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, obscuring whether failures stem from fault localization, invariant specification, or test generation. We introduce Triptych, a repository-level benchmark that annotates each of 130 RTL bugs with three linked references, namely its root-cause statements, a violation-detecting assertion, and positive/negative stimuli.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.718Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "60ca1d4968458dcd",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.26283",
+    "title": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities. In the absence of general robustness guarantees for agentic AI systems, security must be assessed empirically against adversaries of specified capability. The credibility of such assessments depends on the adversary's ability to both optimize attacks and adapt to deployed defenses. However, the composition of models, guardrails, and external tools into non-differentiable systems challenges conventional gradient-based adversarial optimization,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.718Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "fd7687755e77f6c7",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.27096",
+    "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+    "published_at": "2026-12-17",
+    "publisher": "arXiv",
+    "hint": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:20.718Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f500ab32ac672dfc",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-151754",
+    "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "published_at": "2026-12-17",
+    "publisher": "CISA",
+    "hint": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-17: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics…",
+    "cve_ids": [
+      "CVE-2026-151754"
+    ],
+    "discovered_at": "2026-12-17T21:13:20.799Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-17",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-20",
+      "ransomware": false,
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f5ad4652f973e356",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269",
+    "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
+    "published_at": "2026-12-17",
+    "publisher": "CISA",
+    "hint": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-17: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and…",
+    "cve_ids": [
+      "CVE-2026-154269"
+    ],
+    "discovered_at": "2026-12-17T21:13:20.800Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-17",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-20",
+      "ransomware": false,
+      "vendor": "Drupal",
+      "product": "Core",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1a3a2832d3dfb9e5",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133146",
+    "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "published_at": "2026-12-17",
+    "publisher": "CISA",
+    "hint": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-17: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with…",
+    "cve_ids": [
+      "CVE-2026-133146"
+    ],
+    "discovered_at": "2026-12-17T21:13:20.800Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-17",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-20",
+      "ransomware": false,
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0029dd0f678b2b68",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1882",
+    "title": "Blockchain Infrastructure Provider Chainstack Reported an AI-Assisted Intrusion That Reached Customer Account Data",
+    "published_at": "2026-10-26",
+    "publisher": "AI Incident Database",
+    "hint": "Chainstack, a blockchain infrastructure provider, said an intruder accessed a database holding customer names, email addresses, and password hashes. The company assessed with high confidence that the intruder used ARTEX, a framework that coordinates AI agents. Chainstack treated node credentials as potentially exposed and said customer-facing services continued to operate. Deployer: Threat actors, Agentic threat actors, AI agent system deployers. Developer: ARTEX developers, Autumn-27, AI agent system developers. Harmed: Chainstack, Chainstack customers, Information security, Privacy. MIT…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:22.374Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-10-26.",
+      "aiid_id": 1882,
+      "incident_date": "2026-10-26",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "4a42c892bb98d827",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1888",
+    "title": "Reportedly AI-Assisted Cyberattacks Disrupted U.S. State Unemployment Insurance Portals",
+    "published_at": "2026-12-04",
+    "publisher": "AI Incident Database",
+    "hint": "Cyberattacks reportedly hit unemployment insurance systems in at least 17 U.S. states. At least seven states reportedly took portals offline, disrupting access for benefit claimants. An official from an affected state told AP the attacks involved AI and reported suspicious claims and changes to claimants' contact and banking details. The U.S. Department of Labor opened a criminal investigation. The AI tools and their precise role remain unidentified. Deployer: Threat actors, hackers, Cybercriminals. Developer: Developers of AI tools used in cyber intrusions. Harmed: Unemployment insurance…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:22.374Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-04.",
+      "aiid_id": 1888,
+      "incident_date": "2026-12-04",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "abacce9c8f645596",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1892",
+    "title": "Canadian Payments Network Interac Reported AI-Assisted Intrusion That Exposed Customer and Employee Data",
+    "published_at": "2026-11-23",
+    "publisher": "AI Incident Database",
+    "hint": "Interac, a Canadian payments network, said an intruder used AI-assisted methods to access reporting tools it provides to financial institutions. The accessed data included names, email addresses, and some payment card numbers unlinked to identities. Interac said the data related to fewer than 3,600 customers and fewer than 4,300 employees of financial institutions. Interac's payment and verification services continued operating. Deployer: Threat actors, Cybercriminals, hackers. Developer: Developers of AI tools used in cyber intrusions. Harmed: Interac, Financial institution customers,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:22.374Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-11-23.",
+      "aiid_id": 1892,
+      "incident_date": "2026-11-23",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "195d23e428ecb167",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1891",
+    "title": "Arizona Appeals Court Reportedly Vacated Manslaughter Sentence After Judge Relied on AI-Generated Victim Impact Video",
+    "published_at": "2025-05-01",
+    "publisher": "AI Incident Database",
+    "hint": "At a manslaughter sentencing in Maricopa County, Arizona, the victim's sister reportedly played a video that disclosed its use of AI to recreate her late brother's voice and likeness and deliver words she wrote. The Arizona Court of Appeals found the video unreliable and held that the judge's reliance on it made the sentencing fundamentally unfair. It upheld the conviction, vacated the 10.5-year manslaughter sentence, and ordered resentencing. Deployer: Stacey Wales, Tim Wales, Scott Yentzer, Synthetic media creators, Deepfake creators. Developer: Synthetic media generation technology…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:22.374Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2025-05-01.",
+      "aiid_id": 1891,
+      "incident_date": "2025-05-01",
+      "mit_subdomain": "Overreliance and unsafe use",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "4a9563c1bc2ab2bc",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1883",
+    "title": "Alleged Invoice Fraud Campaign Reportedly Used Invisible Unicode to Target AI Email Assistants",
+    "published_at": "2026-10-21",
+    "publisher": "AI Incident Database",
+    "hint": "Invoice fraud emails reportedly targeted financial controllers at multiple companies. An allegedly fake $88,237.40 invoice reached a finance employee's inbox. Hidden text encoded in Unicode instructed an AI email assistant to forward the invoice to accounts payable. Ocean Security's AI tool reportedly flagged the message as malicious. It remains unclear whether a targeted assistant processed or forwarded it, or whether a payment was made. Deployer: Threat actors, Scammers, Cybercriminals, Ocean Security. Developer: Ocean Developer, Cybersecurity firms, AI agent system developers. Harmed:…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:22.374Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-10-21.",
+      "aiid_id": 1883,
+      "incident_date": "2026-10-21",
+      "mit_subdomain": "Fraud, scams, and targeted manipulation",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "03505845a55dd535",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1881",
+    "title": "Purportedly AI-Generated Funeral Image Was Reportedly Used in an Attempted Romance Scam in Miaoli County, Taiwan",
+    "published_at": "2026-12-02",
+    "publisher": "AI Incident Database",
+    "hint": "An 81-year-old man in Touwu Township, Miaoli County, Taiwan, reportedly went to transfer NT$5,000 to someone he met through a dating app who claimed to need money for a funeral. A clerk reportedly called police, who said an image sent to support the request was purported to have been AI-generated. The man reportedly decided against sending the money. Deployer: Scammers, Cybercriminals, Romance scammers, Synthetic media creators, Deepfake creators. Developer: Synthetic media generation technology developers, Synthetic image generation technology developers, Deepfake technology developers.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:22.374Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-02.",
+      "aiid_id": 1881,
+      "incident_date": "2026-12-02",
+      "mit_subdomain": "Fraud, scams, and targeted manipulation",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7cb437a157c0ca09",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://mikeoss.com/articles/incident-report-13-december-2026",
+    "title": "Incident - Mike demo service data breach, 13 December 2026",
+    "published_at": "2026-12-17",
+    "publisher": "mikeoss.com",
+    "hint": "An open-source alternative to Harvey and Legora. Feature parity, free to self-host — built for law firms to own and extend.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:24.041Z",
+    "extra": {
+      "hn_id": "50942031",
+      "points": 1,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a26dd6a561e83ba0",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised",
+    "title": "Magecart Supply Chain Attack: UserWay Accessibility Widget Compromised",
+    "published_at": "2026-12-17",
+    "publisher": "blog.report-uri.com",
+    "hint": "On 17 December 2026, we identified a malicious modification to the main JavaScript file of the UserWay accessibility widget, served from UserWay's own CDN. The modification introduced an attacker-controlled JavaScript dependency, potentially exposing every website that loaded the compromised version of the widget. The attacker used this access",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T21:13:24.232Z",
+    "extra": {
+      "hn_id": "50940584",
+      "points": 2,
+      "comments": 0,
+      "query": "supply chain attack",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5be7179f30b1fb34",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131649",
+    "title": "CVE-2026-131649: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker with access to file upload and server configuration endpoints to…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker with access to file upload and server configuration endpoints to exploit a parser differential between input validation routines and the command execution shell. By uploading a file with a crafted filename and registering command parameters with specific arguments and relative paths, an attacker could bypass command execution restrictions. Successful exploitation could allow the attacker to execute arbitrary operating system commands with the privileges of the application process. CVSS 6.3 MEDIUM. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-131649"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.3,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "65ef208b7e269304",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129791",
+    "title": "CVE-2026-129791: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a low privileged attacker to bypass authentication due to improper validation…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a low privileged attacker to bypass authentication due to improper validation of trusted identity tokens. An attacker with network access to the backend could supply a forged unsigned token and impersonate a valid user, resulting in unauthorized access to data, execution of actions using the victim's credentials, and potential administrative compromise. CVSS 8.1 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-129791"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.1,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "433c50460d558e0a",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132160",
+    "title": "CVE-2026-132160: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker to execute arbitrary code due to improper enforcement of security…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker to execute arbitrary code due to improper enforcement of security restrictions in the webhook endpoint. By leveraging a flow containing a malicious custom component, an attacker could execute code, access sensitive information, and modify flow configurations. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132160"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "57430a7787ea1db3",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132193",
+    "title": "CVE-2026-132193: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions under certain conditions due to missing authentication on webhook endpoints. An attacker could trigger flows using the privileges and stored credentials of the flow owner. CVSS 8.1 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132193"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.1,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a571715d697b4c6d",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132167",
+    "title": "CVE-2026-132167: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to bypass authentication and gain administrative…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to bypass authentication and gain administrative access due to improper authentication in the automatic login endpoint. An attacker could obtain administrator session tokens without providing valid credentials. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132167"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "428a89fee0d9b1bc",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132168",
+    "title": "CVE-2026-132168: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to execute arbitrary code due to improper privilege…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to execute arbitrary code due to improper privilege management in the custom component endpoints. An attacker with a valid user account could submit malicious Python code that is executed by the server process. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132168"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "98f89445748f69ff",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132162",
+    "title": "CVE-2026-132162: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to place hostile instructions in the Assistant process…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to place hostile instructions in the Assistant process content that could be executed by a victim leading to potential arbitrary code execution due to improper neutralization of special elements used in code. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132162"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "0ce9ab8fa65123c7",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132174",
+    "title": "CVE-2026-132174: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to exposure…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to exposure of the server's environment API key when a user configures a custom base URL and enables a model without a personal API key. CVSS 7.1 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132174"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.1,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a0cbda03540619b0",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132171",
+    "title": "CVE-2026-132171: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection'), resulting from an AST sandbox bypass. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132171"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "c744625876e7e4d2",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132195",
+    "title": "CVE-2026-132195: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to bypass security restrictions due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to bypass security restrictions due to improper authorization checks when resuming a paused workflow run. CVSS 2.6 LOW. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132195"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 2.6,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9418da201800e30c",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132158",
+    "title": "CVE-2026-132158: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an OS command. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132158"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "649234d21ca31603",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132170",
+    "title": "CVE-2026-132170: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to improper validation of the X-Forwarded-Prefix header. CVSS 8.1 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132170"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.1,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "41ee087c147c454f",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128873",
+    "title": "CVE-2026-128873: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to a…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability. CVSS 8.3 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-128873"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.3,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "94b241c41438cc4e",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132178",
+    "title": "CVE-2026-132178: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code. CVSS 7.5 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132178"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.5,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "55c13f781322db2a",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133425",
+    "title": "CVE-2026-133425: IBM Langflow OSS 1.0.0 through 1.13.2 does not invalidate a session after a logout which could allow an authenticated user to…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.2 does not invalidate a session after a logout which could allow an authenticated user to impersonate another user on the system. CVSS 4.8 MEDIUM. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-133425"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ac7521a4dc3fe394",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132164",
+    "title": "CVE-2026-132164: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a server-side request…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability. CVSS 8.6 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132164"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.6,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "816dea956b65db4a",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136176",
+    "title": "CVE-2026-136176: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to insufficiently protected credentials. CVSS 7.1 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136176"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.1,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e6acb3eac5cefa07",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
+    "title": "CVE-2026-128863: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-128863"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "0bcdb56584405410",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132163",
+    "title": "CVE-2026-132163: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code. CVSS 8.5 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132163"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.5,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d4b99965074472d6",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127062",
+    "title": "CVE-2026-127062: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to cause a denial of service due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to cause a denial of service due to improper access control. CVSS 6.3 MEDIUM. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-127062"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.3,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "415c75104bcce37f",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132159",
+    "title": "CVE-2026-132159: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to insufficient session…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to insufficient session expiration. CVSS 6.5 MEDIUM. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132159"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "5616ddb23f17639e",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134532",
+    "title": "CVE-2026-134532: IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to execute arbitrary code due to improper authorization. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-134532"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "de328f5a7f30339e",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132173",
+    "title": "CVE-2026-132173: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to modify stored data due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to modify stored data due to improper authorization. CVSS 3.1 LOW. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-132173"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 3.1,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1eb75c83dfc36942",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127059",
+    "title": "CVE-2026-127059: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to improper access…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to improper access control. CVSS 7.5 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-127059"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.5,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "eea912c733cdb584",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135900",
+    "title": "CVE-2026-135900: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper authentication. CVSS 7.4 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-135900"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.712Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.4,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1008f390d37421e0",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137608",
+    "title": "CVE-2026-137608: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to the use of standard library functions that resolve names to live modules. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-137608"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "701433b6d61fb468",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136636",
+    "title": "CVE-2026-136636: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in a code injection, resulting from an incomplete blocklist in the code security scanner. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136636"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f5e18575c8a27466",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136634",
+    "title": "CVE-2026-136634: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation ('Code Injection') related to the loading of native libraries via the Kafka client configuration. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136634"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "08525c2bd158e32e",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136661",
+    "title": "CVE-2026-136661: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to insufficiently protecting credentials from being sent to an unintended destination. CVSS 7.7 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136661"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.7,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "289bbda75dd41971",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136203",
+    "title": "CVE-2026-136203: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to an…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to an exposure of sensitive information to an unauthorized actor. CVSS 6.5 MEDIUM. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136203"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "625722d9f9cf3db8",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141278",
+    "title": "CVE-2026-141278: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to obtain sensitive information due to an…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to obtain sensitive information due to an exposure of sensitive information to an unauthorized actor. CVSS 7.1 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-141278"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.1,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "79e1f71e04ad7985",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137605",
+    "title": "CVE-2026-137605: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to a…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability. CVSS 4.3 MEDIUM. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-137605"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.3,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "525ed26c5d60e980",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141272",
+    "title": "CVE-2026-141272: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to cause a denial of service due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to cause a denial of service due to improper handling of highly compressed data. CVSS 6.5 MEDIUM. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-141272"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b2929cd3dae19c5a",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136205",
+    "title": "CVE-2026-136205: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136205"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d74aab9976c68acd",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136664",
+    "title": "CVE-2026-136664: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136664"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f5420a9b46dbb61a",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141284",
+    "title": "CVE-2026-141284: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation. CVSS 7.1 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-141284"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.1,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "8ee1216ad643838b",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136239",
+    "title": "CVE-2026-136239: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to bypass security restrictions due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to bypass security restrictions due to improper access control. CVSS 8.3 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136239"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.3,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "cfebea903a852d9b",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136659",
+    "title": "CVE-2026-136659: IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to bypass security restrictions due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to bypass security restrictions due to improper authorization. CVSS 3.1 LOW. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136659"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 3.1,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "3fb98501e8cdabe5",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136662",
+    "title": "CVE-2026-136662: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper access control. CVSS 8.8 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136662"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "fc3413aebec85aba",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141292",
+    "title": "CVE-2026-141292: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote attacker to cause a denial of service due to uncontrolled resource…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote attacker to cause a denial of service due to uncontrolled resource consumption. CVSS 7.5 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-141292"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.5,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "0bee5eb426917e13",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136645",
+    "title": "CVE-2026-136645: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper authorization.",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper authorization. CVSS 6.5 MEDIUM. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136645"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d9fd2dbd76ce8e7c",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136646",
+    "title": "CVE-2026-136646: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access control. CVSS 7.5 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-136646"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.5,
+      "kev": false,
+      "matched_keyword": "Langflow",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "2c00cb3c6f18235b",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140345",
+    "title": "CVE-2026-140345: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access…",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access control. CVSS 8.2 HIGH. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-140345"
+    ],
+    "discovered_at": "2026-12-17T21:14:00.713Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.2,
+      "kev": false,
+      "matched_keyword": "Langflow",
       "incident_date": "2026-12-17",
       "ai_hint": true
     }
