@@ -79,16 +79,16 @@
     "source_id": "hn",
     "origin": "news",
     "url": "https://browsesafe.perplexity.ai/leaderboard",
-    "title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
-    "published_at": "2026-12-08",
+    "title": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark",
+    "published_at": "2026-12-17",
     "publisher": "browsesafe.perplexity.ai",
-    "hint": "BrowseSafe++ leaderboard: prompt-injection detection on HTML, Markdown, accessibility-tree and screenshot views, and adaptive attack success on browser agents.",
+    "hint": "Hey There ! Martin gehrken here :) Im a litle LLM developer from a litle company in germany. recently we archived rank one on text and picture prompt injection sefety on perplexitys benchmark \"I've just reviewed and approved it, and the updated results should be publicly available shortly. Congratulations on the impressive results!\" -perplexity.ai We also Benched every other Open benchmark out there and archive rank 1 on 16 of 17 benches. Also we are able to detect unvisible pixel attacks wich as far as we know noone else was able till now ( only random statistical detection) <3 regards from…",
     "cve_ids": [],
     "discovered_at": "2026-12-08T13:17:50.176Z",
     "extra": {
-      "hn_id": "50805472",
-      "points": 6,
-      "comments": 1,
+      "hn_id": "50928664",
+      "points": 1,
+      "comments": 0,
       "query": "prompt injection",
       "ai_hint": true
     }
@@ -9341,6 +9341,150 @@
       "comments": 0,
       "query": "data breach",
       "ai_hint": false
+    }
+  },
+  {
+    "key": "7f2defb0adf2267b",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "published_at": "2026-12-17",
+    "publisher": "BleepingComputer",
+    "hint": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T02:24:04.314Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e75b2bb73faff983",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers",
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "published_at": "2026-12-16",
+    "publisher": "BleepingComputer",
+    "hint": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T02:24:04.315Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d098d7cef8ce854a",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+    "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+    "published_at": "2026-12-16",
+    "publisher": "Dark Reading",
+    "hint": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T02:24:05.218Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b6fa6f5d6f26b39c",
+    "source_id": "unit42",
+    "origin": "news",
+    "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats",
+    "title": "The Future of OAuth Threats",
+    "published_at": "2026-12-16",
+    "publisher": "Unit 42",
+    "hint": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T02:24:06.553Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "c8fddbd586b05999",
+    "source_id": "ghsa",
+    "origin": "seed_ghsa",
+    "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+    "title": "CVE-2026-59719: vllm: Oversized images can exhaust server memory and disrupt service",
+    "published_at": "2026-12-16",
+    "publisher": "GitHub Advisory Database",
+    "hint": "## Summary\n\nThe vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.\n\n## Details\n\nThe loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing a vLLM pixel limit. Decoding can allocate substantially more memory than the encoded file occupies.\n\n## Impact\n\nExhausting host memory can terminate the API worker and interrupt service for other requests.\n\n## Affected versions\n\nThis affects `vllm` versions `< 0.25.0`. The first fixed release is…",
+    "cve_ids": [
+      "CVE-2026-59719"
+    ],
+    "discovered_at": "2026-12-17T02:24:07.013Z",
+    "extra": {
+      "classifier_hint": "GitHub Security Advisory for an allow-listed AI package. In scope as attack_on_ai / infra_vuln (or supply_chain for malicious packages); severity 2 unless exploitation is confirmed (3). incident_date is the published date.",
+      "ghsa_id": "GHSA-v267-gpq6-pvhv",
+      "severity": "high",
+      "ecosystem": "pip",
+      "incident_date": "2026-12-16",
+      "vulnerabilities": [
+        {
+          "package": "vllm",
+          "ecosystem": "pip",
+          "range": "< 0.25.0",
+          "first_patched": "0.25.0"
+        }
+      ],
+      "cvss": null,
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "2b02b6853820b109",
+    "source_id": "ghsa",
+    "origin": "seed_ghsa",
+    "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+    "title": "CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+    "published_at": "2026-12-16",
+    "publisher": "GitHub Advisory Database",
+    "hint": "## Summary\n\nAn explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.\n\n## Details\n\nThe frontend performed truncation after tokenization when a request selected a truncation side explicitly. That path skipped an earlier text-length check, leaving the amount of tokenizer work dependent on the full prompt text.\n\n## Impact\n\nExcessive tokenizer work can consume frontend CPU and memory and delay or interrupt other requests.\n\n## Affected versions\n\nThis affects `vllm` versions `>= 0.22.0, < 0.25.0`. The first fixed release is…",
+    "cve_ids": [
+      "CVE-2026-59718"
+    ],
+    "discovered_at": "2026-12-17T02:24:07.013Z",
+    "extra": {
+      "classifier_hint": "GitHub Security Advisory for an allow-listed AI package. In scope as attack_on_ai / infra_vuln (or supply_chain for malicious packages); severity 2 unless exploitation is confirmed (3). incident_date is the published date.",
+      "ghsa_id": "GHSA-984c-w4rc-mv87",
+      "severity": "medium",
+      "ecosystem": "pip",
+      "incident_date": "2026-12-16",
+      "vulnerabilities": [
+        {
+          "package": "vllm",
+          "ecosystem": "pip",
+          "range": ">= 0.22.0, < 0.25.0",
+          "first_patched": "0.25.0"
+        }
+      ],
+      "cvss": 6.5,
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "04b84f60d988107c",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154420",
+    "title": "CVE-2026-154420: A vulnerability was detected in langgenius dify up to 1.21.0.",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "A vulnerability was detected in langgenius dify up to 1.21.0. The affected element is the function check_workspace_member_invite_permission in the library api/libs/workspace_permission.py of the component Workspace Member Invitation Authorization. Performing a manipulation results in incorrect authorization. The attack can be initiated remotely. The pull request to fix this issue awaits acceptance. CVSS 5.1 MEDIUM. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-154420"
+    ],
+    "discovered_at": "2026-12-17T02:25:46.753Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.1,
+      "kev": false,
+      "matched_keyword": "Dify",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
     }
   }
 ]
