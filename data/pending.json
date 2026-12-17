@@ -9486,5 +9486,232 @@
       "incident_date": "2026-12-17",
       "ai_hint": true
     }
+  },
+  {
+    "key": "7852360d63cf3c33",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.586Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7829509fb294d566",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.586Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "13cb8a387c28fb83",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.586Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d8320cc8fccaf298",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.586Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bd106659f970e724",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+    "cve_ids": [
+      "CVE-2026-142383"
+    ],
+    "discovered_at": "2026-12-17T09:47:35.586Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f999c1ba40bf221c",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.586Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1a6a70dd61b1015d",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+    "published_at": "2026-12-17",
+    "publisher": "Dark Reading",
+    "hint": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.820Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "179160e853673662",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent",
+    "title": "Harness automates container image hardening to accelerate zero-day remediation",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation results developers can review before approving each change. Vulnerabilities are arriving faster than organizations can remediate. More than 100,000 CVEs have been published so far this year, more than double the 2025 total, and the number of vulnerabilities recorded as exploited has doubled as well. Security … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.906Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "acc51546e827f28e",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/ai-agent-privacy-device",
+    "title": "What you type can leak when AI agents train on your device",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not. The agents were trained with federated learning, a method proposed to protect … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.906Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "eab0eb6815df4965",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management",
+    "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The remediation deadline is not the hard part. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your environment. The KEV Catalog has become one of the most important sources of vulnerability intelligence for security … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.906Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f5d3beacca8eeed0",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox",
+    "title": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "Growing malware and phishing workloads present security leaders with a difficult question: How can their SOC handle more threats without continually expanding resources? Analysts spend considerable time validating threats, enriching indicators, and correlating evidence across disconnected tools. Growing alert queues, unnecessary escalations, and longer response times increase organizational exposure while leaving less capacity for proactive defense. ANY.RUN combines interactive malware analysis with real-world threat intelligence to help SOCs accelerate investigations, improve detection…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.906Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "640e746f101f67cc",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report",
+    "title": "Security advisories aren’t always the starting gun for exploitation",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability. Share of organizations probed per month, top 15 vulnerabilities, Q3 2026 (Source: Fastly) Researchers examined six web application vulnerabilities disclosed between late August and late October 2026. Two attracted activity before vendors published their advisories. … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.906Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1e67adb558c00aee",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model",
+    "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks. Access comes with vetting Titanium is available only through Fairwind Beacon, a new tier of … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.906Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "19fb9d334920b5e4",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026",
+    "title": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list. Of the 409,080 flaws published as CVEs, the ID numbers given to publicly known bugs, 625 turn up in cyber insurance loss records. The security company calls them FIREs, short for Financial Risk Exposures. More than half sit in three places: VPNs and firewalls, business applications and web servers, and the tools IT teams … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.906Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fb18cd0435952275",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/github-actions-workflow-security",
+    "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "On March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysis later counted 218 repositories that leaked secrets this way. In May 2026 the same move hit two more actions, … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T09:47:35.906Z",
+    "extra": {
+      "ai_hint": false
+    }
   }
 ]
