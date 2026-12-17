@@ -9713,5 +9713,382 @@
     "extra": {
       "ai_hint": false
     }
+  },
+  {
+    "key": "4404b07c905f26eb",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/redis-development-systems-hacked-customer-data-exposed",
+    "title": "Redis Development Systems Hacked, Customer Data Exposed",
+    "published_at": "2026-12-17",
+    "publisher": "SecurityWeek",
+    "hint": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.662Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d858884d74ceb4f4",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people",
+    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+    "published_at": "2026-12-17",
+    "publisher": "SecurityWeek",
+    "hint": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.662Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0c1d4ffefa789fa1",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks",
+    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+    "published_at": "2026-12-17",
+    "publisher": "SecurityWeek",
+    "hint": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.",
+    "cve_ids": [
+      "CVE-2026-131524"
+    ],
+    "discovered_at": "2026-12-17T16:33:45.662Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b09c0c094f16eb71",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability",
+    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+    "published_at": "2026-12-17",
+    "publisher": "SecurityWeek",
+    "hint": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.662Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "da0def14cebf7629",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability",
+    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+    "published_at": "2026-12-17",
+    "publisher": "SecurityWeek",
+    "hint": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.",
+    "cve_ids": [
+      "CVE-2026-145705"
+    ],
+    "discovered_at": "2026-12-17T16:33:45.662Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a82e564db209e945",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.734Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7df030751b5ec488",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.734Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f0b359787748b7df",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.734Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f585c5791cb60ecd",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.734Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "09daa46bdf04485b",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.734Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d5942b39bff049f3",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "published_at": "2026-12-17",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.734Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "5bda35eb4d846427",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "published_at": "2026-12-17",
+    "publisher": "BleepingComputer",
+    "hint": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.739Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "eab27b37560610a6",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited",
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "published_at": "2026-12-17",
+    "publisher": "BleepingComputer",
+    "hint": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.739Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "dec7570421040eb3",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "published_at": "2026-12-17",
+    "publisher": "BleepingComputer",
+    "hint": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.739Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "8bf04eadc58625fb",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices",
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "published_at": "2026-12-17",
+    "publisher": "BleepingComputer",
+    "hint": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.739Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9acf71d2bf8ffb18",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit",
+    "title": "Vibecoding comes to the mercenary spyware business",
+    "published_at": "2026-12-17",
+    "publisher": "CyberScoop",
+    "hint": "Candiru’s use of AI might have helped researchers uncover an exploit, but it could be a sign of things to come, with firms becoming more agile.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.784Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "39b1fcc8857dbdf7",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos",
+    "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. “This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of … More →",
+    "cve_ids": [
+      "CVE-2026-131524"
+    ],
+    "discovered_at": "2026-12-17T16:33:45.830Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "27936b415160e63d",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm",
+    "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came onto the researchers’ radar in mid-March 2026, when it hit the same organization with an earlier bootkit-style tool meant to … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.830Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0e301cdf6e378a80",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email",
+    "title": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
+    "published_at": "2026-12-17",
+    "publisher": "Help Net Security",
+    "hint": "Ironscales announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail. AI assistants now read, summarize and act on employees’ email, and attackers have started writing email for them: hidden text a person never sees, telling … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.830Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "20121af2d2fe63d0",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/belarus-silver-fox-china-malware",
+    "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+    "published_at": "2026-12-17",
+    "publisher": "The Record",
+    "hint": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.889Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ea27dcd337a51427",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/germany-android-malware-infection",
+    "title": "Germany commandeers Android malware to alert victims to device infections",
+    "published_at": "2026-12-17",
+    "publisher": "The Record",
+    "hint": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.889Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "83d6fe601a0834a0",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+    "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+    "published_at": "2026-12-17",
+    "publisher": "The Record",
+    "hint": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:45.889Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "eef4f661f0664475",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://trust.barracuda.com/security/cve-2026-151754",
+    "title": "Barracuda ESG exploited zero-day: log injection to root, CVSS 9.2",
+    "published_at": "2026-12-17",
+    "publisher": "trust.barracuda.com",
+    "hint": "",
+    "cve_ids": [],
+    "discovered_at": "2026-12-17T16:33:51.999Z",
+    "extra": {
+      "hn_id": "50933804",
+      "points": 1,
+      "comments": 0,
+      "query": "zero-day",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9e1cbe0810e554c5",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154864",
+    "title": "CVE-2026-154864: A security vulnerability has been detected in BerriAI LiteLLM up to 1.114.0.",
+    "published_at": "2026-12-17",
+    "publisher": "NVD",
+    "hint": "A security vulnerability has been detected in BerriAI LiteLLM up to 1.114.0. Affected is the function get_assistants/create_assistant/delete_assistant/create_threads/get_thread/add_messages/get_messages/run_thread of the file litellm/proxy/proxy_server.py of the component Assistants API endpoint. The manipulation leads to missing authorization. The attack may be initiated remotely. The vendor was contacted early about this disclosure but did not respond in any way. CVSS 5.3 MEDIUM. Published 2026-12-17.",
+    "cve_ids": [
+      "CVE-2026-154864"
+    ],
+    "discovered_at": "2026-12-17T16:34:59.554Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.3,
+      "kev": false,
+      "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-17",
+      "ai_hint": true
+    }
   }
 ]
