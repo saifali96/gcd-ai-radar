@@ -11984,5 +11984,86 @@
       "incident_date": "2026-12-17",
       "ai_hint": true
     }
+  },
+  {
+    "key": "e20f692d93d667d9",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "published_at": "2026-12-18",
+    "publisher": "The Hacker News",
+    "hint": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+    "cve_ids": [
+      "CVE-2026-138442"
+    ],
+    "discovered_at": "2026-12-18T06:34:29.518Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7ad7d1ad5b679869",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "The Hacker News",
+    "hint": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+    "cve_ids": [
+      "CVE-2026-152654"
+    ],
+    "discovered_at": "2026-12-18T06:34:29.518Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "559a1aa04ff3deee",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "published_at": "2026-12-18",
+    "publisher": "The Hacker News",
+    "hint": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+    "cve_ids": [
+      "CVE-2026-149556"
+    ],
+    "discovered_at": "2026-12-18T06:34:29.518Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ce74cb9161e2a9c1",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam",
+    "title": "The scam invoice that got almost everything right",
+    "published_at": "2026-12-18",
+    "publisher": "Help Net Security",
+    "hint": "In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead. Skean explains how the attacker likely pieced together the details from a networking profile, business filings, permit records and a licensing directory. He ranks where scammers … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-18T06:34:29.974Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "44188b915f888e48",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities",
+    "title": "Old OT vulnerabilities can stay dangerous for years",
+    "published_at": "2026-12-18",
+    "publisher": "Help Net Security",
+    "hint": "Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after they became public. Researchers worked from the records of CISA, the federal cybersecurity agency, which keeps a catalog of vulnerabilities known to have been exploited. The catalog covers … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-18T06:34:29.974Z",
+    "extra": {
+      "ai_hint": false
+    }
   }
 ]
