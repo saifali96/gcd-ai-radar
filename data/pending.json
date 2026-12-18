@@ -12037,21 +12037,6 @@
     }
   },
   {
-    "key": "ce74cb9161e2a9c1",
-    "source_id": "helpnetsecurity",
-    "origin": "news",
-    "url": "https://helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam",
-    "title": "The scam invoice that got almost everything right",
-    "published_at": "2026-12-18",
-    "publisher": "Help Net Security",
-    "hint": "In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead. Skean explains how the attacker likely pieced together the details from a networking profile, business filings, permit records and a licensing directory. He ranks where scammers … More →",
-    "cve_ids": [],
-    "discovered_at": "2026-12-18T06:34:29.974Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
     "key": "44188b915f888e48",
     "source_id": "helpnetsecurity",
     "origin": "news",
@@ -12060,6 +12045,21 @@
     "published_at": "2026-12-18",
     "publisher": "Help Net Security",
     "hint": "Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after they became public. Researchers worked from the records of CISA, the federal cybersecurity agency, which keeps a catalog of vulnerabilities known to have been exploited. The catalog covers … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-18T06:34:29.974Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ce74cb9161e2a9c1",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam",
+    "title": "The scam invoice that got almost everything right",
+    "published_at": "2026-12-18",
+    "publisher": "Help Net Security",
+    "hint": "In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead. Skean explains how the attacker likely pieced together the details from a networking profile, business filings, permit records and a licensing directory. He ranks where scammers … More →",
     "cve_ids": [],
     "discovered_at": "2026-12-18T06:34:29.974Z",
     "extra": {
@@ -12510,21 +12510,6 @@
     }
   },
   {
-    "key": "3f7cfb7c7d371236",
-    "source_id": "thn",
-    "origin": "news",
-    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-    "published_at": "2026-12-18",
-    "publisher": "The Hacker News",
-    "hint": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
-    "cve_ids": [],
-    "discovered_at": "2026-12-18T18:53:45.730Z",
-    "extra": {
-      "ai_hint": true
-    }
-  },
-  {
     "key": "76687b0fff96a887",
     "source_id": "thn",
     "origin": "news",
@@ -12539,6 +12524,21 @@
     "discovered_at": "2026-12-18T18:53:45.730Z",
     "extra": {
       "ai_hint": false
+    }
+  },
+  {
+    "key": "3f7cfb7c7d371236",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "published_at": "2026-12-18",
+    "publisher": "The Hacker News",
+    "hint": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+    "cve_ids": [],
+    "discovered_at": "2026-12-18T18:53:45.730Z",
+    "extra": {
+      "ai_hint": true
     }
   },
   {
@@ -13063,6 +13063,360 @@
       "cvss": 7.8,
       "kev": false,
       "matched_keyword": "Claude Code",
+      "incident_date": "2026-12-18",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "588c001b9638e4b9",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "published_at": "2026-12-18",
+    "publisher": "BleepingComputer",
+    "hint": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-18T22:47:06.567Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7fd24f8855e83126",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "published_at": "2026-12-18",
+    "publisher": "BleepingComputer",
+    "hint": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-18T22:47:06.567Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "483e3e2dca3a8c93",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "published_at": "2026-12-18",
+    "publisher": "BleepingComputer",
+    "hint": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-18T22:47:06.568Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0ababcd0dd4774eb",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+    "published_at": "2026-12-18",
+    "publisher": "Dark Reading",
+    "hint": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-18T22:47:07.089Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e3ac9021709e0bd6",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146857",
+    "title": "CVE-2026-146857: Mitel MiCollab — Mitel MiCollab SQL Injection Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "CISA",
+    "hint": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-18: exploitation confirmed. Required action: Apply mitigations in accordance with…",
+    "cve_ids": [
+      "CVE-2026-146857"
+    ],
+    "discovered_at": "2026-12-18T22:47:10.044Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-21",
+      "ransomware": false,
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a6f021ff03ba6328",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146888",
+    "title": "CVE-2026-146888: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "CISA",
+    "hint": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-18: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD…",
+    "cve_ids": [
+      "CVE-2026-146888"
+    ],
+    "discovered_at": "2026-12-18T22:47:10.044Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-21",
+      "ransomware": false,
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "69f5cd9fe5686e78",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155112",
+    "title": "CVE-2026-155112: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "CISA",
+    "hint": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-18: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions,…",
+    "cve_ids": [
+      "CVE-2026-155112"
+    ],
+    "discovered_at": "2026-12-18T22:47:10.044Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-21",
+      "ransomware": false,
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4ec2d973ecdfd54d",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146868",
+    "title": "CVE-2026-146868: Mitel MiCollab and MiVoice — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "CISA",
+    "hint": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services. Added to the CISA…",
+    "cve_ids": [
+      "CVE-2026-146868"
+    ],
+    "discovered_at": "2026-12-18T22:47:10.044Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-21",
+      "ransomware": false,
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b318d65197019b6e",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155117",
+    "title": "CVE-2026-155117: Mitel MiCollab — Mitel MiCollab Untrusted Search Path Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "CISA",
+    "hint": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-18: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics…",
+    "cve_ids": [
+      "CVE-2026-155117"
+    ],
+    "discovered_at": "2026-12-18T22:47:10.044Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-21",
+      "ransomware": false,
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "cf105637405f2f06",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155111",
+    "title": "CVE-2026-155111: Mitel MiCollab — Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "CISA",
+    "hint": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-18:…",
+    "cve_ids": [
+      "CVE-2026-155111"
+    ],
+    "discovered_at": "2026-12-18T22:47:10.044Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-21",
+      "ransomware": false,
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f0c5a306d19fd98a",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859",
+    "title": "CVE-2026-146859: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "CISA",
+    "hint": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-18: exploitation confirmed. Required action: Apply mitigations in…",
+    "cve_ids": [
+      "CVE-2026-146859"
+    ],
+    "discovered_at": "2026-12-18T22:47:10.044Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-21",
+      "ransomware": false,
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f891ae22b38fac2c",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152070",
+    "title": "CVE-2026-152070: Acronis Acronis Backup — Acronis Backup Improper Authorization Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "CISA",
+    "hint": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-18: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the…",
+    "cve_ids": [
+      "CVE-2026-152070"
+    ],
+    "discovered_at": "2026-12-18T22:47:10.044Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-01",
+      "ransomware": false,
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e43a8a6e365955b6",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879",
+    "title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "CISA",
+    "hint": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-18: exploitation confirmed. Required action: Apply mitigations in…",
+    "cve_ids": [
+      "CVE-2026-146879"
+    ],
+    "discovered_at": "2026-12-18T22:47:10.044Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-21",
+      "ransomware": false,
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ca183ae9655c42d0",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079",
+    "title": "CVE-2026-152079: Acronis Acronis Backup — Acronis Backup OS Command Injection Vulnerability",
+    "published_at": "2026-12-18",
+    "publisher": "CISA",
+    "hint": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-18: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are…",
+    "cve_ids": [
+      "CVE-2026-152079"
+    ],
+    "discovered_at": "2026-12-18T22:47:10.044Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-01",
+      "ransomware": false,
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bbac5112dcd356e3",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920",
+    "title": "CVE-2026-155920: llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows…",
+    "published_at": "2026-12-18",
+    "publisher": "NVD",
+    "hint": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor whose nb[0] is 0 feeding a GGML_OP_DUP node to read and write server process memory. CVSS 9.3 CRITICAL. Published 2026-12-18.",
+    "cve_ids": [
+      "CVE-2026-155920"
+    ],
+    "discovered_at": "2026-12-18T22:48:03.166Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 9.3,
+      "kev": false,
+      "matched_keyword": "llama.cpp",
+      "incident_date": "2026-12-18",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7dd5de019bbfd539",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155917",
+    "title": "CVE-2026-155917: ComfyUI-Easy-Use 1.3.6 through 1.4.2 contains an eval injection vulnerability in evaluate_formula() that allows attackers to…",
+    "published_at": "2026-12-18",
+    "publisher": "NVD",
+    "hint": "ComfyUI-Easy-Use 1.3.6 through 1.4.2 contains an eval injection vulnerability in evaluate_formula() that allows attackers to execute Python code via formula widget values. Attackers can craft a workflow with easy simpleMath or easy simpleMathDual nodes that traverses object subclasses to reach the os module, executing code with ComfyUI process privileges. CVSS 8.5 HIGH. Published 2026-12-18.",
+    "cve_ids": [
+      "CVE-2026-155917"
+    ],
+    "discovered_at": "2026-12-18T22:48:43.316Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.5,
+      "kev": false,
+      "matched_keyword": "ComfyUI",
       "incident_date": "2026-12-18",
       "ai_hint": true
     }
