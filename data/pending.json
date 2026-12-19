@@ -13469,5 +13469,20 @@
       "query": "data breach",
       "ai_hint": false
     }
+  },
+  {
+    "key": "2203b0ee8bb5c4f9",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks",
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "published_at": "2026-12-19",
+    "publisher": "SecurityWeek",
+    "hint": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-19T14:09:54.059Z",
+    "extra": {
+      "ai_hint": false
+    }
   }
 ]
