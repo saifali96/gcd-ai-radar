@@ -12027,7 +12027,7 @@
     "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
     "published_at": "2026-12-18",
     "publisher": "The Hacker News",
-    "hint": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
+    "hint": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:",
     "cve_ids": [
       "CVE-2026-149556"
     ],
@@ -13419,6 +13419,55 @@
       "matched_keyword": "ComfyUI",
       "incident_date": "2026-12-18",
       "ai_hint": true
+    }
+  },
+  {
+    "key": "2bccd793874989e3",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "published_at": "2026-12-19",
+    "publisher": "The Hacker News",
+    "hint": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
+    "cve_ids": [],
+    "discovered_at": "2026-12-19T07:54:11.430Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "fb7a1aeafc6003be",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "published_at": "2026-12-19",
+    "publisher": "The Hacker News",
+    "hint": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+    "cve_ids": [],
+    "discovered_at": "2026-12-19T07:54:11.430Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c4557dd864209ef1",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://msn.com/en-us/news/other/kmart-and-patagonia-among-the-latest-popular-retailers-caught-up-in-wave-of-australian-cyberattacks/ar-AA2jTyTz",
+    "title": "Yotpo data breach (Patagonia, Kmart, etc.)",
+    "published_at": "2026-12-19",
+    "publisher": "msn.com",
+    "hint": "",
+    "cve_ids": [],
+    "discovered_at": "2026-12-19T07:54:19.123Z",
+    "extra": {
+      "hn_id": "50960824",
+      "points": 3,
+      "comments": 1,
+      "query": "data breach",
+      "ai_hint": false
     }
   }
 ]
