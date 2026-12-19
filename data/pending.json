@@ -13514,5 +13514,24 @@
     "extra": {
       "ai_hint": false
     }
+  },
+  {
+    "key": "02cab4080cb73ce5",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://letemps.ch/en/cyber/cybersecurity/rolex-the-latest-victim-of-an-unprecedented-wave-of-data-theft-sweeping-switzerland",
+    "title": "Rolex SA confirms data breach including personal information",
+    "published_at": "2026-12-19",
+    "publisher": "letemps.ch",
+    "hint": "Contacted by \"Le Temps\", the multinational acknowledged on Saturday that it had had data stolen. The relevant authorities have been informed",
+    "cve_ids": [],
+    "discovered_at": "2026-12-19T22:08:09.413Z",
+    "extra": {
+      "hn_id": "50970060",
+      "points": 2,
+      "comments": 1,
+      "query": "data breach",
+      "ai_hint": false
+    }
   }
 ]
