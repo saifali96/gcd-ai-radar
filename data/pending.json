@@ -13614,5 +13614,27 @@
       "query": "data breach",
       "ai_hint": false
     }
+  },
+  {
+    "key": "a7e0c02a6f2804c9",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156181",
+    "title": "CVE-2026-156181: BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request…",
+    "published_at": "2026-12-20",
+    "publisher": "NVD",
+    "hint": "BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery vulnerability because the Gemini managed agents /v1beta/agents routes do not restrict caller-supplied request fields such as the provider endpoint. Any API key holder can make the proxy send requests to internal network services and read the responses, exposing internal data and credentials. CVSS 8.7 HIGH. Published 2026-12-20.",
+    "cve_ids": [
+      "CVE-2026-156181"
+    ],
+    "discovered_at": "2026-12-20T21:37:07.888Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.7,
+      "kev": false,
+      "matched_keyword": "LiteLLM",
+      "incident_date": "2026-12-20",
+      "ai_hint": true
+    }
   }
 ]
