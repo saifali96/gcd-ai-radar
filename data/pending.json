@@ -13576,5 +13576,43 @@
       "domain": "nestle.com",
       "ai_hint": false
     }
+  },
+  {
+    "key": "95bf98d220154f9e",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://lilt.work/",
+    "title": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
+    "published_at": "2026-12-20",
+    "publisher": "lilt.work",
+    "hint": "I've been building a self-hostable AI workspace with an internal app builder, agents, MCP/webhook support, and controls to address the Lethal Trifecta. https://lilt.work I've helped many friends and past colleagues use AI for their businesses. Nearly all of them have expressed concerns about security and privacy. So, I gave them a tool they could self-host. Self-hosting, however, doesn't prevent agents from prompt injection. Lilt addresses this by deterministically requiring human approval for tool-call combinations that violate the Lethal Trifecta [2] (a path for data exfiltration, exposure…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-20T17:46:28.766Z",
+    "extra": {
+      "hn_id": "50977707",
+      "points": 4,
+      "comments": 2,
+      "query": "prompt injection",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d90bfe60aa812ed4",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach",
+    "title": "State Department takes systems offline over potential data breach: Report",
+    "published_at": "2026-12-20",
+    "publisher": "thehill.com",
+    "hint": "",
+    "cve_ids": [],
+    "discovered_at": "2026-12-20T17:46:34.968Z",
+    "extra": {
+      "hn_id": "50976579",
+      "points": 3,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
   }
 ]
