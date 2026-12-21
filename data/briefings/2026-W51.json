@@ -1,0 +1,70 @@
+{
+  "week": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "counts": {
+    "records": 0,
+    "incidents": 0,
+    "real_world": 0,
+    "disclosed_vulnerabilities": 0,
+    "by_type": {
+      "attack_on_ai": 0,
+      "ai_enabled_attack": 0
+    },
+    "by_family": {
+      "injection": 0,
+      "infra": 0,
+      "exposure": 0,
+      "agent": 0,
+      "supply": 0,
+      "social": 0,
+      "offense": 0,
+      "other": 0
+    },
+    "by_severity": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    }
+  },
+  "previous": {
+    "week": "2026-W50",
+    "incidents": 23,
+    "real_world": 2,
+    "disclosed_vulnerabilities": 9
+  },
+  "deltas": {
+    "incidents": {
+      "now": 0,
+      "before": 23,
+      "change": -23,
+      "pct": -100
+    },
+    "real_world": {
+      "now": 0,
+      "before": 2,
+      "change": -2,
+      "pct": -100
+    },
+    "disclosed_vulnerabilities": {
+      "now": 0,
+      "before": 9,
+      "change": -9,
+      "pct": -100
+    }
+  },
+  "busiest_family": null,
+  "top_targets": [],
+  "notable": [],
+  "generated_at": "2026-12-21T16:16:52.679Z",
+  "narrative": null,
+  "notes": [
+    "No records were first reported this week, so there is nothing to narrate."
+  ],
+  "dataset": {
+    "records": 2538,
+    "incidents": 816,
+    "last_collector_run": "2026-12-21T10:14:39.084Z"
+  }
+}
