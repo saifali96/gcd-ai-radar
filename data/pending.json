@@ -16039,5 +16039,205 @@
       "incident_date": "2026-12-22",
       "ai_hint": true
     }
+  },
+  {
+    "key": "67bc015e92ead805",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users",
+    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+    "published_at": "2026-12-22",
+    "publisher": "SecurityWeek",
+    "hint": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T21:28:43.978Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4e3d83064b283916",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "published_at": "2026-12-22",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T21:28:44.031Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7633dadf49bd0560",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "published_at": "2026-12-22",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T21:28:44.031Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b0131a4859cc532a",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "published_at": "2026-12-22",
+    "publisher": "The Hacker News",
+    "hint": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T21:28:44.031Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d397d73a63538cc8",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
+    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+    "published_at": "2026-12-22",
+    "publisher": "BleepingComputer",
+    "hint": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T21:28:44.056Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "17e9cae0bcc89d30",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "published_at": "2026-12-22",
+    "publisher": "BleepingComputer",
+    "hint": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T21:28:44.056Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "3e9c6ee4d1003fd5",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/uk-labor-party-data-breach",
+    "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+    "published_at": "2026-12-22",
+    "publisher": "The Record",
+    "hint": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T21:28:44.188Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "73a24e96f7eae660",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft",
+    "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+    "published_at": "2026-12-22",
+    "publisher": "CyberScoop",
+    "hint": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T21:28:44.254Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "26ba8a4aaf3f40a6",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup",
+    "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+    "published_at": "2026-12-22",
+    "publisher": "CyberScoop",
+    "hint": "The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T21:28:44.254Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5738a33d107b9794",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+    "published_at": "2026-12-22",
+    "publisher": "Dark Reading",
+    "hint": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T21:28:44.359Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5eba4b1ed48e6979",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459",
+    "title": "CVE-2026-145459: Apple iOS and iPadOS — Apple iOS and iPadOS SQL Injection Vulnerability",
+    "published_at": "2026-12-22",
+    "publisher": "CISA",
+    "hint": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-22: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+    "cve_ids": [
+      "CVE-2026-145459"
+    ],
+    "discovered_at": "2026-12-22T21:28:46.956Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-22",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-25",
+      "ransomware": false,
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e2bef444703bfaa7",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-138442",
+    "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "published_at": "2026-12-22",
+    "publisher": "CISA",
+    "hint": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-22: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements”…",
+    "cve_ids": [
+      "CVE-2026-138442"
+    ],
+    "discovered_at": "2026-12-22T21:28:46.956Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-22",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-25",
+      "ransomware": false,
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "ai_hint": true
+    }
   }
 ]
