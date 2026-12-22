@@ -12311,21 +12311,6 @@
     }
   },
   {
-    "key": "ccc598d6fc97faff",
-    "source_id": "helpnetsecurity",
-    "origin": "news",
-    "url": "https://helpnetsecurity.com/2026/12/18/persona-voice-attestation",
-    "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
-    "published_at": "2026-12-18",
-    "publisher": "Help Net Security",
-    "hint": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account or approving a transfer. This helps businesses confirm that the person they verified is present and explicitly approves the action while giving users a chance to spot a scam before proceeding. “Businesses need to know whether the … More →",
-    "cve_ids": [],
-    "discovered_at": "2026-12-18T13:51:56.694Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
     "key": "2fa246054d015d64",
     "source_id": "helpnetsecurity",
     "origin": "news",
@@ -12337,6 +12322,21 @@
     "cve_ids": [
       "CVE-2026-151754"
     ],
+    "discovered_at": "2026-12-18T13:51:56.694Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ccc598d6fc97faff",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/18/persona-voice-attestation",
+    "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
+    "published_at": "2026-12-18",
+    "publisher": "Help Net Security",
+    "hint": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account or approving a transfer. This helps businesses confirm that the person they verified is present and explicitly approves the action while giving users a chance to spot a scam before proceeding. “Businesses need to know whether the … More →",
+    "cve_ids": [],
     "discovered_at": "2026-12-18T13:51:56.694Z",
     "extra": {
       "ai_hint": false
@@ -14505,6 +14505,293 @@
       "kev": false,
       "matched_keyword": "SGLang",
       "incident_date": "2026-12-21",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "74c751117afec857",
+    "source_id": "krebs",
+    "origin": "news",
+    "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge",
+    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "published_at": "2026-12-21",
+    "publisher": "Krebs on Security",
+    "hint": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.143Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d4ab6c418a039f19",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "published_at": "2026-12-21",
+    "publisher": "BleepingComputer",
+    "hint": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.193Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b8f736ba84a1ff98",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info",
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "published_at": "2026-12-21",
+    "publisher": "BleepingComputer",
+    "hint": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.193Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e43d861a90e2c88d",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies",
+    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+    "published_at": "2026-12-21",
+    "publisher": "BleepingComputer",
+    "hint": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.193Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "dfc95b7439e7db3d",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "published_at": "2026-12-21",
+    "publisher": "The Hacker News",
+    "hint": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.228Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9559a4de8ecef263",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+    "published_at": "2026-12-21",
+    "publisher": "The Hacker News",
+    "hint": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.228Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9adcd3568737c0bc",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "published_at": "2026-12-21",
+    "publisher": "The Hacker News",
+    "hint": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.228Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "31472bf1e9224a6e",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "published_at": "2026-12-21",
+    "publisher": "The Hacker News",
+    "hint": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.228Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bd1773861a44df07",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene",
+    "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
+    "published_at": "2026-12-21",
+    "publisher": "CyberScoop",
+    "hint": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.282Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1a291d31b340ea38",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged",
+    "title": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
+    "published_at": "2026-12-21",
+    "publisher": "CyberScoop",
+    "hint": "Federal prosecutors charged the men with running BreachForums and extorting dozens of companies under the ShinyHunters moniker, demanding more than $30 million in ransoms.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.282Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "996a2b0ffaad8494",
+    "source_id": "openai",
+    "origin": "news",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "published_at": "2026-12-21",
+    "publisher": "OpenAI",
+    "hint": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.514Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "0eef6dfb5a0bd2a8",
+    "source_id": "ms-security",
+    "origin": "news",
+    "url": "https://microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks",
+    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+    "published_at": "2026-12-21",
+    "publisher": "Microsoft Security",
+    "hint": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.899Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e3b1faadbd99b700",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+    "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+    "published_at": "2026-12-21",
+    "publisher": "Dark Reading",
+    "hint": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.952Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "56df26cfae49c07a",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+    "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+    "published_at": "2026-12-21",
+    "publisher": "Dark Reading",
+    "hint": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:24.952Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "46150f97ea00bee4",
+    "source_id": "unit42",
+    "origin": "news",
+    "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks",
+    "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+    "published_at": "2026-12-21",
+    "publisher": "Unit 42",
+    "hint": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T00:34:26.296Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "08b4115fd6af7086",
+    "source_id": "ghsa",
+    "origin": "seed_ghsa",
+    "url": "https://github.com/advisories/GHSA-5wmf-76f4-cg47",
+    "title": "CVE-2026-51995: mcp-remote OAuth authorization-server metadata allows blind SSRF",
+    "published_at": "2026-09-24",
+    "publisher": "GitHub Advisory Database",
+    "hint": "An issue in mcp-remote 0.1.32 through 0.1.38 allows a remote attacker to obtain sensitive information via the src/lib/authorization-server-metadata.ts, src/lib/utils.ts components Severity high. Affects mcp-remote >= 0.1.32, <= 0.1.38.",
+    "cve_ids": [
+      "CVE-2026-51995"
+    ],
+    "discovered_at": "2026-12-22T00:34:27.209Z",
+    "extra": {
+      "classifier_hint": "GitHub Security Advisory for an allow-listed AI package. In scope as attack_on_ai / infra_vuln (or supply_chain for malicious packages); severity 2 unless exploitation is confirmed (3). incident_date is the published date.",
+      "ghsa_id": "GHSA-5wmf-76f4-cg47",
+      "severity": "high",
+      "ecosystem": "npm",
+      "incident_date": "2026-09-24",
+      "vulnerabilities": [
+        {
+          "package": "mcp-remote",
+          "ecosystem": "npm",
+          "range": ">= 0.1.32, <= 0.1.38",
+          "first_patched": null
+        }
+      ],
+      "cvss": 7.5,
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1eef6c8dbf27e31b",
+    "source_id": "ghsa",
+    "origin": "seed_ghsa",
+    "url": "https://github.com/advisories/GHSA-4gh6-j99c-x6g2",
+    "title": "CVE-2026-52001: mcp-remote: SSE bearer-token origin binding claim requires validity review",
+    "published_at": "2026-09-24",
+    "publisher": "GitHub Advisory Database",
+    "hint": "An issue in mcp-remote 0.1.18 through 0.1.38 allows a remote attacker to obtain sensitive information via the SSE transport eventSourceInit fetch wrapper \" src/lib/utils.ts Severity high. Affects mcp-remote >= 0.1.18, <= 0.1.38.",
+    "cve_ids": [
+      "CVE-2026-52001"
+    ],
+    "discovered_at": "2026-12-22T00:34:27.209Z",
+    "extra": {
+      "classifier_hint": "GitHub Security Advisory for an allow-listed AI package. In scope as attack_on_ai / infra_vuln (or supply_chain for malicious packages); severity 2 unless exploitation is confirmed (3). incident_date is the published date.",
+      "ghsa_id": "GHSA-4gh6-j99c-x6g2",
+      "severity": "high",
+      "ecosystem": "npm",
+      "incident_date": "2026-09-24",
+      "vulnerabilities": [
+        {
+          "package": "mcp-remote",
+          "ecosystem": "npm",
+          "range": ">= 0.1.18, <= 0.1.38",
+          "first_patched": null
+        }
+      ],
+      "cvss": 7.5,
       "ai_hint": true
     }
   }
