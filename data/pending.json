@@ -14794,5 +14794,188 @@
       "cvss": 7.5,
       "ai_hint": true
     }
+  },
+  {
+    "key": "3ba3970125b944b2",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack",
+    "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+    "published_at": "2026-12-22",
+    "publisher": "SecurityWeek",
+    "hint": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.",
+    "cve_ids": [
+      "CVE-2026-145459"
+    ],
+    "discovered_at": "2026-12-22T07:32:35.956Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "faf1780da4d82ad2",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "published_at": "2026-12-22",
+    "publisher": "The Hacker News",
+    "hint": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+    "cve_ids": [
+      "CVE-2026-145459"
+    ],
+    "discovered_at": "2026-12-22T07:32:36.090Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "42169fa881ffab7e",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "published_at": "2026-12-22",
+    "publisher": "The Hacker News",
+    "hint": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T07:32:36.090Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "abccb1d5f0ad87de",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "published_at": "2026-12-22",
+    "publisher": "The Hacker News",
+    "hint": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T07:32:36.090Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "6fe07d3cafc3e522",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/22/product-showcase-certo-antispy",
+    "title": "Product showcase: Certo AntiSpy checks for spyware and security slip-ups",
+    "published_at": "2026-12-22",
+    "publisher": "Help Net Security",
+    "hint": "Certo AntiSpy, developed by Certo Software, is a mobile security app designed to identify potential signs of compromise, assess device settings and protect personal information. It is available for iOS, iPadOS and Android, with companion software for Windows PC and Mac that supports deeper scans of Apple devices. Device security scanning The Home screen provides access to two scanning options: Quick Scan and Deep Scan. My Quick Scan returned zero issues. Certo found no known … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T07:32:36.639Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f9a013bff0d6f3e5",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026",
+    "title": "Cybersecurity jobs available right now: December 22, 2026",
+    "published_at": "2026-12-22",
+    "publisher": "Help Net Security",
+    "hint": "AI Red Teamer, Cybersecurity Handshake | USA | Remote – View job details As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitability, and potential harm. You will test dual-use boundaries, simulate attacker personas and multi-step attack scenarios, and develop cybersecurity-specific evaluation frameworks. Cyber Security Specialist Confidentiel | UAE | On-site – View job details As a Cyber Security … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T07:32:36.639Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b2b810f735bca592",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities",
+    "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+    "published_at": "2026-12-22",
+    "publisher": "Help Net Security",
+    "hint": "The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said. Open-weight models are those whose trained weights are published, so anyone can download, run and modify them on their own hardware. The company took nine recently released models of … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T07:32:36.639Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "db67c0e0796a3944",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger",
+    "title": "Your AI agent installed a package, but who checked what came with it?",
+    "published_at": "2026-12-22",
+    "publisher": "Help Net Security",
+    "hint": "AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it installs, so a malicious one can act before … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T07:32:36.639Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "938c3aa3838a24f4",
+    "source_id": "ms-security",
+    "origin": "news",
+    "url": "https://microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex",
+    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "published_at": "2026-12-22",
+    "publisher": "Microsoft Security",
+    "hint": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-22T07:32:36.997Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1a9c92f431c5a70f",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156593",
+    "title": "CVE-2026-156593: A flaw has been found in sgl-project SGLang up to 1.0.1.",
+    "published_at": "2026-12-22",
+    "publisher": "NVD",
+    "hint": "A flaw has been found in sgl-project SGLang up to 1.0.1. This vulnerability affects the function decode_reasoning_state of the file python/sglang/srt/entrypoints/openai/responses_adapters.py of the component OpenAI Responses API. This manipulation of the argument encrypted_content causes highly compressed data. The attack may be initiated remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance. CVSS 5.5 MEDIUM. Published 2026-12-22.",
+    "cve_ids": [
+      "CVE-2026-156593"
+    ],
+    "discovered_at": "2026-12-22T07:37:43.948Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.5,
+      "kev": false,
+      "matched_keyword": "SGLang",
+      "incident_date": "2026-12-22",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "2415f68aace70948",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156594",
+    "title": "CVE-2026-156594: A vulnerability has been found in sgl-project SGLang up to 1.0.0.",
+    "published_at": "2026-12-22",
+    "publisher": "NVD",
+    "hint": "A vulnerability has been found in sgl-project SGLang up to 1.0.0. This issue affects the function build_cosmos3_action_sampling_params of the file python/sglang/multimodal_gen/runtime/entrypoints/action/cosmos3.py. Such manipulation leads to allocation of resources. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The pull request to fix this issue awaits acceptance. CVSS 5.5 MEDIUM. Published 2026-12-22.",
+    "cve_ids": [
+      "CVE-2026-156594"
+    ],
+    "discovered_at": "2026-12-22T07:37:43.948Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.5,
+      "kev": false,
+      "matched_keyword": "SGLang",
+      "incident_date": "2026-12-22",
+      "ai_hint": false
+    }
   }
 ]
