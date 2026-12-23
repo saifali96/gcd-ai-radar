@@ -6477,6 +6477,21 @@
     }
   },
   {
+    "key": "ef66d8a51fbc01b3",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "published_at": "2026-12-15",
+    "publisher": "BleepingComputer",
+    "hint": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-16T01:10:31.281Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
     "key": "621cf94f88678c93",
     "source_id": "bleepingcomputer",
     "origin": "news",
@@ -6491,21 +6506,6 @@
     "discovered_at": "2026-12-16T01:10:31.281Z",
     "extra": {
       "ai_hint": false
-    }
-  },
-  {
-    "key": "ef66d8a51fbc01b3",
-    "source_id": "bleepingcomputer",
-    "origin": "news",
-    "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
-    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-    "published_at": "2026-12-15",
-    "publisher": "BleepingComputer",
-    "hint": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware.…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-16T01:10:31.281Z",
-    "extra": {
-      "ai_hint": true
     }
   },
   {
@@ -17258,6 +17258,521 @@
       "comments": 0,
       "query": "supply chain attack",
       "ai_hint": false
+    }
+  },
+  {
+    "key": "81ab2af2103da570",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "published_at": "2026-12-23",
+    "publisher": "The Hacker News",
+    "hint": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:26.328Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f7c2674b02166fb0",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "published_at": "2026-12-23",
+    "publisher": "BleepingComputer",
+    "hint": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:26.368Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "38d9da0c1b32db62",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems",
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "published_at": "2026-12-23",
+    "publisher": "BleepingComputer",
+    "hint": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:26.368Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0de9002ca432e240",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards",
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "published_at": "2026-12-23",
+    "publisher": "BleepingComputer",
+    "hint": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:26.368Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4d926814a269b6dc",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers",
+    "title": "Australian agencies pause online services over holidays to thwart hackers",
+    "published_at": "2026-12-23",
+    "publisher": "BleepingComputer",
+    "hint": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:26.368Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0754c253199f9fae",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+    "published_at": "2026-12-23",
+    "publisher": "The Record",
+    "hint": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:26.509Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bbafc4e6bd923696",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+    "published_at": "2026-12-23",
+    "publisher": "The Record",
+    "hint": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:26.509Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "6429cae40475f156",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+    "published_at": "2026-12-23",
+    "publisher": "Dark Reading",
+    "hint": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:26.877Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "042e4dc58d4a2fff",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442",
+    "title": "CVE-2026-156442: Quantum CatDV — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "published_at": "2026-12-23",
+    "publisher": "CISA",
+    "hint": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-23: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow…",
+    "cve_ids": [
+      "CVE-2026-156442"
+    ],
+    "discovered_at": "2026-12-23T21:58:29.130Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-23",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-26",
+      "ransomware": false,
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c8384b0720b41308",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441",
+    "title": "CVE-2026-156441: Quantum CatDV — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "published_at": "2026-12-23",
+    "publisher": "CISA",
+    "hint": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-23: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements”…",
+    "cve_ids": [
+      "CVE-2026-156441"
+    ],
+    "discovered_at": "2026-12-23T21:58:29.130Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-23",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-26",
+      "ransomware": false,
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4b174f05f0260b26",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980",
+    "title": "CVE-2026-144980: Six Apart Movable Type — Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "published_at": "2026-12-23",
+    "publisher": "CISA",
+    "hint": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-23: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+    "cve_ids": [
+      "CVE-2026-144980"
+    ],
+    "discovered_at": "2026-12-23T21:58:29.130Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-23",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-26",
+      "ransomware": false,
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1a8a5340230f9c95",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615",
+    "title": "CVE-2026-125615: Six Apart Movable Type — Six Apart Movable Type OS Command Injection Vulnerability",
+    "published_at": "2026-12-23",
+    "publisher": "CISA",
+    "hint": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-23: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04…",
+    "cve_ids": [
+      "CVE-2026-125615"
+    ],
+    "discovered_at": "2026-12-23T21:58:29.130Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-23",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-26",
+      "ransomware": false,
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "6dae10d767f9e1ae",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1899",
+    "title": "Hackers Reportedly Used an AI Agent to Steal More Than 2,000 Tajik Government Documents",
+    "published_at": "2026-09-01",
+    "publisher": "AI Incident Database",
+    "hint": "Researchers at cybersecurity firm CloudSEK said the hacking group Silent Lynx accessed Tajikistan's government document platform using a railway employee's credentials. A Hermes AI agent running primarily on DeepSeek models helped automate document collection. The attackers reportedly stole more than 2,000 files sent to or through the Defense Ministry, including military correspondence and scans of passports and national IDs. Deployer: Threat actors, Silent Lynx, hackers, Cybercriminals, Chatbot users, AI agent system deployers, Agentic threat actors. Developer: Nous Research, Large language…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-09-01.",
+      "aiid_id": 1899,
+      "incident_date": "2026-09-01",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "71de079db50ca078",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1901",
+    "title": "Greece Reportedly Took Online Public Services Offline After a Suspected AI-Assisted Cyberattack on Government Systems",
+    "published_at": "2026-12-04",
+    "publisher": "AI Incident Database",
+    "hint": "Greek authorities reportedly detected an intrusion into central government systems. The government took online services offline for several hours for security upgrades, disrupting access to tax and other public services. Officials said subsequent intrusion attempts followed a pattern consistent with AI tools. The tools and their role in the initial intrusion were unconfirmed. Officials reported no evidence of a personal data leak. Deployer: Threat actors, Cybercriminals, hackers. Developer: Developers of AI tools used in cyber intrusions. Harmed: Government of Greece, Government agencies,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-04.",
+      "aiid_id": 1901,
+      "incident_date": "2026-12-04",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d512de26df90cbf4",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1902",
+    "title": "Attackers Reportedly Used AI Agents to Breach Swiss Software Maker Abacus, Disrupting Invoice and Order Exchange",
+    "published_at": "2026-12-09",
+    "publisher": "AI Incident Database",
+    "hint": "Abacus Business Solutions said attackers used AI agents to access internal systems at business software maker Abacus Research in Wittenbach, Switzerland. Abacus Research took servers offline, disrupting customers' automated exchange of invoices and purchase orders for several days. It also reported that attackers stole a small number of emails, along with contact information for employees and distribution partners. Deployer: Threat actors, Agentic threat actors, Cybercriminals, hackers, AI agent system deployers. Developer: AI agent system developers, Developers of AI tools used in cyber…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-09.",
+      "aiid_id": 1902,
+      "incident_date": "2026-12-09",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "6039c05fed3767b0",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1903",
+    "title": "Attackers Allegedly Used AI Agents to Steal Emergency Dispatch Data for Sale to Funeral Operators in Taoyuan, Taiwan",
+    "published_at": "2026-04-01",
+    "publisher": "AI Incident Database",
+    "hint": "Taiwanese investigators said hackers used BOSSAI, a network of AI agents, to breach dispatch systems at Taiwan's National Fire Agency and the Taoyuan City Fire Department. The hackers allegedly stole emergency dispatch information, including records of cardiac arrests, and sold it to funeral operators, giving them a way to approach bereaved families soon after a death. Deployer: Threat actors, hackers, Cybercriminals in Taiwan, Cybercriminals, AI agent system deployers, Agentic threat actors. Developer: Developers of AI tools used in cyber intrusions, AI agent system developers. Harmed:…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-04-01.",
+      "aiid_id": 1903,
+      "incident_date": "2026-04-01",
+      "mit_subdomain": "Fraud, scams, and targeted manipulation",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e96f220be24b4150",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1906",
+    "title": "Suspected AI-Assisted Intrusion at Japanese Software Company Asteria Exposed Customer Inquiry Data",
+    "published_at": "2026-11-29",
+    "publisher": "AI Incident Database",
+    "hint": "Japanese software company Asteria confirmed an intrusion into its contract management system and said the attack method suggested AI was likely used. An intruder obtained some customer inquiry messages in full, along with some attachments. Asteria found that data in 19,584 customer and partner accounts was accessible and reset affected credentials. Deployer: Threat actors, Cybercriminals, hackers. Developer: Developers of AI tools used in cyber intrusions. Harmed: Asteria Corporation, Asteria customers and sales partners, People who submitted product or service inquiries to Asteria, Asteria…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-11-29.",
+      "aiid_id": 1906,
+      "incident_date": "2026-11-29",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "18bee0183a5d9687",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1904",
+    "title": "Ransomware Group Reportedly Used AI to Identify Sensitive Patient Data in Missouri Hospital Extortion",
+    "published_at": "2026-06-18",
+    "publisher": "AI Incident Database",
+    "hint": "Anubis, a ransomware group, reportedly used AI to find sensitive records and extract patient email addresses from files stolen from Cameron Regional Medical Center, a hospital in Cameron, Missouri. The group reportedly contacted patients to pressure the hospital and published identifiable medical records after the hospital refused to pay an $800,000 ransom. Deployer: Anubis ransomware group, Ransomware operators, Agentic threat actors, Threat actors, Cybercriminals, hackers, AI agent system deployers. Developer: AI agent system developers, Developers of AI tools used in cyber intrusions,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-06-18.",
+      "aiid_id": 1904,
+      "incident_date": "2026-06-18",
+      "mit_subdomain": "Fraud, scams, and targeted manipulation",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1b45f39a2ab2b9fd",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1905",
+    "title": "Suspected AI-Assisted Intrusion Reportedly Exposed Student Data at James Cook University's Singapore Campus",
+    "published_at": "2026-11-24",
+    "publisher": "AI Incident Database",
+    "hint": "James Cook University confirmed that an intruder accessed personal data in its Singapore campus systems. The data may have included passport and other ID numbers of current and former students. The university said extensive automated database queries were consistent with AI-agent use. It found no evidence of a bulk download and notified people it identified as potentially affected. Deployer: Threat actors, Agentic threat actors, Cybercriminals, AI agent system deployers, hackers. Developer: AI agent system developers, Developers of AI tools used in cyber intrusions, Large language model…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-11-24.",
+      "aiid_id": 1905,
+      "incident_date": "2026-11-24",
+      "mit_subdomain": "Compromise of privacy by obtaining, leaking or correctly inferring sensitive information",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "41d013915085d00f",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1907",
+    "title": "Russian Forces Reportedly Used AI to Guide Drones That Endangered Civilians in Kyiv, Ukraine",
+    "published_at": "2026-12-02",
+    "publisher": "AI Incident Database",
+    "hint": "Russian forces reportedly used Susanin, an AI system that matches images to identify targets, during daytime drone attacks on Kyiv, Ukraine. The system may have helped some drones reach populated areas despite electronic jamming, endangering civilians. The attacks reportedly killed 10 people and injured 59 citywide. A blast near the National Opera killed a musician and damaged the theater and the German Embassy. Susanin's role in any individual strike remains unconfirmed. Deployer: Russian Armed Forces, Government of Russia, Governments, Militaries, Military autonomous systems operators,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-02.",
+      "aiid_id": 1907,
+      "incident_date": "2026-12-02",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "0f275c06fb318003",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1898",
+    "title": "German Engine Maker DEUTZ's Software Updater Reportedly Delivered Malware in Purportedly AI-Assisted Attack",
+    "published_at": "2026-12-02",
+    "publisher": "AI Incident Database",
+    "hint": "A reportedly compromised update service for German engine maker DEUTZ's SerDia diagnostic software allegedly delivered credential-stealing malware to more than 1,000 devices across hundreds of organizations, according to Microsoft. Its researchers assessed that attackers used an AI agent framework to automate parts of the attack, including rapid revisions to the malware. DEUTZ said it stopped further delivery through the affected update channel. Deployer: Agentic threat actors, Threat actors, Cybercriminals, AI agent system deployers. Developer: Developers of AI tools used in cyber…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-02.",
+      "aiid_id": 1898,
+      "incident_date": "2026-12-02",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "bbd297da6b915ae4",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1900",
+    "title": "Attackers Reportedly Used AI Tools to Steal Customer Website Database Backups from Swiss Web Host Infomaniak",
+    "published_at": "2026-12-04",
+    "publisher": "AI Incident Database",
+    "hint": "Infomaniak, a Swiss web hosting provider, detected unauthorized downloads of customers' website database backups. The company said attackers used AI tools to find and exploit a vulnerability and also compromised the encryption key. Infomaniak treated the backups as exposed and said the theft affected a few hundred customer accounts. The files could contain personal data or login credentials of website users. Deployer: Threat actors, hackers, Cybercriminals. Developer: Developers of AI tools used in cyber intrusions. Harmed: Information security, Infomaniak web hosting customers, Infomaniak,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-04.",
+      "aiid_id": 1900,
+      "incident_date": "2026-12-04",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d1b6feef69f38f59",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1897",
+    "title": "Attackers Reportedly Used AI to Compromise U.S. Federal, State, and Local Government Servers",
+    "published_at": "2026-12-09",
+    "publisher": "AI Incident Database",
+    "hint": "Researchers said attackers used ARTEX or a related AI tool to exploit a flaw in Microsoft web server software and gain unauthorized access to 81 U.S. government servers. Reuters identified NASA and the Department of Energy in attacker records. The U.S. Patent and Trademark Office confirmed an intrusion with limited impact. The National Park Service reset passwords after a reported intrusion. Deployer: Agentic threat actors, Threat actors, Cybercriminals, hackers, AI agent system deployers. Developer: ARTEX developers, AI agent system developers, Autumn-27, Developers of AI tools used in cyber…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.493Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-09.",
+      "aiid_id": 1897,
+      "incident_date": "2026-12-09",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f2755daa8eaa77f0",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1909",
+    "title": "Attacker Reportedly Used an AI Agent in the Theft of Personal and Financial Data from a South American Lender",
+    "published_at": "2026-10-31",
+    "publisher": "AI Incident Database",
+    "hint": "An attacker reportedly used CyberStrikeAI, an AI security-testing tool, to expand access to a South American nonbank lender's databases. During the 54-hour intrusion, the agent queried 16 linked servers and counted about 15.6 million rows. Researchers found 15 loan applications with names and national ID numbers, employee records, and a payment data export on the attacker's server. They attributed the personal data samples to the human operator. The total number of records stolen is unknown. Deployer: CyberSuperMan, Threat actors, AI agent system deployers, Agentic threat actors,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.494Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-10-31.",
+      "aiid_id": 1909,
+      "incident_date": "2026-10-31",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "09402ac17b5ba5d9",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1908",
+    "title": "Appeals Judge in Turin, Italy, Censured After AI Tools Reportedly Introduced False Citations into Criminal Judgments",
+    "published_at": "2024-09-12",
+    "publisher": "AI Incident Database",
+    "hint": "An appeals judge in Turin, Italy, said she used ChatGPT and Copilot only to edit her rulings. AI tools reportedly introduced false citations into several of the 27 criminal judgments under review. In a tax fraud case, defense lawyers searched court archives in Rome but could not find a cited precedent. Italy's highest court set aside the ruling on several grounds, including flawed reasoning, and ordered a new hearing. The national judicial council censured the judge. Deployer: Annalisa Palomba, Judges, ChatGPT users, Chatbot users, Microsoft Copilot users. Developer: OpenAI, Microsoft, Large…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.494Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2024-09-12.",
+      "aiid_id": 1908,
+      "incident_date": "2024-09-12",
+      "mit_subdomain": "False or misleading information",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "226936ce027f1ebb",
+    "source_id": "ghsa",
+    "origin": "seed_ghsa",
+    "url": "https://github.com/advisories/GHSA-g8g5-48h4-5r8h",
+    "title": "GHSA-g8g5-48h4-5r8h: Duplicate Advisory: Flowise has path traversal in vector store `basePath'",
+    "published_at": "2026-07-08",
+    "publisher": "GitHub Advisory Database",
+    "hint": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-w6v6-49gh-mc9w. This link is maintained to preserve external references.\n\n### Original Description\nFlowise before 3.1.0 contains a path traversal vulnerability in Faiss and SimpleStore vector store implementations that accept unsanitized basePath parameters from authenticated users. Attackers with valid API tokens can write vector store data to arbitrary filesystem locations, potentially enabling code execution or data exfiltration. Severity medium. Affects flowise < 3.1.0; flowise-components < 3.1.0.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T21:58:30.498Z",
+    "extra": {
+      "classifier_hint": "GitHub Security Advisory for an allow-listed AI package. In scope as attack_on_ai / infra_vuln (or supply_chain for malicious packages); severity 2 unless exploitation is confirmed (3). incident_date is the published date.",
+      "ghsa_id": "GHSA-g8g5-48h4-5r8h",
+      "severity": "medium",
+      "ecosystem": "npm",
+      "incident_date": "2026-07-08",
+      "vulnerabilities": [
+        {
+          "package": "flowise",
+          "ecosystem": "npm",
+          "range": "< 3.1.0",
+          "first_patched": "3.1.0"
+        },
+        {
+          "package": "flowise-components",
+          "ecosystem": "npm",
+          "range": "< 3.1.0",
+          "first_patched": "3.1.0"
+        }
+      ],
+      "cvss": 6.5,
+      "ai_hint": true
     }
   }
 ]
