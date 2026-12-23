@@ -11885,7 +11885,7 @@
     "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
     "published_at": "2026-12-18",
     "publisher": "GitHub",
-    "hint": "Contribute to 12123124/0prompt development by creating an account on GitHub.",
+    "hint": "Adaptive red-team testing and security benchmarking CLI for LLM endpoints. - 12123124/0prompt",
     "cve_ids": [],
     "discovered_at": "2026-12-18T00:34:22.690Z",
     "extra": {
