@@ -16394,5 +16394,228 @@
       "incident_date": "2026-12-22",
       "ai_hint": false
     }
+  },
+  {
+    "key": "15b3beecc6d26db8",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day",
+    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+    "published_at": "2026-12-23",
+    "publisher": "SecurityWeek",
+    "hint": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.281Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ad50d09f4fc9a11f",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/voya-financial-discloses-data-breach-impacting-thousands",
+    "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+    "published_at": "2026-12-23",
+    "publisher": "SecurityWeek",
+    "hint": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.281Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b783a9c0a0f32566",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks",
+    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+    "published_at": "2026-12-23",
+    "publisher": "SecurityWeek",
+    "hint": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.281Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "94ce19af819ea5b6",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist",
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+    "published_at": "2026-12-23",
+    "publisher": "BleepingComputer",
+    "hint": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.378Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d99de70972303389",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "published_at": "2026-12-23",
+    "publisher": "The Hacker News",
+    "hint": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.409Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f5e2b432ebc57c3f",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent",
+    "title": "Google DeepMind adds security checks between AI agents and their actions",
+    "published_at": "2026-12-23",
+    "publisher": "Help Net Security",
+    "hint": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app. “The key advance behind our security oversight agent is to invoke AI selectively,” Pushmeet Kohli, Chief Scientist, Google … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.504Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ce8a8d5249188c67",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks",
+    "title": "Defending against agentic attacks without replacing your security stack",
+    "published_at": "2026-12-23",
+    "publisher": "Help Net Security",
+    "hint": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses autonomously, putting pressure on detection systems and incident response processes built around human-speed decisions. For Ron Peled, Co-Founder and COO of Sola Security, organizations do not necessarily need to replace their existing security … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.504Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "2942eddc66c7b42b",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
+    "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+    "published_at": "2026-12-23",
+    "publisher": "Help Net Security",
+    "hint": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and business applications. The database stored credentials for those connections. Hundreds of customers have reported attempts to exploit them, Ivanti said in its security advisory. “This … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.504Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "82bde861d162ee5d",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework",
+    "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
+    "published_at": "2026-12-23",
+    "publisher": "Help Net Security",
+    "hint": "GHOSTS (General Human-Oriented Synthetic Teammates and Systems) is a free, open-source framework that fills a computer network with simulated people. Carnegie Mellon University’s Software Engineering Institute built it for cyber training, exercises, and research. Its fake users work in Office applications, browse the web, and connect to remote machines, much like staff in a real office. A cyber range is a closed network where security staff practice against attacks. Without employees on it, the range … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.505Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bbe34635832c4e93",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video",
+    "title": "A 90-day plan for securing enterprise AI",
+    "published_at": "2026-12-23",
+    "publisher": "Help Net Security",
+    "hint": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabella covers four parts of the attack surface: shadow AI, data leakage, prompt injection, and AI agents. He explains why blocking public tools moves usage to personal accounts, why a zero data retention promise does … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.505Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b0a7dc124790db19",
+    "source_id": "ms-security",
+    "origin": "news",
+    "url": "https://microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access",
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "published_at": "2026-12-23",
+    "publisher": "Microsoft Security",
+    "hint": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:38.883Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f820af7b4d9cf718",
+    "source_id": "ms-security",
+    "origin": "news",
+    "url": "https://microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js",
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "published_at": "2026-12-23",
+    "publisher": "Microsoft Security",
+    "hint": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.",
+    "cve_ids": [
+      "CVE-2026-143945"
+    ],
+    "discovered_at": "2026-12-23T09:57:38.883Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "12e579245c7468d6",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://cityam.com/hmrc-defends-decision-not-to-inform-8-5m-people-of-data-breach",
+    "title": "HMRC defends decision not to inform 8.5M people of data breach",
+    "published_at": "2026-12-23",
+    "publisher": "cityam.com",
+    "hint": "",
+    "cve_ids": [],
+    "discovered_at": "2026-12-23T09:57:45.720Z",
+    "extra": {
+      "hn_id": "51018332",
+      "points": 6,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "928418ad9c239990",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483",
+    "title": "CVE-2026-158483: llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that…",
+    "published_at": "2026-12-23",
+    "publisher": "NVD",
+    "hint": "llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that allows unauthenticated attackers to bypass buffer bounds checks by supplying undersized nb[0] tensor strides. Attackers can send GRAPH_COMPUTE requests placing crafted tensors at buffer ends so GGML_OP_DUP, GGML_OP_RMS_NORM, or GGML_OP_GET_ROWS access past the heap buffer, corrupting memory or crashing the server. CVSS 8.8 HIGH. Published 2026-12-23.",
+    "cve_ids": [
+      "CVE-2026-158483"
+    ],
+    "discovered_at": "2026-12-23T09:58:34.516Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "llama.cpp",
+      "incident_date": "2026-12-23",
+      "ai_hint": true
+    }
   }
 ]
