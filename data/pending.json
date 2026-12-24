@@ -19270,5 +19270,73 @@
       "incident_date": "2026-12-24",
       "ai_hint": true
     }
+  },
+  {
+    "key": "163607e2c682bc15",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "published_at": "2026-12-24",
+    "publisher": "BleepingComputer",
+    "hint": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T22:53:45.303Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "2dd039b1ebf0b021",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers",
+    "title": "Exposed servers reveal how AI agents are going after the US government",
+    "published_at": "2026-12-24",
+    "publisher": "CyberScoop",
+    "hint": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T22:53:45.402Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9bc924a057eec6e2",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026",
+    "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
+    "published_at": "2026-12-24",
+    "publisher": "papercut.com",
+    "hint": "Advance notice of a security focused release of PaperCut NG/MF 26.0.8 and 25.0.15 scheduled for Tuesday, 29 December 2026.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T22:53:51.166Z",
+    "extra": {
+      "hn_id": "51043124",
+      "points": 1,
+      "comments": 0,
+      "query": "zero-day",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "54683eb9cb253fa7",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://youtube.com/watch?v=WnO2zuqa6ew",
+    "title": "What to Do After a Data Breach: Protect Yourself from Identity Theft [video]",
+    "published_at": "2026-12-24",
+    "publisher": "youtube.com",
+    "hint": "",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T22:53:53.189Z",
+    "extra": {
+      "hn_id": "51043077",
+      "points": 2,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
   }
 ]
