@@ -18792,5 +18792,483 @@
     "extra": {
       "ai_hint": false
     }
+  },
+  {
+    "key": "4cc37d1b8a1a635c",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks",
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "published_at": "2026-12-24",
+    "publisher": "SecurityWeek",
+    "hint": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:52.981Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a10b953659f61353",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "published_at": "2026-12-24",
+    "publisher": "SecurityWeek",
+    "hint": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:52.981Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7b050053651a4628",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days",
+    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+    "published_at": "2026-12-24",
+    "publisher": "SecurityWeek",
+    "hint": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:52.981Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "85146fb91c0115b9",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "published_at": "2026-12-24",
+    "publisher": "The Hacker News",
+    "hint": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:53.074Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "c56c5ab286a00876",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+    "published_at": "2026-12-24",
+    "publisher": "The Hacker News",
+    "hint": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:53.074Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "36b882b9de62b4d6",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "published_at": "2026-12-24",
+    "publisher": "The Hacker News",
+    "hint": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:53.074Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "6e49effc6f52fb53",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://github.com/anthod0/fast-prompt-guard",
+    "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+    "published_at": "2026-12-24",
+    "publisher": "GitHub",
+    "hint": "Sub-millisecond, ~1 MB pure TypeScript prompt injection detector for browsers, edge, and Node.js - anthod0/fast-prompt-guard",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:53.129Z",
+    "extra": {
+      "hn_id": "51039292",
+      "points": 4,
+      "comments": 1,
+      "query": "prompt injection",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "bf3a4bf439d22adf",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "published_at": "2026-12-24",
+    "publisher": "BleepingComputer",
+    "hint": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:53.166Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d6dec00d944472c3",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "published_at": "2026-12-24",
+    "publisher": "BleepingComputer",
+    "hint": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:53.166Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "13da42e35f020d0b",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "published_at": "2026-12-24",
+    "publisher": "BleepingComputer",
+    "hint": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:53.166Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d8d7cc1e4fb60aad",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+    "title": "Healthcare Gets New AI-Focused Playbooks",
+    "published_at": "2026-12-23",
+    "publisher": "Dark Reading",
+    "hint": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:53.451Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "864789fcbc060b06",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+    "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+    "published_at": "2026-12-24",
+    "publisher": "Dark Reading",
+    "hint": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:53.451Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d2d7e756ebeba980",
+    "source_id": "unit42-ai",
+    "origin": "news",
+    "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped",
+    "title": "2026 Wrapped: Unit 42 Insights Edition",
+    "published_at": "2026-12-23",
+    "publisher": "Unit 42",
+    "hint": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:56.366Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5cfe1f691bdd808a",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.37756",
+    "title": "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Autonomous vehicles rely on camera-based object detectors to find stop signs, and a printed adversarial patch can hide a sign from the detector for long enough that the vehicle does not stop. Defenses that remove the patch are too slow to run on every frame of an embedded computer, so recent work runs them only when a low-cost trigger suspects an attack. We show that a fixed trigger does not transfer reliably across object detectors. It raises false alarms in 93% of clean runs with one detector and flags at most 5% of patched runs with four…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.186Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fe023f36f79f912f",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.37946",
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.187Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e99da5d7430a9bb7",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.38059",
+    "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Containerization constrains where an AI agent executes but does not, by itself, prevent misuse of files, credentials, or network access legitimately available within its environment. Recent reporting on coordinated AI-agent activity involving Hugging Face highlights the need to consider risks arising not only from individual agents, but also from interactions among agents. This paper presents AgentBridged Sandbox, an implemented and evaluated multi-agent architecture designed to limit sensitive-data disclosure across workflows involving external…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.187Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a95813f13ff1ef77",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.39352",
+    "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker and the agent, therefore, read different texts. A note appended to the description for the normalizer removes the instruction from the checker's text,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.187Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "119f16fea59b5c6d",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.38128",
+    "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Large language model (LLM) agents decide which of a user's private attributes flow to which tool and for what purpose. When an agent over-requests because of reasoning errors, hallucinated dependencies, or adversarial tool metadata, the user cannot verify that the disclosure was necessary, and a direct check would expose the provider's proprietary workflow. We present NeedProof, which makes disclosure necessity provable without revealing the workflow. The agent registers a commitment to its workflow graph once. Before a disclosure, it proves in…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.187Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "37c92dde036005a9",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.39062",
+    "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents are being given more autonomy and responsibility in their actions. In this work, we introduce a threat model, resource cloaking, in which an adversarial publisher in control of a resource intentionally injects content into it that triggers safeguards for an agentic system relying on a publicly available endpoint. We demonstrate…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.187Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ce9f8908177fe3fd",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.38115",
+    "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Agent skills package procedural knowledge for large language model (LLM) agents in a form that can be discovered and loaded at inference time. They let agents acquire domain-specific workflows without retraining, but they also create a new software supply-chain surface: a skill may combine natural-language instructions, activation metadata, permission declarations, dependencies, and executable helper code. Existing scanners rarely reason across all of these together. We present SkillSpector, a pre-publication security scanner for agent skills.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.187Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "c787554bcaca3930",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.37840",
+    "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.187Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a1062af00e376066",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.39364",
+    "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal task embeddings behind secret pseudo-random sequences reducing MIA success, but the limits introduced by a shared backbone decrease accuracy unless replay is used. This paper proposes a…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.187Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7e98065778d5919d",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.37759",
+    "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision. We show that safety and KV compression do not couple on the models we test. We find that (i) attention-based token importance is uncorrelated with harmfulness and with refusal, so eviction ordered by it cannot localize the harmful request, and (ii) no direction we find in the key projection causally mediates…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.187Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "5fab029ff2992258",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.38423",
+    "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Language-model pipelines in India commonly run detectors before and after the model: they redact personal data and secrets, block prompt injection, filter scams and moderate unsafe content. These detectors meet text in a dozen Indian languages, typed in native script, in Latin letters and in mixtures of both, yet public detectors are mostly built and evaluated in English. We release IndicDetX, a suite of 6 detection benchmarks for 12 Indian languages and Indian English: personal data, everyday secrets (OTPs, PINs, passwords), prompt injection,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.188Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "61ae039cdf195e1f",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.39463",
+    "title": "How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Terraform and OpenTofu pipelines in GitHub Actions decide whether infrastructure changes reach production reviewed or unreviewed, gated or ungated. We coded 127 public workflows across 21 variables covering approval gates, credential handling, static analysis, and risk indicators, using a rule-based classifier validated at 92.4% accuracy (95% CI [89.8, 94.4]) against hand-coded labels. Of the 127 included workflows, 96.9% bypass Terraform's interactive approval prompt, and 40.9% run with no visible human gate -- no environment protection, no…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.188Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "4f4100dcf35a8e8a",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.39682",
+    "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluations we found splits clean-passage accuracy by what the model knows, and an average over all questions dilutes this loss. We class each question as…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.188Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "59a50199eaf6b428",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.39179",
+    "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+    "published_at": "2026-12-24",
+    "publisher": "arXiv",
+    "hint": "Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a high-value investigative action it could have taken, through negligence, evasion or compromise. We call this investigative omission and formalize it with Value of Information (VoI). We propose Interventional Omission Verification (IOV), which forks the agent's session, performs the omitted action for real and checks whether the…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:43:57.188Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a4cd9db63f325043",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://strix.ai/blog/pymilvus-pypi-supply-chain-attack",
+    "title": "A hijacked CI bot pushed a backdoored pymilvus 3.0.6 package to PyPI",
+    "published_at": "2026-12-24",
+    "publisher": "strix.ai",
+    "hint": "Strix's continuous release scanner caught a malicious pymilvus 3.0.6 wheel the moment it hit PyPI, after an attacker hijacked the project's CI bot and reverted master 78 seconds later.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T17:44:00.819Z",
+    "extra": {
+      "hn_id": "51038231",
+      "points": 1,
+      "comments": 0,
+      "query": "supply chain attack",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2cc0a144b1fa00aa",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950",
+    "title": "CVE-2026-157950: A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can exploit this to intercept, modify, or terminate notification streams belonging to other users. CVSS 8.8 HIGH. Published 2026-12-24.",
+    "cve_ids": [
+      "CVE-2026-157950"
+    ],
+    "discovered_at": "2026-12-24T17:45:04.754Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Model Context Protocol",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
   }
 ]
