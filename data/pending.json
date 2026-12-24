@@ -17774,5 +17774,884 @@
       "cvss": 6.5,
       "ai_hint": true
     }
+  },
+  {
+    "key": "c83d86940756a5fe",
+    "source_id": "ms-security",
+    "origin": "news",
+    "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
+    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+    "published_at": "2026-12-23",
+    "publisher": "Microsoft Security",
+    "hint": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T02:37:51.772Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e6017a7d53dbfb39",
+    "source_id": "hibp",
+    "origin": "news",
+    "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+    "title": "Stanley Black & Decker data breach exposes 4,571,203 accounts",
+    "published_at": "2026-12-23",
+    "publisher": "Have I Been Pwned",
+    "hint": "In December 2026, the Redwire extortion group claimed to have breached tool manufacturer Stanley Black & Decker , the parent company of brands including DeWalt, Craftsman and Black+Decker. Redwire subsequently published over 7M support tickets and 9M customer records allegedly sourced from the company's global Zendesk support platform. The data contained 4.6M unique email addresses along with names, phone numbers and physical addresses. The support tickets also contained product, purchase and warranty information. Victims later reported receiving emails purporting to be from Redwire…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T02:37:54.716Z",
+    "extra": {
+      "classifier_hint": "Have I Been Pwned lists a confirmed breach of Stanley Black & Decker (stanleyblackanddecker.com): 4,571,203 accounts, breach date 2026-12-17, data exposed: Email addresses, Names, Phone numbers, Physical addresses, Support tickets, Warranty claims. A confirmed breach of a named service; severity 4 when personal data was exposed; AI plays no role unless the service is an AI product.",
+      "hibp": true,
+      "incident_date": "2026-12-17",
+      "pwn_count": 4571203,
+      "data_classes": [
+        "Email addresses",
+        "Names",
+        "Phone numbers",
+        "Physical addresses",
+        "Support tickets",
+        "Warranty claims"
+      ],
+      "domain": "stanleyblackanddecker.com",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4078787bc23e930d",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154672",
+    "title": "CVE-2026-154672: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-23",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.8.11 and prior to version 0.13.4, the terminal proxy checks access to an Open Terminal connection but not to the named policy selected through an unscoped connection. With Tool Servers enabled, an authenticated user who can access a connection with no Policy ID to a Terminals orchestrator before 0.4.0 can run commands in their own workspace under a policy they were not granted and read that policy's environment values. This does not grant access to other users' workspaces.…",
+    "cve_ids": [
+      "CVE-2026-154672"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.4,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-23",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b7d81c73e855eaf3",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154673",
+    "title": "CVE-2026-154673: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-23",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.14.0, the calendar event-range handler expands user-defined recurring events synchronously on the request worker without a time bound. When Calendar is enabled, an authenticated user with Calendar permission can store an event whose recurrence stalls the worker, making the entire instance unresponsive in the default single-worker deployment. Loading a calendar view that includes the stored event can trigger the stall again. This issue is fixed in…",
+    "cve_ids": [
+      "CVE-2026-154673"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-23",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "26842f6790fd1050",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154674",
+    "title": "CVE-2026-154674: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.27 and prior to version 0.12.4, Verify Connection in the direct tool server form sends the signed-in user's session token to the configured external server even when the user selects No authentication. A user with permission to configure direct tool servers must enter the address and run the check; from 0.11.4, Direct Integrations must also be enabled. The receiving server can use the token to act with the user's Open WebUI permissions until it expires or is revoked. This…",
+    "cve_ids": [
+      "CVE-2026-154674"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.8,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "013b18eb905b9aa5",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154694",
+    "title": "CVE-2026-154694: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in 0.6.16 and prior to version 0.13.1, the live note collaboration handlers do not enforce the instance-wide Notes switch. When Notes is disabled, a user can open a new live connection to read or edit a note they own or still have a corresponding grant for. Before 0.12.0, reading over a new connection also requires another user to have the note open; edits with write access do not. Beginning in 0.12.0, ordinary Notes routes honor the switch and live collaboration enforces per-user Notes…",
+    "cve_ids": [
+      "CVE-2026-154694"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.2,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9470b45418dfc6ad",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154696",
+    "title": "CVE-2026-154696: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.12.0, the channel automation runner checks the owner's Automations permission and channel access but not their current Channels permission. On an instance with Channels enabled, an existing channel automation can continue posting as its owner after the owner loses the Channels feature permission. The flaw is limited to destinations where the owner already has write access and does not permit creating or editing such automations after denial. This…",
+    "cve_ids": [
+      "CVE-2026-154696"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 3.1,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "aaa95cdbd3151c3f",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154715",
+    "title": "CVE-2026-154715: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.3 and prior to version 0.13.5, the Socket.IO encrypted-channel relay does not validate the type of the participation identifier before lookup. With Channels and Encrypted Channels enabled, a member who holds both permissions can cause the relay to terminate an encrypted chat for participants in the same private group channel and on the same backend worker, clear their ephemeral view, and briefly delay restarting the chat. The issue does not expose messages or disrupt the…",
+    "cve_ids": [
+      "CVE-2026-154715"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.3,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "c26f0c1cfe24aba0",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154782",
+    "title": "CVE-2026-154782: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.12.4, note updates and collaborative saves accept attachment IDs without checking whether the writer can read the referenced files. A write collaborator who knows the note owner's private file ID can attach it and make its content and metadata readable through the ordinary file routes to users who can read the note. Read-only collaborators cannot add attachments, and files belonging to third parties are not exposed. This issue is fixed in 0.12.4.…",
+    "cve_ids": [
+      "CVE-2026-154782"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.3,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "4d6ea64c277ee945",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154786",
+    "title": "CVE-2026-154786: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service…",
+    "cve_ids": [
+      "CVE-2026-154786"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 9.6,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "3d4137d931d9ca32",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154789",
+    "title": "CVE-2026-154789: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.2 and prior to version 0.12.0, the custom Unicode-aware SQLite LIKE function turns wildcards from user-supplied search patterns into a regular expression that can backtrack excessively. An approved user can block a request worker through chat search or file search; the default single-worker SQLite deployment can become unresponsive. PostgreSQL and MySQL deployments do not register the affected function. This issue is fixed in 0.12.0. CVSS 6.5 MEDIUM. Published 2026-12-24.",
+    "cve_ids": [
+      "CVE-2026-154789"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "5a6bf3504639991e",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154791",
+    "title": "CVE-2026-154791: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.5.0 and prior to version 0.12.0, existing authorized Socket.IO subscriptions are not removed when a channel or note grant is revoked, a channel member is removed, or a granting group is changed or deleted. A user who keeps a connection open continues to receive new channel messages or note edits after ordinary requests are denied. Channels must be enabled for the channel variant. A connection that was not subscribed at revocation does not gain access through this flaw. This…",
+    "cve_ids": [
+      "CVE-2026-154791"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.3,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "65d1a8aa321f5d1b",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154795",
+    "title": "CVE-2026-154795: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.6 and prior to version 0.13.0, the knowledge base pending-files feed checks authorization only when it opens and then continues polling for up to an hour. If the subscriber's account is deactivated or their read access is revoked, the open feed can still disclose metadata about newly uploaded files even though new feed requests and file downloads are denied. The advisory did not observe extracted file text delivered over the stream. This issue is fixed in 0.13.0. CVSS 4.3…",
+    "cve_ids": [
+      "CVE-2026-154795"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.3,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7070625c0d756535",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154676",
+    "title": "CVE-2026-154676: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.7.0 and prior to version 0.12.2, channel message creation and editing store client-supplied metadata that the message and pinned-message views trust for webhook attribution. With Channels enabled, a channel member with write access can make their own messages appear to come from an existing webhook in that channel. The stored author remains the member, and the flaw does not grant the webhook's token or access to its messages. This issue is fixed in 0.12.2. CVSS 4.3 MEDIUM.…",
+    "cve_ids": [
+      "CVE-2026-154676"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.3,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b82d3996d4bc9c7a",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154691",
+    "title": "CVE-2026-154691: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a crafted chat link. Attacker-controlled shared prompts, model suggestions, and cloned shared-chat content can reach the same form when the victim opens or uses them. Script can read the user's session token and act with their…",
+    "cve_ids": [
+      "CVE-2026-154691"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.1,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "66cf7191c9093921",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154716",
+    "title": "CVE-2026-154716: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.5, built-in note tool selection trusts a note-chat classification derived from client-controlled chat import metadata and skips the Notes feature checks for those chats. An authenticated user with permission to import chats and access to a tool-capable model can create notes or search, read, and modify notes their existing grants cover despite being denied Notes. From 0.12.0, the same path also bypasses the instance-wide Notes switch enforced…",
+    "cve_ids": [
+      "CVE-2026-154716"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.4,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "87d93ab94b9effe0",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154717",
+    "title": "CVE-2026-154717: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In version 0.13.4, a continue-mode chat collaborator can change the chat's terminal selection without a check against the collaborator's own grants. When the collaborator opens a chat-scoped terminal, the lookup uses the chat owner's template permission. With Tool Servers enabled, a collaborator who has read access to the configured orchestrator connection and knows the restricted template ID can start their own terminal using that template and change the shared selection, but cannot access the…",
+    "cve_ids": [
+      "CVE-2026-154717"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.2,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "520d2fd6941cbbe6",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154784",
+    "title": "CVE-2026-154784: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.12.4, the calendar event chip passes a shared event's title and location to a tooltip that renders HTML by default. A verified user can share a calendar with another user without acceptance and affect the recipient's page when they hover or focus the event. The advisory demonstrates limited disclosure through CSS and deletion of uploaded files after an administrator clicks an injected control. The sanitizer blocks scripts; this is not a claim of…",
+    "cve_ids": [
+      "CVE-2026-154784"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.6,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ab639333794d81eb",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154693",
+    "title": "CVE-2026-154693: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. With Channels enabled, group-channel actions starting in 0.6.41 and prior to version 0.14.0 can recreate a membership after its removal. Message insertion applies the automatic membership behavior intended for standard channels, so a post that overlaps removal can restore access. From 0.7.0 until the message fix, a webhook the removed member previously created as a channel manager or administrator can also restore access without a race. Muting can restore membership if it overlaps removal in…",
+    "cve_ids": [
+      "CVE-2026-154693"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.4,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "523eb347489135b4",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154781",
+    "title": "CVE-2026-154781: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.0, live note collaboration checks the grant on a note but omits the user's Notes feature permission. A user denied that permission can still open a new live connection to read a shared note when another user has it open for live editing. A user with a write grant can save changes without another participant. This does not extend access to unshared notes or allow the user to create, list, delete, or share notes through that connection. This…",
+    "cve_ids": [
+      "CVE-2026-154781"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.2,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9d2a3c2fdc943297",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154783",
+    "title": "CVE-2026-154783: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.0, the retrieval document loader decides whether to apply an archive expansion limit from the upload's name or declared type, while spreadsheet parsing recognizes the file by its contents. An authenticated user can submit a ZIP-based spreadsheet under a legacy spreadsheet extension and bypass the archive limit, exhausting memory during processing and potentially stopping the worker. This issue is fixed in 0.13.0. CVSS 6.5 MEDIUM. Published…",
+    "cve_ids": [
+      "CVE-2026-154783"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "4df822705eb2a331",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154793",
+    "title": "CVE-2026-154793: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.0 and prior to version 0.12.0, the model-list handler parses chat-variable values from active custom model system prompts before filtering models by user. If at least one model connection is configured, a user with workspace model-creation permission can store a deeply nested value that the parser does not handle, causing model-list requests to fail for everyone even if the model is private. The outage persists across restarts while the affected model remains active.…",
+    "cve_ids": [
+      "CVE-2026-154793"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9b038d2c56f1b7b9",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154690",
+    "title": "CVE-2026-154690: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.41 and prior to version 0.12.0, Socket.IO channel subscriptions do not apply the administrator's current Channels permission. The handlers omit the feature check through 0.7.2; from 0.8.0 they use the configured default instead of the current setting. With Channels enabled, a user denied through the administrator's settings can still receive messages from channels and direct messages they otherwise have access to. On releases that check the default, that default must…",
+    "cve_ids": [
+      "CVE-2026-154690"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.3,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d5679709f08dc111",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154698",
+    "title": "CVE-2026-154698: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.1.124 and prior to version 0.12.5, the retrieval web-page loader and remote-document fetch can read a complete response after automatic HTTP decompression, without an effective bound on expansion. A verified user who can cause retrieval to fetch a compressed response from a remote server can exhaust server memory and stop the process. The affected fetch paths predate the dedicated retrieval URL route introduced in 0.11.1. This issue is fixed in 0.12.5. CVSS 6.5 MEDIUM.…",
+    "cve_ids": [
+      "CVE-2026-154698"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9ccc7fd5fd7c0ca8",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154700",
+    "title": "CVE-2026-154700: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.3 and prior to version 0.12.0, the built-in calendar update and delete tools treat event creation as continuing authorization even after the creator loses calendar write access. A former collaborator can edit, cancel, or delete events they previously created in another user's calendar after losing access or being downgraded to read-only. The update tool also discloses event details after read access is revoked. The ordinary calendar routes enforce current grants, and…",
+    "cve_ids": [
+      "CVE-2026-154700"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.4,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "fd1d3afb0e45b23e",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154714",
+    "title": "CVE-2026-154714: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.1, chat search preview generation synchronously compares an unbounded set of search terms against chat message text. A verified user can cause the worker to stop serving other requests while it builds a preview from their own chats; in the default single-worker deployment this affects the entire instance. Version 0.12.5 moved preview generation from the search response to a separate one-chat request but left the term count unbounded. This…",
+    "cve_ids": [
+      "CVE-2026-154714"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "5ad3c20d064cc621",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154777",
+    "title": "CVE-2026-154777: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.12.0, the shared-chat clone handler loads the chat snapshot before it reads the share's access record and does not fail closed when that record is missing. A verified user who knows a restricted share identifier but lacks a read grant can obtain a persistent copy of the owner's private chat if the clone overlaps the owner's revocation. From 0.10.0, the clone also requires chat import permission. This issue is fixed in 0.12.0. CVSS 4.8 MEDIUM.…",
+    "cve_ids": [
+      "CVE-2026-154777"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.8,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "98679ccc8e0cc102",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154780",
+    "title": "CVE-2026-154780: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.13.1, the prompt and skill history diff handlers perform unbounded line comparisons on stored versions in the request worker. A user who can author, import, or edit shared prompts or skills can supply the versions, and a user with read access can request the comparison once they exist. A costly comparison stalls a worker and can make the default single-worker deployment unavailable. The advisory demonstrates the effect for skill history and…",
+    "cve_ids": [
+      "CVE-2026-154780"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.3,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "284e3be14daa7c21",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154790",
+    "title": "CVE-2026-154790: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In 0.11.0 through version 0.14.0, creating or updating a notification target resolves its hostname using a blocking call on the server request loop. With user webhooks enabled, a user with Webhooks permission can stall a worker during slow DNS lookups, making the default single-worker deployment unavailable. In 0.11.0 only, enabling local web fetch skips the affected lookup. No data disclosure or modification is reported. This issue is fixed in 0.14.1. CVSS 6.5 MEDIUM. Published 2026-12-24.",
+    "cve_ids": [
+      "CVE-2026-154790"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "3573adaca7322a75",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154792",
+    "title": "CVE-2026-154792: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.14.1, Socket.IO channel and note joins accept a user's token without binding the connection to the same account. A connection established while the token owner has read access can stay subscribed after revocation if it belongs to a different account or is unsigned. Cleanup tracks connections by their signed-in identity. Before 0.12.0, the mismatch matters for revocations that already closed tracked connections, such as account removal. Both…",
+    "cve_ids": [
+      "CVE-2026-154792"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.3,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "00c39f0f16af6803",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154675",
+    "title": "CVE-2026-154675: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In 0.6.16 through versions before 0.12.0 and in 0.12.5 through versions before 0.13.1, the live collaboration handler accepts non-note document IDs and cancels background tasks using the document ID without checking access to the corresponding chat. A caller who knows another user's chat ID can interrupt an in-progress reply but cannot read its content. No account is required through 0.8.10; the later affected versions require sign-in. Versions 0.12.0 through 0.12.4 are not affected. The…",
+    "cve_ids": [
+      "CVE-2026-154675"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 3.7,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e42c6450bf39283d",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154697",
+    "title": "CVE-2026-154697: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.0 and prior to version 0.12.0, shared-folder updates and subfolder creation validate new knowledge base and file attachments against the folder owner's permissions instead of the editor's. A verified user with write access to the folder and knowledge of a resource ID can attach resources they cannot read directly and receive their contents as context in a retrieval-augmented chat. Exposure is bounded by the folder owner's access, which may be instance-wide for an…",
+    "cve_ids": [
+      "CVE-2026-154697"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1aabdd73749ff2fd",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154787",
+    "title": "CVE-2026-154787: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In 0.6.19 through 0.13.5, trusted-header sign-in can select a stale login record left when SCIM changed an account's email on 0.12.0 or earlier. If the identity provider reassigns that former address and the lookup selects the old record, the new holder can obtain the renamed user's session. The usual API rejects the mismatched email behind the proxy, but the session can still receive live updates and read or overwrite private notes with known IDs. Trusted role or group headers can also…",
+    "cve_ids": [
+      "CVE-2026-154787"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.2,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a4ad3419a4b08049",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154788",
+    "title": "CVE-2026-154788: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in 0.7.0 and prior to version 0.13.5, the group listing omits the membership check when filtering for groups whose sharing setting is No one. A signed-in non-member can read those groups' permissions, configuration, owner IDs and member counts but cannot read member lists or modify the groups. The advisory covers PostgreSQL throughout the affected range and additionally SQLite in 0.7.0 through 0.7.2. This issue is fixed in 0.13.5. CVSS 4.3 MEDIUM. Published 2026-12-24.",
+    "cve_ids": [
+      "CVE-2026-154788"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.3,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "124a84fd2b0d7c14",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154692",
+    "title": "CVE-2026-154692: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.13.5, the single-message update and message-event handlers authorize a continue-mode shared chat's owner to edit messages without checking the message author. The owner can change a collaborator's existing message while retaining the collaborator's displayed name. Whole-chat saves already preserve other members' messages. The issue is limited to chats the caller owns and is fixed in 0.13.5. CVSS 3.5 LOW. Published 2026-12-24.",
+    "cve_ids": [
+      "CVE-2026-154692"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 3.5,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "27c68fed941dbafa",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154778",
+    "title": "CVE-2026-154778: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.12.4, the chat create, import and update routes copy client-supplied message author values into analytics without binding the author to the signed-in user. A verified user can attribute fabricated text, message counts, and token usage to another account. The forged records affect usage and analytics, not the target's private chats or access permissions. This issue is fixed in 0.12.4. CVSS 4.3 MEDIUM. Published 2026-12-24.",
+    "cve_ids": [
+      "CVE-2026-154778"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 4.3,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "990627f3c6d10d4c",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154713",
+    "title": "CVE-2026-154713: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.14.0, a live chat subscription can pass its access check during revocation but enter the session registry after the revocation cleanup has run. A previously authorized user whose join overlaps removal of access to a shared chat or folder can continue receiving new messages and streamed replies until the connection leaves or is removed. This issue is fixed in 0.14.0. CVSS 3.1 LOW. Published 2026-12-24.",
+    "cve_ids": [
+      "CVE-2026-154713"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 3.1,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "0fd3c5d8edf03868",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154779",
+    "title": "CVE-2026-154779: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.11 and prior to version 0.12.0, the inline-image cleanup in the background task handler applies a regular expression with excessive backtracking to stored message text after a saved-chat completion. An approved user can stall the request loop by causing that cleanup to process their message. Temporary chats do not take the affected path. This issue is fixed in 0.12.0. CVSS 6.5 MEDIUM. Published 2026-12-24.",
+    "cve_ids": [
+      "CVE-2026-154779"
+    ],
+    "discovered_at": "2026-12-24T02:38:21.778Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 6.5,
+      "kev": false,
+      "matched_keyword": "Open WebUI",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7734e7b023bc21f5",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128527",
+    "title": "CVE-2026-128527: Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4 allows a…",
+    "published_at": "2026-12-23",
+    "publisher": "NVD",
+    "hint": "Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4 allows a remote attacker holding any valid API key (including a zero-permission key issued for chatbot embeds) to execute attacker-supplied JavaScript in the server's vm2 sandbox and to exfiltrate decrypted stored provider credentials to an attacker-controlled URL (server-side request forgery. CVSS n/a. Published 2026-12-23.",
+    "cve_ids": [
+      "CVE-2026-128527"
+    ],
+    "discovered_at": "2026-12-24T02:40:01.857Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": null,
+      "kev": false,
+      "matched_keyword": "Flowise",
+      "incident_date": "2026-12-23",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b695e5d112510e61",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204",
+    "title": "CVE-2026-159204: n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the…",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, which skip the withoutHostEnvHeaders and getOpenAiClientIdentity guards. Authenticated users who can create credentials and run workflows can point the base URL at a server they control to receive host OPENAI_CUSTOM_HEADERS secrets and OpenAI organization and project identifiers. CVSS 7.1 HIGH. Published 2026-12-24.",
+    "cve_ids": [
+      "CVE-2026-159204"
+    ],
+    "discovered_at": "2026-12-24T02:41:22.909Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 7.1,
+      "kev": false,
+      "matched_keyword": "Azure AI Foundry",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
   }
 ]
