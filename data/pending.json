@@ -18653,5 +18653,144 @@
       "incident_date": "2026-12-24",
       "ai_hint": true
     }
+  },
+  {
+    "key": "595cd2c0e4382fe4",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner",
+    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+    "published_at": "2026-12-24",
+    "publisher": "SecurityWeek",
+    "hint": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T10:20:03.924Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "3f162a31bd30dac4",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "published_at": "2026-12-24",
+    "publisher": "BleepingComputer",
+    "hint": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T10:20:04.097Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5d6d007f96a13f71",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "published_at": "2026-12-24",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T10:20:04.199Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d888781c5acce011",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "published_at": "2026-12-24",
+    "publisher": "The Hacker News",
+    "hint": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+    "cve_ids": [
+      "CVE-2026-107101"
+    ],
+    "discovered_at": "2026-12-24T10:20:04.199Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "380b317eaf5559ca",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "published_at": "2026-12-24",
+    "publisher": "The Hacker News",
+    "hint": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T10:20:04.199Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c3b19866b4e38964",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "published_at": "2026-12-24",
+    "publisher": "The Hacker News",
+    "hint": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+    "cve_ids": [
+      "CVE-2026-156441"
+    ],
+    "discovered_at": "2026-12-24T10:20:04.199Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "feec25f089da1687",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report",
+    "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+    "published_at": "2026-12-24",
+    "publisher": "Help Net Security",
+    "hint": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven actions PromptSpy, an Android malware family previously documented by ESET researchers, uses generative AI to determine how to interact with an infected device. … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T10:20:04.598Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7abb5988d7213b1f",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/24/quest-identity-threat-detection",
+    "title": "Healthcare has the worst record on identity recovery testing",
+    "published_at": "2026-12-24",
+    "publisher": "Help Net Security",
+    "hint": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall under the category of non-human identities. These accounts and credentials allow applications and automated processes to access services, exchange information and perform tasks across corporate networks. Around … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T10:20:04.598Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e835cf63345bda24",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices",
+    "title": "Mobile phishing on employee devices is up 380%",
+    "published_at": "2026-12-24",
+    "publisher": "Help Net Security",
+    "hint": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the number of devices on which employees clicked malicious links grew 110% in … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T10:20:04.598Z",
+    "extra": {
+      "ai_hint": false
+    }
   }
 ]
