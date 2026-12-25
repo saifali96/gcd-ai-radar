@@ -19338,5 +19338,52 @@
       "query": "data breach",
       "ai_hint": false
     }
+  },
+  {
+    "key": "7c882282404a7b93",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "published_at": "2026-12-25",
+    "publisher": "The Hacker News",
+    "hint": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+    "cve_ids": [
+      "CVE-2026-114015"
+    ],
+    "discovered_at": "2026-12-25T10:29:52.207Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ed64ef5091a010d5",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "published_at": "2026-12-25",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+    "cve_ids": [],
+    "discovered_at": "2026-12-25T10:29:52.208Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "352d4106f9cba2b6",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "published_at": "2026-12-25",
+    "publisher": "The Hacker News",
+    "hint": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+    "cve_ids": [],
+    "discovered_at": "2026-12-25T10:29:52.208Z",
+    "extra": {
+      "ai_hint": false
+    }
   }
 ]
