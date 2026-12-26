@@ -19911,5 +19911,57 @@
     "extra": {
       "ai_hint": false
     }
+  },
+  {
+    "key": "9b2c4d7d0ff59c80",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "published_at": "2026-12-26",
+    "publisher": "BleepingComputer",
+    "hint": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-26T16:24:01.665Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a9693e80f52c50fc",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "published_at": "2026-12-26",
+    "publisher": "BleepingComputer",
+    "hint": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-26T16:24:01.665Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "73deab7c5e833970",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205",
+    "title": "CVE-2026-160205: dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated…",
+    "published_at": "2026-12-26",
+    "publisher": "NVD",
+    "hint": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path class and object introspection to escape _safe_builtins() and execute code as the demo user. CVSS 9.3 CRITICAL. Published 2026-12-26.",
+    "cve_ids": [
+      "CVE-2026-160205"
+    ],
+    "discovered_at": "2026-12-26T16:24:39.660Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 9.3,
+      "kev": false,
+      "matched_keyword": "Gradio",
+      "incident_date": "2026-12-26",
+      "ai_hint": true
+    }
   }
 ]
