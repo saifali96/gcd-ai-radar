@@ -19963,5 +19963,46 @@
       "incident_date": "2026-12-26",
       "ai_hint": true
     }
+  },
+  {
+    "key": "97e1dab53fe04d31",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://github.com/Jalendar10/argus-guard",
+    "title": "Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks",
+    "published_at": "2026-12-26",
+    "publisher": "GitHub",
+    "hint": "ARGUS Guard 4B: open security guard for AI prompts, agents, MCP tools and APIs - Jalendar10/argus-guard",
+    "cve_ids": [],
+    "discovered_at": "2026-12-26T20:53:26.580Z",
+    "extra": {
+      "hn_id": "51065798",
+      "points": 1,
+      "comments": 0,
+      "query": "prompt injection",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "df1343afe84998c6",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160079",
+    "title": "CVE-2026-160079: A vulnerability was determined in langgenius dify 1.20.0/1.21.0.",
+    "published_at": "2026-12-26",
+    "publisher": "NVD",
+    "hint": "A vulnerability was determined in langgenius dify 1.20.0/1.21.0. This issue affects the function resolve_binding_path of the file dify-agent/src/dify_agent/server/binding_files.py of the component Execution Bindings. This manipulation of the argument path causes path traversal. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way. CVSS 5.5 MEDIUM. Published 2026-12-26.",
+    "cve_ids": [
+      "CVE-2026-160079"
+    ],
+    "discovered_at": "2026-12-26T20:54:50.621Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.5,
+      "kev": false,
+      "matched_keyword": "Dify",
+      "incident_date": "2026-12-26",
+      "ai_hint": true
+    }
   }
 ]
