@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "key": "6baa0fd09179d3a6",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160148",
+    "title": "CVE-2026-160148: A vulnerability has been found in ggml-org llama.cpp up to b13235.",
+    "published_at": "2026-12-27",
+    "publisher": "NVD",
+    "hint": "A vulnerability has been found in ggml-org llama.cpp up to b13235. The impacted element is the function get_arr of the file src/llama-model-loader.cpp. The manipulation leads to numeric truncation error. The attack needs to be performed locally. The exploit has been disclosed to the public and may be used. The pull request to fix this issue awaits acceptance. CVSS 1.9 LOW. Published 2026-12-27.",
+    "cve_ids": [
+      "CVE-2026-160148"
+    ],
+    "discovered_at": "2026-12-27T07:14:46.622Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 1.9,
+      "kev": false,
+      "matched_keyword": "llama.cpp",
+      "incident_date": "2026-12-27",
+      "ai_hint": true
+    }
+  }
+]
