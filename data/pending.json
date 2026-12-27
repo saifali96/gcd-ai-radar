@@ -20,5 +20,73 @@
       "incident_date": "2026-12-27",
       "ai_hint": true
     }
+  },
+  {
+    "key": "7838044629c96fba",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "published_at": "2026-12-27",
+    "publisher": "BleepingComputer",
+    "hint": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-27T19:45:43.035Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4668cf3b6457c5f2",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "published_at": "2026-12-27",
+    "publisher": "BleepingComputer",
+    "hint": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-27T19:45:43.035Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "aadfc9d4a72d5302",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://trusources.ai/blog/spoofed-water-utility-stripe",
+    "title": "No prompt injection: bypassing Muse and Stripe payment guardrails",
+    "published_at": "2026-12-27",
+    "publisher": "trusources.ai",
+    "hint": "A fake $1 water bill, a Stripe Link, and an AI agent with no way to tell a real vendor from a fake one. Muse approved the payment anyway.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-27T19:45:44.324Z",
+    "extra": {
+      "hn_id": "51076049",
+      "points": 1,
+      "comments": 0,
+      "query": "prompt injection",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1915e695c133cfea",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://aa.com.tr/en/europe/vodafone-data-breach-reportedly-affects-nearly-25-000-customers/4172576",
+    "title": "Vodafone data breach reportedly affects nearly 25,000 customers",
+    "published_at": "2026-12-27",
+    "publisher": "aa.com.tr",
+    "hint": "Personal and banking information may have been compromised in cyberattack, while telecommunications services remain unaffected | Anadolu",
+    "cve_ids": [],
+    "discovered_at": "2026-12-27T19:46:01.054Z",
+    "extra": {
+      "hn_id": "51075553",
+      "points": 6,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
   }
 ]
