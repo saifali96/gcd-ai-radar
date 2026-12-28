@@ -195,5 +195,24 @@
     "extra": {
       "ai_hint": true
     }
+  },
+  {
+    "key": "f94a2e087eb9e514",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://securityfocus.com/cve/CVE-2026-160584",
+    "title": "CVE-2026-160584 - PSIRT. COM",
+    "published_at": "2026-12-28",
+    "publisher": "securityfocus.com",
+    "hint": "Bugtraq, the legendary vulnerability disclosure mailing list, is back under community stewardship.",
+    "cve_ids": [
+      "CVE-2026-160584"
+    ],
+    "discovered_at": "2026-12-28T10:21:40.530Z",
+    "extra": {
+      "query": "prompt injection",
+      "gdelt_domain": "securityfocus.com",
+      "ai_hint": false
+    }
   }
 ]
