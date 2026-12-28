@@ -88,5 +88,112 @@
       "query": "data breach",
       "ai_hint": false
     }
+  },
+  {
+    "key": "176a4b0bf5a2ee22",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "published_at": "2026-12-28",
+    "publisher": "SecurityWeek",
+    "hint": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T06:28:51.590Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ebbd21dbb85f03d7",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "published_at": "2026-12-28",
+    "publisher": "The Hacker News",
+    "hint": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T06:28:51.686Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "28c1c0e3862a227a",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "published_at": "2026-12-28",
+    "publisher": "The Hacker News",
+    "hint": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T06:28:51.686Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e0e651f89c24770b",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "published_at": "2026-12-28",
+    "publisher": "The Hacker News",
+    "hint": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T06:28:51.686Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b8ecf05da1d9f2e9",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "published_at": "2026-12-28",
+    "publisher": "The Hacker News",
+    "hint": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T06:28:51.686Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1535b36aa7acfbbb",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "published_at": "2026-12-28",
+    "publisher": "The Hacker News",
+    "hint": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+    "cve_ids": [
+      "CVE-2026-160591"
+    ],
+    "discovered_at": "2026-12-28T06:28:51.686Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "eabb93465d8424b5",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews",
+    "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+    "published_at": "2026-12-28",
+    "publisher": "Help Net Security",
+    "hint": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how organizations can manage evolving risks, allocate security resources, and strengthen operational resilience. U.S. Bank CISO says the security role keeps growing and no … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T06:28:51.914Z",
+    "extra": {
+      "ai_hint": true
+    }
   }
 ]
