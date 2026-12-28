@@ -214,5 +214,247 @@
       "gdelt_domain": "securityfocus.com",
       "ai_hint": false
     }
+  },
+  {
+    "key": "f2b7182f3c85510f",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
+    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "published_at": "2026-12-28",
+    "publisher": "SecurityWeek",
+    "hint": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.113Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "bc4bc3d507763d4b",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
+    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+    "published_at": "2026-12-28",
+    "publisher": "SecurityWeek",
+    "hint": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.113Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "27ad19f372d801e3",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/blackboard-breach-triggers-global-learning-platform-outage",
+    "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+    "published_at": "2026-12-28",
+    "publisher": "SecurityWeek",
+    "hint": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.113Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "94605790cd07c675",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "published_at": "2026-12-28",
+    "publisher": "BleepingComputer",
+    "hint": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.170Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "7eaa7eb58abd465f",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "published_at": "2026-12-28",
+    "publisher": "The Hacker News",
+    "hint": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.215Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9b7b9b9f1b1d426c",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "published_at": "2026-12-28",
+    "publisher": "The Hacker News",
+    "hint": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.215Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9a1e48027e237cad",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "published_at": "2026-12-28",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.215Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "79314947bbb597b2",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "published_at": "2026-12-28",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.215Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d9a283849d38af84",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+    "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+    "published_at": "2026-12-28",
+    "publisher": "The Record",
+    "hint": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.396Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "777d214dbed78fac",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+    "published_at": "2026-12-28",
+    "publisher": "The Record",
+    "hint": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.396Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "cc794371447fc8ba",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+    "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+    "published_at": "2026-12-28",
+    "publisher": "The Record",
+    "hint": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.396Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "8f17d0048a6e1fae",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation",
+    "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+    "published_at": "2026-12-28",
+    "publisher": "Help Net Security",
+    "hint": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege change that would remove it. A role or user allowed to edit IAM policies can often grant itself administrator access. The tool flags single permissions that are dangerous alone … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:41.628Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c86209dea419821b",
+    "source_id": "unit42",
+    "origin": "news",
+    "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting",
+    "title": "Abuse With RMMs: The Needle in a Haystack",
+    "published_at": "2026-12-28",
+    "publisher": "Unit 42",
+    "hint": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:43.544Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "dcf013419fb46195",
+    "source_id": "hibp",
+    "origin": "news",
+    "url": "https://haveibeenpwned.com/Breach/LeakedCx",
+    "title": "Leaked.cx data breach exposes 327,296 accounts",
+    "published_at": "2026-12-28",
+    "publisher": "Have I Been Pwned",
+    "hint": "In December 2026, the unreleased music forum Leaked.cx suffered a data breach when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, IP addresses, geographic locations, bcrypt password hashes and private messages between members. In a statement announcing the permanent closure of the forum , the site's owner acknowledged that \"updates were left undone for too long, weaknesses stayed open that should have been closed\".",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:44.987Z",
+    "extra": {
+      "classifier_hint": "Have I Been Pwned lists a confirmed breach of Leaked.cx (leaked.cx): 327,296 accounts, breach date 2026-12-27, data exposed: Email addresses, Geographic locations, IP addresses, Passwords, Private messages, Usernames. A confirmed breach of a named service; severity 4 when personal data was exposed; AI plays no role unless the service is an AI product.",
+      "hibp": true,
+      "incident_date": "2026-12-27",
+      "pwn_count": 327296,
+      "data_classes": [
+        "Email addresses",
+        "Geographic locations",
+        "IP addresses",
+        "Passwords",
+        "Private messages",
+        "Usernames"
+      ],
+      "domain": "leaked.cx",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bc288dbe1c81a318",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://shiftdelete.net/en/samsung-data-breach-partner-hack-chip-division-1625-records",
+    "title": "Samsung data breach: hacked partner exposed chip unit staff data",
+    "published_at": "2026-12-28",
+    "publisher": "shiftdelete.net",
+    "hint": "",
+    "cve_ids": [],
+    "discovered_at": "2026-12-28T17:47:49.899Z",
+    "extra": {
+      "hn_id": "51084921",
+      "points": 1,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
   }
 ]
