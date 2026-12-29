@@ -2490,5 +2490,276 @@
       "gdelt_domain": "northsomersettimes.co.uk",
       "ai_hint": false
     }
+  },
+  {
+    "key": "e28e7c0c457bb0db",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "published_at": "2026-12-29",
+    "publisher": "BleepingComputer",
+    "hint": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T23:36:49.159Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "dc37310b5af1de55",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "published_at": "2026-12-29",
+    "publisher": "BleepingComputer",
+    "hint": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.…",
+    "cve_ids": [
+      "CVE-2026-81735"
+    ],
+    "discovered_at": "2026-12-29T23:36:49.159Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1212bbe9c71d3fbf",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211",
+    "title": "CVE-2026-161211: Validator Nu.Validator — Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "published_at": "2026-12-29",
+    "publisher": "CISA",
+    "hint": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-29: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and…",
+    "cve_ids": [
+      "CVE-2026-161211"
+    ],
+    "discovered_at": "2026-12-29T23:36:53.154Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-29",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-01",
+      "ransomware": false,
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a56a634f965e144c",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728",
+    "title": "CVE-2026-52728: pluginsGLPI GenericObject — pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "published_at": "2026-12-29",
+    "publisher": "CISA",
+    "hint": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-29: exploitation confirmed. Required action: Apply mitigations in accordance with vendor…",
+    "cve_ids": [
+      "CVE-2026-52728"
+    ],
+    "discovered_at": "2026-12-29T23:36:53.154Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-29",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-01",
+      "ransomware": false,
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ab7c8aa2a126555c",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175",
+    "title": "CVE-2020-15175: GLPI Project / Teclib GLPI — Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "published_at": "2026-12-29",
+    "publisher": "CISA",
+    "hint": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-29: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04…",
+    "cve_ids": [
+      "CVE-2020-15175"
+    ],
+    "discovered_at": "2026-12-29T23:36:53.154Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-29",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-01",
+      "ransomware": false,
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "167ca6d471568167",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149358",
+    "title": "CVE-2026-149358: CAREL boss Supervisors — CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "published_at": "2026-12-29",
+    "publisher": "CISA",
+    "hint": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-29: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions,…",
+    "cve_ids": [
+      "CVE-2026-149358"
+    ],
+    "discovered_at": "2026-12-29T23:36:53.154Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-29",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-01",
+      "ransomware": false,
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "35c33bcd6733087e",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1912",
+    "title": "Attackers Reportedly Used AI Agents in Ivanti Cloud Help Desk Breach and Accessed Customers' Microsoft 365 Environments",
+    "published_at": "2026-12-17",
+    "publisher": "AI Incident Database",
+    "hint": "Ivanti said attackers used automated AI tools including ARTEX in an intrusion that exposed credentials customers had shared with its cloud help-desk platform. Microsoft attributed subsequent activity to Storm-3429 and observed unauthorized access to customers' Microsoft 365 environments, including retrieval of emails. Ivanti suspended its cloud help-desk service to contain the incident, disrupting IT support at customer organizations. Deployer: Threat actors, Storm-3429, AI agent system deployers, Agentic threat actors. Developer: Autumn-27, ARTEX developers, AI agent system developers.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T23:36:54.963Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-17.",
+      "aiid_id": 1912,
+      "incident_date": "2026-12-17",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ff14ab80229cf00f",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1913",
+    "title": "Attackers Reportedly Used the ARTEX AI Tool to Steal Financial and Identity Data Later Found on a Public Server",
+    "published_at": "2026-12-23",
+    "publisher": "AI Incident Database",
+    "hint": "Microsoft found thousands of sensitive items, including passports and bank statements, on a public server running ARTEX, an AI tool used for cyber intrusions. It assessed that the material came from financial institutions in Western countries. An ARTEX task summary described exporting about 19.25 million database rows in nine minutes, apparently from one institution. Microsoft referred the case to law enforcement. Deployer: Agentic threat actors, Threat actors, AI system deployers, Cybercriminals, hackers. Developer: ARTEX developers, Autumn-27, Developers of AI tools used in cyber…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T23:36:54.963Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-23.",
+      "aiid_id": 1913,
+      "incident_date": "2026-12-23",
+      "mit_subdomain": "Fraud, scams, and targeted manipulation",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "357a227e1d21065d",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1915",
+    "title": "Suspected AI-Assisted Intrusion Disrupted Refunds and Grocery Distribution at Australian Supermarket Chain Coles",
+    "published_at": "2026-11-13",
+    "publisher": "AI Incident Database",
+    "hint": "An intruder reportedly accessed multiple systems at Coles, an Australian supermarket chain. Two sources told ABC News that AI appeared to play a significant role. The intrusion and recovery reportedly interrupted refunds, affected hundreds of orders at Coles-owned Liquorland and forced staff to plan grocery deliveries manually. Coles said its investigation had found no evidence that customer, staff, or supplier data was compromised or removed. Deployer: Threat actors, hackers, Cybercriminals. Developer: Developers of AI tools used in cyber intrusions. Harmed: Workers, Liquorland, Information…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T23:36:54.963Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-11-13.",
+      "aiid_id": 1915,
+      "incident_date": "2026-11-13",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "1ad2b3abfeabd19c",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1916",
+    "title": "Purported AI Agent-Linked Intrusion Reportedly Exposed Personal Data of 320 People at Australian Workforce Screening Firm Kinatico",
+    "published_at": "2026-11-27",
+    "publisher": "AI Incident Database",
+    "hint": "Australian workforce screening company Kinatico reported external AI agent activity in Cited, its legacy platform. Its investigation found unauthorized access to personal information about 320 people, including passport or driver's license numbers for 19. Kinatico took Cited offline, later restored it and notified affected people and Australia's privacy regulator. Deployer: Threat actors, hackers, Cybercriminals, AI agent system deployers, Agentic threat actors. Developer: Developers of AI tools used in cyber intrusions, AI agent system developers. Harmed: Privacy, People whose personal…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T23:36:54.963Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-11-27.",
+      "aiid_id": 1916,
+      "incident_date": "2026-11-27",
+      "mit_subdomain": "Compromise of privacy by obtaining, leaking or correctly inferring sensitive information",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "5174a422f898d0b7",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1917",
+    "title": "Purported AI Voice Impersonation Reportedly Cost a Company in Switzerland's Canton of Schwyz Several Million Francs",
+    "published_at": "2026-01-19",
+    "publisher": "AI Incident Database",
+    "hint": "Police in Switzerland's canton of Schwyz said fraudsters used a purportedly AI-manipulated voice to impersonate a known business partner by phone. The company owner made several bank transfers totaling several million Swiss francs to an account in Asia. The fraud came to light after the payments, and cantonal police and prosecutors opened an investigation. Deployer: Scammers, Impersonation scammers, Voice cloning impersonation scammers, Synthetic media creators, Deepfake creators. Developer: Synthetic audio generation technology developers, Synthetic media generation technology developers,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T23:36:54.963Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-01-19.",
+      "aiid_id": 1917,
+      "incident_date": "2026-01-19",
+      "mit_subdomain": "Fraud, scams, and targeted manipulation",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "30ed75d706370eb0",
+    "source_id": "aiid",
+    "origin": "seed_aiid",
+    "url": "https://incidentdatabase.ai/cite/1914",
+    "title": "Florida-Based Hospital System Orlando Health Reportedly Took Systems Offline After a Cyberattack It Attributed to the ARTEX AI Tool",
+    "published_at": "2026-12-20",
+    "publisher": "AI Incident Database",
+    "hint": "Orlando Health, a Florida-based hospital system with facilities in Alabama, reportedly took select systems offline after a cyberattack it attributed to ARTEX, an AI-enabled hacking tool. The shutdown disrupted electronic records, phone lines, and the MyChart patient portal. Staff used paper records, and patients reported delays obtaining care, including a missed mammogram. The extent of unauthorized access and any data theft remain unverified. Deployer: Threat actors, Agentic threat actors, hackers, Cybercriminals, AI agent system deployers. Developer: AI agent system developers, ARTEX…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T23:36:54.963Z",
+    "extra": {
+      "classifier_hint": "AI Incident Database record (CC BY-SA 4.0). The description is an editor summary; the original reports are listed as sources. In scope only if the incident is a cybersecurity event involving AI (attack on an AI system, or AI used in an attack); AI harms without a security angle are out of scope. incident_date: 2026-12-20.",
+      "aiid_id": 1914,
+      "incident_date": "2026-12-20",
+      "mit_subdomain": "Cyberattacks, weapon development or use, and mass harm",
+      "additional_sources": [],
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e766cf34fb2293fd",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+    "title": "Google says hacker stole code of two Gemini AI models in data breach",
+    "published_at": "2026-12-29",
+    "publisher": "rnz.co.nz",
+    "hint": "A hacker stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday (all times local), in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T23:36:56.885Z",
+    "extra": {
+      "hn_id": "51110943",
+      "points": 5,
+      "comments": 1,
+      "query": "data breach",
+      "ai_hint": true
+    }
   }
 ]
