@@ -1249,5 +1249,1246 @@
       "incident_date": "2026-12-29",
       "ai_hint": false
     }
+  },
+  {
+    "key": "26b7f161fc2876b3",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://chelmsfordcitynews.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "chelmsfordcitynews.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.080Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "chelmsfordcitynews.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "968b00071da105b4",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://huntspost.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "huntspost.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.080Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "huntspost.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "692800c4a49ad742",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://islingtongazette.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "islingtongazette.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "islingtongazette.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9244e0bd1d12b7a3",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://hillingdontimes.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "hillingdontimes.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "hillingdontimes.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9e5dfd18d28485fe",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://brentwoodlive.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "brentwoodlive.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "brentwoodlive.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e681b6c05899b820",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://thetelegraphandargus.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for | Bradford Telegraph and Argus",
+    "published_at": "2026-12-29",
+    "publisher": "thetelegraphandargus.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "thetelegraphandargus.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c983e1d6a0dfb41f",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://clydebankpost.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "clydebankpost.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "clydebankpost.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "169bac7609d4f9d7",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://milfordmercury.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "milfordmercury.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "milfordmercury.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "84764afd92a5a872",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://richmondandtwickenhamtimes.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for | Richmond and Twickenham Times",
+    "published_at": "2026-12-29",
+    "publisher": "richmondandtwickenhamtimes.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "richmondandtwickenhamtimes.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "22dae730792cb7c9",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://leaderlive.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "leaderlive.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "leaderlive.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bc1f8851dae21745",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://thewestonmercury.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "thewestonmercury.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "thewestonmercury.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "89b0b4f2400e575c",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://barryanddistrictnews.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "barryanddistrictnews.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "barryanddistrictnews.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c8795daa3fb8beee",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://whtimes.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "whtimes.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "whtimes.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4286d499e7215f1e",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://edp24.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "edp24.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "edp24.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "8e74b48751464aec",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://fenlandcitizen.co.uk/national/cyber-attacks-2026-the-year-that-nobody-was-prepared-for-175979",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "fenlandcitizen.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "fenlandcitizen.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "6e258849d1ccf996",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://southwalesguardian.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "southwalesguardian.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "southwalesguardian.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1da419cab2e3961f",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://theargus.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "theargus.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "theargus.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2bdc6834c50e9a99",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://thisisoxfordshire.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "thisisoxfordshire.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "thisisoxfordshire.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c1083e0c3abd753d",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://rhyljournal.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "rhyljournal.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "rhyljournal.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2b1a2eeb9dbce68d",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://eppingforestguardian.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "eppingforestguardian.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "eppingforestguardian.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "69494d63b8aa7156",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://stratford-herald.com/national/cyber-attacks-2026-the-year-that-nobody-was-prepared-for-175979",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "stratford-herald.com",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.081Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "stratford-herald.com",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ddf209c86879af49",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://hertsad.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "hertsad.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "hertsad.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2c6ffb493442b6e7",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://clactonandfrintongazette.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for | Clacton and Frinton Gazette",
+    "published_at": "2026-12-29",
+    "publisher": "clactonandfrintongazette.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "clactonandfrintongazette.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9dc852325b70264c",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://impartialreporter.com/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "impartialreporter.com",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "impartialreporter.com",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d4a29d327ccae75d",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://eadt.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for | East Anglian Daily Times",
+    "published_at": "2026-12-29",
+    "publisher": "eadt.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "eadt.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5d9b64db8f3df88f",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://harrowtimes.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "harrowtimes.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "harrowtimes.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "102a6f5585596d27",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://burnhamandhighbridgeweeklynews.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for | Burnham and Highbridge Weekly News",
+    "published_at": "2026-12-29",
+    "publisher": "burnhamandhighbridgeweeklynews.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "burnhamandhighbridgeweeklynews.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "32c80a58eeb85cd0",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://chardandilminsternews.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "chardandilminsternews.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "chardandilminsternews.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5659b0e1a54c767f",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://bournemouthecho.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "bournemouthecho.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "bournemouthecho.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ebe4a93e6edc46ae",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://asianimage.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "asianimage.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "asianimage.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "8ed0cef527a50458",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://leighjournal.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "leighjournal.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "leighjournal.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9a6aa8c56093478c",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://dailyecho.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "dailyecho.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.082Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "dailyecho.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "cabfd37f139128be",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://maldonandburnhamstandard.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for | Maldon and Burnham Standard",
+    "published_at": "2026-12-29",
+    "publisher": "maldonandburnhamstandard.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "maldonandburnhamstandard.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "27e6d317e590db93",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://countytimes.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "countytimes.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "countytimes.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "66bd5df2f381b81e",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://wisbechstandard.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "wisbechstandard.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "wisbechstandard.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "64cf69e1b732cacb",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://thisiswiltshire.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "thisiswiltshire.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "thisiswiltshire.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "aae8c9a57fa21b7d",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://herefordtimes.com/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "herefordtimes.com",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "herefordtimes.com",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1869ebb7007162e2",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://halsteadgazette.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "halsteadgazette.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "halsteadgazette.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4db0bd9651de113d",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://bucksfreepress.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "bucksfreepress.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "bucksfreepress.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "18661f3840aded56",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://rutland-times.co.uk/national/cyber-attacks-2026-the-year-that-nobody-was-prepared-for-175979",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "rutland-times.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "rutland-times.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "67f7ebeb41c7b9a6",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://newsshopper.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "newsshopper.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "newsshopper.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d9cebec7bd0cd5a7",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://midweekherald.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "midweekherald.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "midweekherald.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a93faa8ae9fb682f",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://wharfedaleobserver.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "wharfedaleobserver.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "wharfedaleobserver.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fd065993e4f5d87c",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://runcornandwidnesworld.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for | Runcorn and Widnes World",
+    "published_at": "2026-12-29",
+    "publisher": "runcornandwidnesworld.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "runcornandwidnesworld.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "44aca4f1704a13af",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://tivysideadvertiser.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "tivysideadvertiser.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "tivysideadvertiser.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fa4b4f5e26c8378e",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://wandsworthguardian.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "wandsworthguardian.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "wandsworthguardian.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "3778fccf27a0ac2a",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://dunfermlinepress.com/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "dunfermlinepress.com",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "dunfermlinepress.com",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "437b8ca6269bb590",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://harwichandmanningtreestandard.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for | Harwich and Manningtree Standard",
+    "published_at": "2026-12-29",
+    "publisher": "harwichandmanningtreestandard.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "harwichandmanningtreestandard.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c5ac8183573e13cf",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://bridportnews.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for | Bridport and Lyme Regis News",
+    "published_at": "2026-12-29",
+    "publisher": "bridportnews.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "bridportnews.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1a5e0fc14bf9d8ff",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://westerntelegraph.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "westerntelegraph.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "westerntelegraph.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b9cf6146087bb029",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://dumbartonreporter.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for | Dumbarton and Vale of Leven Reporter",
+    "published_at": "2026-12-29",
+    "publisher": "dumbartonreporter.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "dumbartonreporter.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e48861c5029c5567",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://timesandstar.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "timesandstar.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "timesandstar.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1498d26c9e1e02e2",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://cotswoldjournal.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "cotswoldjournal.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "cotswoldjournal.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "578eb82f5f66f75e",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://bicesteradvertiser.net/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "bicesteradvertiser.net",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "bicesteradvertiser.net",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5a3d80ccdfbe53b7",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://theboltonnews.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "theboltonnews.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "theboltonnews.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f1a0460a11b875ec",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://basingstokegazette.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "basingstokegazette.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "basingstokegazette.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "97185701a97f58b0",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://newsandstar.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "newsandstar.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "newsandstar.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "8a793cb68c6421da",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://keighleynews.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "keighleynews.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "keighleynews.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "447a69e404054902",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://thecomet.net/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "thecomet.net",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "thecomet.net",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0eacdc8e6e2ef2b6",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://bracknellnews.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "bracknellnews.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "bracknellnews.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "812a26e01d2e7267",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://denbighshirefreepress.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "denbighshirefreepress.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "denbighshirefreepress.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "0e7e740653245748",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://royston-crow.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "royston-crow.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "royston-crow.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "6aaf914fceb5039a",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://gazetteherald.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "gazetteherald.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.083Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "gazetteherald.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "db332673cd715d08",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://malverngazette.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "malverngazette.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.084Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "malverngazette.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "967ca48e3e976643",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://readingchronicle.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "readingchronicle.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.084Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "readingchronicle.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "50b08591c850ce1a",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://cambstimes.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "cambstimes.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.084Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "cambstimes.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "cd2a58a815a2a926",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://southwalesargus.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "southwalesargus.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.084Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "southwalesargus.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7d217556f258fb52",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://london-now.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "london-now.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.084Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "london-now.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1372ac446737e94f",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://enfieldindependent.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "enfieldindependent.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.084Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "enfieldindependent.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "90c9d918de21b2c9",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://gazette-news.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "gazette-news.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.084Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "gazette-news.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9d05ce11c4d1aaeb",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://borehamwoodtimes.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "borehamwoodtimes.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.084Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "borehamwoodtimes.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "94d71ecefb37e27e",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://bromsgroveadvertiser.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "bromsgroveadvertiser.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.084Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "bromsgroveadvertiser.co.uk",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b0e560c148c8998e",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://northsomersettimes.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for",
+    "title": "Cyber attacks 2026: The year that nobody was prepared for",
+    "published_at": "2026-12-29",
+    "publisher": "northsomersettimes.co.uk",
+    "hint": "This year served to be a turning point, with cybersecurity rising to the top of agendas for many businesses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T21:53:25.084Z",
+    "extra": {
+      "query": "AI phishing",
+      "gdelt_domain": "northsomersettimes.co.uk",
+      "ai_hint": false
+    }
   }
 ]
