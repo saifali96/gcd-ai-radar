@@ -581,5 +581,286 @@
       "product": "Rocket Terminal Emulator",
       "ai_hint": false
     }
+  },
+  {
+    "key": "22a3d564b907774d",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days",
+    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+    "published_at": "2026-12-29",
+    "publisher": "SecurityWeek",
+    "hint": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.520Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "12c34ec1728aecef",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
+    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "published_at": "2026-12-29",
+    "publisher": "SecurityWeek",
+    "hint": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.520Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "572f50929f880c96",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "published_at": "2026-12-29",
+    "publisher": "BleepingComputer",
+    "hint": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.624Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9a58b5169ccc2ac2",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "published_at": "2026-12-29",
+    "publisher": "BleepingComputer",
+    "hint": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.625Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "10b019e7896d71d3",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "published_at": "2026-12-29",
+    "publisher": "The Hacker News",
+    "hint": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+    "cve_ids": [
+      "CVE-2026-81735"
+    ],
+    "discovered_at": "2026-12-29T09:34:03.720Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e81137fbc70d5432",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "published_at": "2026-12-29",
+    "publisher": "The Hacker News",
+    "hint": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.720Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "94b0dd7a8d64aabe",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "published_at": "2026-12-29",
+    "publisher": "The Hacker News",
+    "hint": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.721Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fe77d07c53a15e49",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "published_at": "2026-12-29",
+    "publisher": "The Hacker News",
+    "hint": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.721Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "02f577df0603354d",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "published_at": "2026-12-29",
+    "publisher": "The Hacker News",
+    "hint": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.721Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fc5254121ab16ff2",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "published_at": "2026-12-29",
+    "publisher": "The Hacker News",
+    "hint": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.721Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b6e5344697363d7b",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "published_at": "2026-12-29",
+    "publisher": "The Hacker News",
+    "hint": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.721Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c9f91b395dcc71a1",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "published_at": "2026-12-29",
+    "publisher": "The Hacker News",
+    "hint": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.721Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ee6b661785fefbfe",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/29/product-showcase-straja",
+    "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+    "published_at": "2026-12-29",
+    "publisher": "Help Net Security",
+    "hint": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first security check, enabling notifications, and checking an email address for data exposure. My security health score increased from 30 to 70 out of 100 after I … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.786Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1bb8179f71e77f22",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports",
+    "title": "AI is changing cybersecurity from the codebase to the factory floor",
+    "published_at": "2026-12-29",
+    "publisher": "Help Net Security",
+    "hint": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, industrial security, and the cybersecurity workforce. At most companies AppSec teams aren’t the ones securing AI … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.786Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "aca9986997826b75",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report",
+    "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+    "published_at": "2026-12-29",
+    "publisher": "Help Net Security",
+    "hint": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field’s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware. The records at stake cover victims, witnesses and suspects. An outside attacker has to break in to reach them. An employee with a valid login can … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.786Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5b9342f7b4073d14",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks",
+    "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+    "published_at": "2026-12-29",
+    "publisher": "Help Net Security",
+    "hint": "In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders. Kohonen describes what makes a decoy easy for an agent to spot, what a company should do in the first hour after finding an agent on its … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T09:34:03.786Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "641ec1620bc58884",
+    "source_id": "embracethered",
+    "origin": "news",
+    "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude",
+    "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+    "published_at": "2026-12-29",
+    "publisher": "Embrace The Red",
+    "hint": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked about this in my NahamCon and Prompt2Pwn keynote in November as an example of how I use AI to find issues. But I realized I had never written it up on the blog. So, here we go. I have been on the road for the last five weeks, and a post…",
+    "cve_ids": [
+      "CVE-2026-62895"
+    ],
+    "discovered_at": "2026-12-29T09:34:05.706Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "2551bd935d7ace45",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353",
+    "title": "CVE-2026-161353: langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that…",
+    "published_at": "2026-12-29",
+    "publisher": "NVD",
+    "hint": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, private or link-local addresses, run it via POST /workflow/run/{wfUuid}, and read responses exposing internal services and cloud metadata. CVSS 8.4 HIGH. Published 2026-12-29.",
+    "cve_ids": [
+      "CVE-2026-161353"
+    ],
+    "discovered_at": "2026-12-29T09:34:20.117Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.4,
+      "kev": false,
+      "matched_keyword": "LangChain",
+      "incident_date": "2026-12-29",
+      "ai_hint": false
+    }
   }
 ]
