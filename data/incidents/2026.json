@@ -12065,19 +12065,26 @@
         "publisher": "BleepingComputer",
         "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
         "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654",
+        "publisher": "CISA",
+        "title": "CVE-2026-152654: SonicWall SMA1000 Appliances — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "published_at": "2026-12-28"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
     "tags": [
       "CVE-2026-152654",
       "authentication-bypass",
-      "sonicwall"
+      "sonicwall",
+      "cisa-kev"
     ],
     "created_at": "2026-12-18T05:36:58.432Z",
-    "updated_at": "2026-12-18T09:22:01.785Z",
+    "updated_at": "2026-12-29T01:57:38.608Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -12095,6 +12102,12 @@
         "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
         "source_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
         "added_at": "2026-12-18T05:36:58.432Z"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654",
+        "added_at": "2026-12-29T01:57:38.608Z"
       }
     ],
     "action": "Apply the security updates provided by SonicWall immediately.",

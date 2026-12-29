@@ -456,5 +456,130 @@
       "query": "data breach",
       "ai_hint": false
     }
+  },
+  {
+    "key": "69ee46420ba3acff",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage",
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "published_at": "2026-12-28",
+    "publisher": "BleepingComputer",
+    "hint": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T01:53:13.165Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "05f74d6fff75a988",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "published_at": "2026-12-28",
+    "publisher": "BleepingComputer",
+    "hint": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T01:53:13.165Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4e146e6b6ff14b20",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "published_at": "2026-12-28",
+    "publisher": "BleepingComputer",
+    "hint": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T01:53:13.165Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1565bc6018991a56",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+    "title": "Cyberattack disrupts access to hundreds of scientific journals",
+    "published_at": "2026-12-28",
+    "publisher": "The Record",
+    "hint": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T01:53:13.502Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "96e46296e6c5be73",
+    "source_id": "straiker",
+    "origin": "news",
+    "url": "https://straiker.ai/blog/ai-agent-security-software-factory",
+    "title": "The New Security Requirements for AI Software Factories",
+    "published_at": "2026-12-28",
+    "publisher": "Straiker",
+    "hint": "AI agents introduce security risks that traditional AppSec tools can miss. Examine the attack points, runtime controls, and governance required to secure the agentic SDLC.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T01:53:16.091Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "bb575fcdefebbada",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968",
+    "title": "CVE-2026-139968: Six Apart Movable Type — Six Apart Movable Type Code Injection Vulnerability",
+    "published_at": "2026-12-28",
+    "publisher": "CISA",
+    "hint": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-28: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations…",
+    "cve_ids": [
+      "CVE-2026-139968"
+    ],
+    "discovered_at": "2026-12-29T01:53:16.399Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-28",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-31",
+      "ransomware": false,
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b71962c9226cb222",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261",
+    "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "published_at": "2026-12-28",
+    "publisher": "CISA",
+    "hint": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-28: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing…",
+    "cve_ids": [
+      "CVE-2026-155261"
+    ],
+    "discovered_at": "2026-12-29T01:53:16.399Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-28",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-31",
+      "ransomware": false,
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "ai_hint": false
+    }
   }
 ]
