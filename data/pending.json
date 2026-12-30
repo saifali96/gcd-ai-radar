@@ -7,7 +7,7 @@
     "title": "CVE-2026-160148: A vulnerability has been found in ggml-org llama.cpp up to b13235.",
     "published_at": "2026-12-27",
     "publisher": "NVD",
-    "hint": "A vulnerability has been found in ggml-org llama.cpp up to b13235. The impacted element is the function get_arr of the file src/llama-model-loader.cpp. The manipulation leads to numeric truncation error. The attack needs to be performed locally. The exploit has been disclosed to the public and may be used. The pull request to fix this issue awaits acceptance. CVSS 1.9 LOW. Published 2026-12-27.",
+    "hint": "A vulnerability has been found in ggml-org llama.cpp up to b13235. The impacted element is the function get_arr of the file src/llama-model-loader.cpp. The manipulation leads to numeric truncation error. The attack needs to be performed locally. The exploit has been disclosed to the public and may be used. Upgrading to version b13445 is sufficient to resolve this issue. The identifier of the patch is 80ca635e13fe0baadbb82861e5937b0400ce7ba2. The affected component should be upgraded. PR #34572 was closed-as-superseded, PR #35028 merged replacing the expert-count GGML_ASSERTs with throw…",
     "cve_ids": [
       "CVE-2026-160148"
     ],
@@ -3311,6 +3311,350 @@
     "extra": {
       "query": "prompt injection",
       "gdelt_domain": "techradar.com",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a506c2f9d32f9313",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities",
+    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+    "published_at": "2026-12-30",
+    "publisher": "SecurityWeek",
+    "hint": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T21:23:26.009Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "91bff125653a4c43",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data",
+    "title": "Princess Cruises phishing emails use real customer booking data",
+    "published_at": "2026-12-30",
+    "publisher": "BleepingComputer",
+    "hint": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T21:23:26.114Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e891e2ec50d3ab86",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes",
+    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "published_at": "2026-12-30",
+    "publisher": "BleepingComputer",
+    "hint": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T21:23:26.114Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d134f9abde12c7ea",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "published_at": "2026-12-30",
+    "publisher": "The Hacker News",
+    "hint": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+    "cve_ids": [
+      "CVE-2026-162355"
+    ],
+    "discovered_at": "2026-12-30T21:23:26.214Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "88041659ff8a19bd",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "published_at": "2026-12-30",
+    "publisher": "The Hacker News",
+    "hint": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+    "cve_ids": [
+      "CVE-2026-19490"
+    ],
+    "discovered_at": "2026-12-30T21:23:26.214Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "11bc0e57f9964bf1",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+    "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+    "published_at": "2026-12-30",
+    "publisher": "The Record",
+    "hint": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T21:23:26.261Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "435da5aab95f66da",
+    "source_id": "ms-ai",
+    "origin": "news",
+    "url": "https://microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks",
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "published_at": "2026-12-30",
+    "publisher": "Microsoft Security",
+    "hint": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T21:23:26.648Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d0fc5819b4fa2037",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://trybreakpoint.vercel.app/",
+    "title": "Reakpoint – a prompt injection arena, try to jailbreak an LLM",
+    "published_at": "2026-12-30",
+    "publisher": "trybreakpoint.vercel.app",
+    "hint": "Prompt-injection honeypot and zero-LLM classifier sandbox.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T21:23:26.801Z",
+    "extra": {
+      "hn_id": "51124473",
+      "points": 2,
+      "comments": 0,
+      "query": "prompt injection",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "cbe4f48674390f7b",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://ianbarber.blog/2026/12/30/prompt-injection-is-sort-of-a-policy-problem",
+    "title": "Prompt Injection Is (Sort of) a Policy Problem",
+    "published_at": "2026-12-30",
+    "publisher": "ianbarber.blog",
+    "hint": "Prompt injection doesn’t get as much press these days, despite agents doing more tool calls than ever!",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T21:23:26.801Z",
+    "extra": {
+      "hn_id": "51121418",
+      "points": 1,
+      "comments": 0,
+      "query": "prompt injection",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e182c1fb7ce77e4c",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403",
+    "title": "CVE-2026-13403: Trellix Trellix HX Console — Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "published_at": "2026-12-30",
+    "publisher": "CISA",
+    "hint": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-30: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based…",
+    "cve_ids": [
+      "CVE-2026-13403"
+    ],
+    "discovered_at": "2026-12-30T21:23:29.053Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-30",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-02",
+      "ransomware": false,
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "6543cf6f0e10c3ee",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616",
+    "title": "CVE-2026-160616: PaperCut PaperCut NG/MF — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "published_at": "2026-12-30",
+    "publisher": "CISA",
+    "hint": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-30: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance…",
+    "cve_ids": [
+      "CVE-2026-160616"
+    ],
+    "discovered_at": "2026-12-30T21:23:29.053Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-30",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-13",
+      "ransomware": false,
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a69930633e38def5",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619",
+    "title": "CVE-2026-160619: PaperCut MF — PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "published_at": "2026-12-30",
+    "publisher": "CISA",
+    "hint": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-30: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance…",
+    "cve_ids": [
+      "CVE-2026-160619"
+    ],
+    "discovered_at": "2026-12-30T21:23:29.053Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-30",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-02",
+      "ransomware": false,
+      "vendor": "PaperCut",
+      "product": "MF",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "88333fabed9d312a",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182",
+    "title": "CVE-2026-94182: PaperCut PaperCut NG/MF — PaperCut NG/MF Weak Authentication Vulnerability",
+    "published_at": "2026-12-30",
+    "publisher": "CISA",
+    "hint": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-30: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow…",
+    "cve_ids": [
+      "CVE-2026-94182"
+    ],
+    "discovered_at": "2026-12-30T21:23:29.053Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-30",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-02",
+      "ransomware": false,
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a877a602afe52b47",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105",
+    "title": "CVE-2026-107105: Trellix Trellix HX Console — Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "published_at": "2026-12-30",
+    "publisher": "CISA",
+    "hint": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-30: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance…",
+    "cve_ids": [
+      "CVE-2026-107105"
+    ],
+    "discovered_at": "2026-12-30T21:23:29.053Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-30",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-02",
+      "ransomware": false,
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5b0d0e704a48b22b",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566",
+    "title": "CVE-2026-149566: Broadcom VMware vCenter — Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "published_at": "2026-12-30",
+    "publisher": "CISA",
+    "hint": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-30: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD…",
+    "cve_ids": [
+      "CVE-2026-149566"
+    ],
+    "discovered_at": "2026-12-30T21:23:29.053Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-30",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-02",
+      "ransomware": false,
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "8c668f26d9bc3690",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618",
+    "title": "CVE-2026-160618: PaperCut NG/MF — PaperCut MF External Control of File Name or Path Vulnerability",
+    "published_at": "2026-12-30",
+    "publisher": "CISA",
+    "hint": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-30: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for…",
+    "cve_ids": [
+      "CVE-2026-160618"
+    ],
+    "discovered_at": "2026-12-30T21:23:29.053Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-30",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-13",
+      "ransomware": false,
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d3360b8a8821b537",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162197",
+    "title": "CVE-2026-162197: A flaw has been found in artokun comfyui-mcp up to 1.0.1.",
+    "published_at": "2026-12-30",
+    "publisher": "NVD",
+    "hint": "A flaw has been found in artokun comfyui-mcp up to 1.0.1. Affected by this vulnerability is the function attemptListen of the file src/services/ui-bridge.ts of the component Panel UI-bridge WebSocket Listener. This manipulation causes origin validation error. It is possible to initiate the attack remotely. The exploit has been published and may be used. Upgrading to version 1.1.0 addresses this issue. Patch name: 3b910448088cfb67e5020ddc367aba966ca60108. Upgrading the affected component is recommended. CVSS 2.1 LOW. Published 2026-12-30.",
+    "cve_ids": [
+      "CVE-2026-162197"
+    ],
+    "discovered_at": "2026-12-30T21:26:03.445Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 2.1,
+      "kev": false,
+      "matched_keyword": "ComfyUI",
+      "incident_date": "2026-12-30",
       "ai_hint": true
     }
   }
