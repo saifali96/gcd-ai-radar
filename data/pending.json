@@ -3296,5 +3296,22 @@
       "query": "data breach",
       "ai_hint": false
     }
+  },
+  {
+    "key": "d2c395d3bebe253c",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe",
+    "title": "Google says hackers stole code from two key Gemini models over Christmas but it says there is no signs of model tampering and user and customer data remains safe",
+    "published_at": "2026-12-30",
+    "publisher": "techradar.com",
+    "hint": "A pirated Gemini 4 Hydrogen is now a real possibility",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T20:55:07.760Z",
+    "extra": {
+      "query": "prompt injection",
+      "gdelt_domain": "techradar.com",
+      "ai_hint": true
+    }
   }
 ]
