@@ -3029,5 +3029,272 @@
       "query": "data breach",
       "ai_hint": true
     }
+  },
+  {
+    "key": "aa264fc7169efdb2",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/oscar-health-data-breach-impacts-8-1-million-people",
+    "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+    "published_at": "2026-12-30",
+    "publisher": "SecurityWeek",
+    "hint": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.024Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b61c88e6fc8674fc",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december",
+    "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+    "published_at": "2026-12-30",
+    "publisher": "SecurityWeek",
+    "hint": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.024Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "cf9a4b1efba0f7ec",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
+    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+    "published_at": "2026-12-30",
+    "publisher": "SecurityWeek",
+    "hint": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.024Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f308b64d0b379967",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people",
+    "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+    "published_at": "2026-12-30",
+    "publisher": "SecurityWeek",
+    "hint": "ezTaxReturn provides online services for preparing and filing federal and state tax returns.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.024Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "18926e278d9c5f45",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "published_at": "2026-12-30",
+    "publisher": "BleepingComputer",
+    "hint": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.082Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b18e601fd8334ffe",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "published_at": "2026-12-30",
+    "publisher": "BleepingComputer",
+    "hint": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.082Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "f60afedc742fed8e",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "published_at": "2026-12-30",
+    "publisher": "BleepingComputer",
+    "hint": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.082Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2c4a2bb7906936e0",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "published_at": "2026-12-30",
+    "publisher": "BleepingComputer",
+    "hint": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.082Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1f9dbd873b931ea4",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "published_at": "2026-12-30",
+    "publisher": "The Hacker News",
+    "hint": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.111Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "4881809690097577",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "published_at": "2026-12-30",
+    "publisher": "The Hacker News",
+    "hint": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.111Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "74686739578c15d9",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+    "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+    "published_at": "2026-12-30",
+    "publisher": "The Record",
+    "hint": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.255Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e6fdd028709938d0",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports",
+    "title": "Companies gave AI agents power they’re struggling to take back",
+    "published_at": "2026-12-30",
+    "publisher": "Help Net Security",
+    "hint": "AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructive actions without human approval. In many cases, it doesn’t take an attacker for things to go wrong. Unapproved AI commands wipe directories, drop databases and overwrite shared code AI agents deleted directories, … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:06.445Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "6db1921a5f36e1a1",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+    "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+    "published_at": "2026-12-30",
+    "publisher": "Dark Reading",
+    "hint": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:08.044Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "4325fba9f3ebd445",
+    "source_id": "hibp",
+    "origin": "news",
+    "url": "https://haveibeenpwned.com/Breach/Vail",
+    "title": "Vail Resorts data breach exposes 8,945,406 accounts",
+    "published_at": "2026-12-30",
+    "publisher": "Have I Been Pwned",
+    "hint": "In December 2026, ski resort operator Vail Resorts confirmed a data breach . The company had been named by the Inception extortion group, which subsequently published the data on its leak site. The breach exposed 8.9M unique email addresses. Other data varied by individual and included names, contact details, dates of birth, survey responses, Epic Pass purchases and partial credit card data. Some guest records included estimated income bands, whilst employee records included job titles and pay rates. Vail Resorts told staff that \"an unauthorized party accessed a limited portion of our…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:10.065Z",
+    "extra": {
+      "classifier_hint": "Have I Been Pwned lists a confirmed breach of Vail Resorts (vail.com): 8,945,406 accounts, breach date 2026-12-01, data exposed: Dates of birth, Email addresses, Family members' names, Genders, Income levels, Job titles, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases, Survey results. A confirmed breach of a named service; severity 4 when personal data was exposed; AI plays no role unless the service is an AI product.",
+      "hibp": true,
+      "incident_date": "2026-12-01",
+      "pwn_count": 8945406,
+      "data_classes": [
+        "Dates of birth",
+        "Email addresses",
+        "Family members' names",
+        "Genders",
+        "Income levels",
+        "Job titles",
+        "Names",
+        "Partial credit card data",
+        "Phone numbers",
+        "Physical addresses",
+        "Purchases",
+        "Survey results"
+      ],
+      "domain": "vail.com",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "a3b02f5f6c5aed32",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+    "title": "Google says hacker stole code of two Gemini AI models in data breach",
+    "published_at": "2026-12-30",
+    "publisher": "abc.net.au",
+    "hint": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:26.470Z",
+    "extra": {
+      "hn_id": "51118577",
+      "points": 1,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "308403e634180156",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
+    "title": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
+    "published_at": "2026-12-30",
+    "publisher": "euronews.com",
+    "hint": "It comes amid a wave of cyber incidents affecting companies and public institutions around the world in recent months. #EuropeNews",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T15:08:26.470Z",
+    "extra": {
+      "hn_id": "51116528",
+      "points": 2,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
   }
 ]
