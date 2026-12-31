@@ -4308,5 +4308,22 @@
       "incident_date": "2026-12-31",
       "ai_hint": true
     }
+  },
+  {
+    "key": "7d184bd0176d377c",
+    "source_id": "gdelt",
+    "origin": "news",
+    "url": "https://securitybrief.news/story/ironscales-launches-tool-to-stop-ai-email-prompt-attacks",
+    "title": "Ironscales launches tool to stop AI email prompt attacks",
+    "published_at": "2026-12-31",
+    "publisher": "securitybrief.news",
+    "hint": "Security teams are being pushed to police AI-driven inbox threats as hidden email prompts can make assistants forward messages or leak files.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T21:03:33.529Z",
+    "extra": {
+      "query": "prompt injection",
+      "gdelt_domain": "securitybrief.news",
+      "ai_hint": true
+    }
   }
 ]
