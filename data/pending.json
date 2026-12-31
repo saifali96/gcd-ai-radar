@@ -3657,5 +3657,199 @@
       "incident_date": "2026-12-30",
       "ai_hint": true
     }
+  },
+  {
+    "key": "f4e48ab6d466988a",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "published_at": "2026-12-31",
+    "publisher": "The Hacker News",
+    "hint": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T02:41:49.589Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "928245ecb2eb8dae",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "published_at": "2026-12-31",
+    "publisher": "The Hacker News",
+    "hint": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T02:41:49.589Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "6104c1dfa4d1a0a2",
+    "source_id": "ghsa",
+    "origin": "seed_ghsa",
+    "url": "https://github.com/advisories/GHSA-x6x2-r266-cx9p",
+    "title": "GHSA-x6x2-r266-cx9p: Duplicate Advisory: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+    "published_at": "2026-07-30",
+    "publisher": "GitHub Advisory Database",
+    "hint": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-cpqq-22v3-2wfm. This link is maintained to preserve external references.\n\n### Original Description\nSGLang contains a model weight exfiltration vulnerability when no API keys are configured, as SGLang will expose two endpoints that allow a remote attacker to trigger distributed weight broadcasting using NCCL and then triggering data transfer, attackers can exfiltrate all model weights. Severity high. Affects sglang >= 0.4.0, < 1.0.0.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T02:41:53.668Z",
+    "extra": {
+      "classifier_hint": "GitHub Security Advisory for an allow-listed AI package. In scope as attack_on_ai / infra_vuln (or supply_chain for malicious packages); severity 2 unless exploitation is confirmed (3). incident_date is the published date.",
+      "ghsa_id": "GHSA-x6x2-r266-cx9p",
+      "severity": "high",
+      "ecosystem": "pip",
+      "incident_date": "2026-07-30",
+      "vulnerabilities": [
+        {
+          "package": "sglang",
+          "ecosystem": "pip",
+          "range": ">= 0.4.0, < 1.0.0",
+          "first_patched": "1.0.0"
+        }
+      ],
+      "cvss": 7.5,
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "24ef7729046cb00e",
+    "source_id": "ghsa",
+    "origin": "seed_ghsa",
+    "url": "https://github.com/advisories/GHSA-vwmc-327h-6x3j",
+    "title": "GHSA-vwmc-327h-6x3j: Duplicate Advisory: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+    "published_at": "2026-07-30",
+    "publisher": "GitHub Advisory Database",
+    "hint": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-r8xv-p3w3-58q4. This link is maintained to preserve external references.\n\n### Original Description\nSGLang contains a credential leakage vulnerability in the /server_info endpoint, which will return API keys and SSL keyfile information when only the --admin-api-key is configured. Severity high. Affects sglang >= 0.5.8, < 1.0.0.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T02:41:53.668Z",
+    "extra": {
+      "classifier_hint": "GitHub Security Advisory for an allow-listed AI package. In scope as attack_on_ai / infra_vuln (or supply_chain for malicious packages); severity 2 unless exploitation is confirmed (3). incident_date is the published date.",
+      "ghsa_id": "GHSA-vwmc-327h-6x3j",
+      "severity": "high",
+      "ecosystem": "pip",
+      "incident_date": "2026-07-30",
+      "vulnerabilities": [
+        {
+          "package": "sglang",
+          "ecosystem": "pip",
+          "range": ">= 0.5.8, < 1.0.0",
+          "first_patched": "1.0.0"
+        }
+      ],
+      "cvss": 7.5,
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5e388e09db2e1a6b",
+    "source_id": "ghsa",
+    "origin": "seed_ghsa",
+    "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+    "title": "CVE-2026-15978: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+    "published_at": "2026-12-30",
+    "publisher": "GitHub Advisory Database",
+    "hint": "### Summary\n\nSGLang's weight-transfer endpoints let an HTTP caller do two things:\n\n- enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model weight to it;\n- push weights into the served model.\n\nBefore 1.0.0 these endpoints needed no credential on servers started without API keys (the default), so anyone who could reach the HTTP port could use them.\n\nCVE-2026-15978 covers weight disclosure through the two broadcast endpoints. This advisory also covers related access to read and replace weights through three other endpoints…",
+    "cve_ids": [
+      "CVE-2026-15978"
+    ],
+    "discovered_at": "2026-12-31T02:41:53.668Z",
+    "extra": {
+      "classifier_hint": "GitHub Security Advisory for an allow-listed AI package. In scope as attack_on_ai / infra_vuln (or supply_chain for malicious packages); severity 2 unless exploitation is confirmed (3). incident_date is the published date.",
+      "ghsa_id": "GHSA-cpqq-22v3-2wfm",
+      "severity": "critical",
+      "ecosystem": "pip",
+      "incident_date": "2026-12-30",
+      "vulnerabilities": [
+        {
+          "package": "sglang",
+          "ecosystem": "pip",
+          "range": ">= 0.4.0, < 1.0.0",
+          "first_patched": "1.0.0"
+        }
+      ],
+      "cvss": 9.1,
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "6473e872067bd5ee",
+    "source_id": "ghsa",
+    "origin": "seed_ghsa",
+    "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+    "title": "CVE-2026-15977: SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+    "published_at": "2026-12-30",
+    "publisher": "GitHub Advisory Database",
+    "hint": "### Summary\n\nSGLang's `/server_info` and deprecated `/get_server_info` endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password.\n\nFrom 0.5.20, the response also included the original launch command, which could contain these credentials.\n\nDepending on the server configuration, clients could obtain credentials that granted them additional privileges.\n\nThis is CVE-2026-15977. CVE-2026-105245 also covers this issue.\n\n### Impact\n\nDisclosure of an admin key could give a client control over weight updates, LoRA loading, profiling and…",
+    "cve_ids": [
+      "CVE-2026-15977"
+    ],
+    "discovered_at": "2026-12-31T02:41:53.668Z",
+    "extra": {
+      "classifier_hint": "GitHub Security Advisory for an allow-listed AI package. In scope as attack_on_ai / infra_vuln (or supply_chain for malicious packages); severity 2 unless exploitation is confirmed (3). incident_date is the published date.",
+      "ghsa_id": "GHSA-r8xv-p3w3-58q4",
+      "severity": "high",
+      "ecosystem": "pip",
+      "incident_date": "2026-12-30",
+      "vulnerabilities": [
+        {
+          "package": "sglang",
+          "ecosystem": "pip",
+          "range": ">= 0.5.8, < 1.0.0",
+          "first_patched": "1.0.0"
+        }
+      ],
+      "cvss": 7.5,
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "59a5ff35a5762ac8",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162830",
+    "title": "CVE-2026-162830: BaaRai ARTEX before 0.7.3 contains a credential exposure vulnerability in the setLLM handler behind POST /api/llm that allows…",
+    "published_at": "2026-12-31",
+    "publisher": "NVD",
+    "hint": "BaaRai ARTEX before 0.7.3 contains a credential exposure vulnerability in the setLLM handler behind POST /api/llm that allows authenticated operators to redirect the stored API key by switching the default profile to the ollama provider with a new base URL. Because ollama skips the api_key check and SaveProfile keeps the stored key on empty input, attackers can have later chats, tasks, or test calls send the clear-text provider key and prompts to an attacker-controlled endpoint. CVSS 5.1 MEDIUM. Published 2026-12-31.",
+    "cve_ids": [
+      "CVE-2026-162830"
+    ],
+    "discovered_at": "2026-12-31T02:42:00.015Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 5.1,
+      "kev": false,
+      "matched_keyword": "Ollama",
+      "incident_date": "2026-12-31",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "59eb463eb78f7295",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162811",
+    "title": "CVE-2026-162811: BaaRai ARTEX from 0.7.1 before 0.7.3 contains a sandbox network isolation flaw that allows code in a sandboxed worker to reach…",
+    "published_at": "2026-12-31",
+    "publisher": "NVD",
+    "hint": "BaaRai ARTEX from 0.7.1 before 0.7.3 contains a sandbox network isolation flaw that allows code in a sandboxed worker to reach Docker-host services through the task network gateway. Attackers can connect directly to host services bound to 0.0.0.0, bypassing the egress proxy, never-list and audit log, for example to rewrite a host Ollama prompt template and inject instructions into agents. CVSS 2.3 LOW. Published 2026-12-31.",
+    "cve_ids": [
+      "CVE-2026-162811"
+    ],
+    "discovered_at": "2026-12-31T02:42:00.015Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 2.3,
+      "kev": false,
+      "matched_keyword": "Ollama",
+      "incident_date": "2026-12-31",
+      "ai_hint": true
+    }
   }
 ]
