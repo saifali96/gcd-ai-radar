@@ -4062,5 +4062,251 @@
       "incident_date": "2026-12-31",
       "ai_hint": false
     }
+  },
+  {
+    "key": "2e9aca048868aed3",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "published_at": "2026-12-31",
+    "publisher": "BleepingComputer",
+    "hint": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.099Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "47f7a48afda9c8b6",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "published_at": "2026-12-31",
+    "publisher": "BleepingComputer",
+    "hint": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.099Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "02875657e9a8cc6f",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "published_at": "2026-12-31",
+    "publisher": "BleepingComputer",
+    "hint": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.100Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "96396d344e9c6004",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "published_at": "2026-12-31",
+    "publisher": "The Hacker News",
+    "hint": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.139Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c925fe82a2abeb49",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "published_at": "2026-12-31",
+    "publisher": "The Hacker News",
+    "hint": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.139Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b1937dd751967fae",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027",
+    "title": "How to decide what to patch in a same-day exploitation era",
+    "published_at": "2026-12-31",
+    "publisher": "CyberScoop",
+    "hint": "Attackers weaponized new flaws within hours this year, and only a few hundred of the record disclosures were documented in attacks. Finding the next one starts with knowing what an attacker could reach.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.191Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9ee7cff377e565cf",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed",
+    "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+    "published_at": "2026-12-31",
+    "publisher": "CyberScoop",
+    "hint": "AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.191Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "97103ea8116ce426",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify",
+    "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+    "published_at": "2026-12-31",
+    "publisher": "CyberScoop",
+    "hint": "The hackers began building and testing it on website visitors without a finished product, iVerify found.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.191Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d5f6fd2bba180c2a",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+    "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+    "published_at": "2026-12-31",
+    "publisher": "The Record",
+    "hint": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.218Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "d16b2ade6a70e3ac",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/spain-football-rfef-cyberattack",
+    "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+    "published_at": "2026-12-31",
+    "publisher": "The Record",
+    "hint": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.218Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c2f91f5b1a53cf92",
+    "source_id": "therecord",
+    "origin": "news",
+    "url": "https://therecord.media/france-cyberattacks-website-offline",
+    "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+    "published_at": "2026-12-31",
+    "publisher": "The Record",
+    "hint": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:49.218Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "11e16e305aa3d051",
+    "source_id": "unit42",
+    "origin": "news",
+    "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting",
+    "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+    "published_at": "2026-12-31",
+    "publisher": "Unit 42",
+    "hint": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:51.480Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "43001b69ddd0f3ff",
+    "source_id": "kev",
+    "origin": "seed_nvd",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777",
+    "title": "CVE-2026-160777: Halo Service Solutions HaloPSA — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "published_at": "2026-12-31",
+    "publisher": "CISA",
+    "hint": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets. Added to the CISA Known Exploited Vulnerabilities catalog on 2026-12-31: exploitation confirmed. Required action: Apply mitigations in accordance with vendor instructions, ensuring…",
+    "cve_ids": [
+      "CVE-2026-160777"
+    ],
+    "discovered_at": "2026-12-31T18:44:52.339Z",
+    "extra": {
+      "classifier_hint": "CISA KEV entry: exploitation in the wild is confirmed, so this is at least severity 3, lane patch, and clears the curation bar (newsworthy). attack_on_ai only when the product is an AI system, framework or tool; otherwise not_ai with categories [general]. patch_status from the required action: apply updates means patched, mitigations means partial.",
+      "kev": true,
+      "incident_date": "2026-12-31",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-03",
+      "ransomware": false,
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "b1796dff2b8d0395",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31",
+    "title": "France's ID agency suspends services after data breach",
+    "published_at": "2026-12-31",
+    "publisher": "Reuters",
+    "hint": "",
+    "cve_ids": [],
+    "discovered_at": "2026-12-31T18:44:57.069Z",
+    "extra": {
+      "hn_id": "51135547",
+      "points": 2,
+      "comments": 0,
+      "query": "data breach",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "36c33a974d03bc3e",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163495",
+    "title": "CVE-2026-163495: ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in password.py…",
+    "published_at": "2026-12-31",
+    "publisher": "NVD",
+    "hint": "ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in password.py that skips login checks for paths ending in .js, .css, .css.map or .ico. Unauthenticated attackers can call /userdata/{file} routes with such suffixed file names to read, rename, overwrite and delete user data files including saved workflows and comfy.settings.json. CVSS 9.3 CRITICAL. Published 2026-12-31.",
+    "cve_ids": [
+      "CVE-2026-163495"
+    ],
+    "discovered_at": "2026-12-31T18:46:30.828Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 9.3,
+      "kev": false,
+      "matched_keyword": "ComfyUI",
+      "incident_date": "2026-12-31",
+      "ai_hint": true
+    }
   }
 ]

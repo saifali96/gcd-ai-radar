@@ -1,9 +1,10 @@
 {
- "fetched_at": "2026-12-30T21:29:04.503Z",
+ "fetched_at": "2026-12-31T18:49:27.735Z",
  "source": {"name":"CISA Known Exploited Vulnerabilities catalog","url":"https://www.cisa.gov/known-exploited-vulnerabilities-catalog","license":"CC0 1.0"},
- "catalog_version": "2026.12.30",
- "feed_modified": "Wed, 30 Dec 2026 15:51:05 GMT",
+ "catalog_version": "2026.12.31",
+ "feed_modified": "Thu, 31 Dec 2026 16:00:17 GMT",
  "entries": [
+  {"cve":"CVE-2026-160777","added":"2026-12-31","due":"2027-01-03","vendor":"Halo Service Solutions","product":"HaloPSA","name":"Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability","ransomware":false,"published":"2026-12-28","cvss":9.3},
   {"cve":"CVE-2026-107101","added":"2026-12-30","due":"2027-01-02","vendor":"Trellix","product":"Trellix HX Console","name":"Trellix HX Console Authentication Bypass by Spoofing Vulnerability","ransomware":false,"published":"2026-12-14","cvss":9.2},
   {"cve":"CVE-2026-107105","added":"2026-12-30","due":"2027-01-02","vendor":"Trellix","product":"Trellix HX Console","name":"Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability","ransomware":false,"published":"2026-12-14","cvss":9.2},
   {"cve":"CVE-2026-13403","added":"2026-12-30","due":"2027-01-02","vendor":"Trellix","product":"Trellix HX Console","name":"Trellix HX Console Server-Side Request Forgery Vulnerability","ransomware":false,"published":"2026-12-14","cvss":10},
