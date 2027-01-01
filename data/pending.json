@@ -4682,5 +4682,82 @@
       "query": "data breach",
       "ai_hint": false
     }
+  },
+  {
+    "key": "e11e4fb4ad53867b",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "published_at": "2027-01-01",
+    "publisher": "The Hacker News",
+    "hint": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T08:17:41.197Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2d88ff376e3e4e68",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "published_at": "2027-01-01",
+    "publisher": "The Hacker News",
+    "hint": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T08:17:41.197Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "8b38d9f6c3104150",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "published_at": "2027-01-01",
+    "publisher": "The Hacker News",
+    "hint": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
+    "cve_ids": [
+      "CVE-2026-160777"
+    ],
+    "discovered_at": "2027-01-01T08:17:41.197Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "888326b900ea602f",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "published_at": "2027-01-01",
+    "publisher": "The Hacker News",
+    "hint": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T08:17:41.197Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a23dc080920b3030",
+    "source_id": "embracethered",
+    "origin": "news",
+    "url": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier",
+    "title": "Becoming an AI Hacker and Breaking the Frontier",
+    "published_at": "2027-01-01",
+    "publisher": "Embrace The Red",
+    "hint": "In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the conference track at Prompt2Pwn in Oakland on November 20 and 21, 2026, alongside the live hacking and agent competitions.",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T08:17:43.441Z",
+    "extra": {
+      "ai_hint": true
+    }
   }
 ]
