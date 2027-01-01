@@ -3424,25 +3424,6 @@
     }
   },
   {
-    "key": "d0fc5819b4fa2037",
-    "source_id": "hn",
-    "origin": "news",
-    "url": "https://trybreakpoint.vercel.app/",
-    "title": "Reakpoint – a prompt injection arena, try to jailbreak an LLM",
-    "published_at": "2026-12-30",
-    "publisher": "trybreakpoint.vercel.app",
-    "hint": "Prompt-injection honeypot and zero-LLM classifier sandbox.",
-    "cve_ids": [],
-    "discovered_at": "2026-12-30T21:23:26.801Z",
-    "extra": {
-      "hn_id": "51124473",
-      "points": 2,
-      "comments": 0,
-      "query": "prompt injection",
-      "ai_hint": true
-    }
-  },
-  {
     "key": "cbe4f48674390f7b",
     "source_id": "hn",
     "origin": "news",
@@ -3455,6 +3436,25 @@
     "discovered_at": "2026-12-30T21:23:26.801Z",
     "extra": {
       "hn_id": "51121418",
+      "points": 1,
+      "comments": 0,
+      "query": "prompt injection",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d0fc5819b4fa2037",
+    "source_id": "hn",
+    "origin": "news",
+    "url": "https://trybreakpoint.vercel.app/",
+    "title": "Show HN: Breakpoint – Can you break this AI with prompt injection?",
+    "published_at": "2027-01-01",
+    "publisher": "trybreakpoint.vercel.app",
+    "hint": "Breakpoint is a prompt-injection honeypot and classifier sandbox. You try to trick the AI, and the classifier tries to catch the attempt. Prompts you submit are logged, so don't enter anything private. I'd love to hear what got past it, and where the classifier flagged something harmless. Also the Daily challenge is up see if you can break it",
+    "cve_ids": [],
+    "discovered_at": "2026-12-30T21:23:26.801Z",
+    "extra": {
+      "hn_id": "51149686",
       "points": 1,
       "comments": 0,
       "query": "prompt injection",
@@ -4817,6 +4817,329 @@
     "cve_ids": [],
     "discovered_at": "2027-01-01T16:47:14.814Z",
     "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "431da10221b0515a",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.49595",
+    "title": "The Delegation Dilemma: AI Control Across Intelligence Gaps",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "A weaker controller can delegate safeguard design to a stronger adviser, reducing its own task to verification. Relying on the adviser's rationale goes further by outsourcing part of the reasoning required for verification itself. We investigate the resulting delegation dilemma in a formal adversarial environment, where increasing reliance on a potentially untrusted adviser amplifies both the benefits of cooperation and the risks of opposition. Among policies that passed their authors' own tests, a fresh same-model search exposed vulnerabilities…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.417Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a9ce5afe1384f240",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.49781",
+    "title": "Cryptographic Engineering Last Exam (CELE): Benchmarking Cryptographic Reasoning and Agentic Execution in Foundation Models",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks. Alongside cryptographic experts, AI agents could help meet this demand, while their practical engineering capability must be measured. We introduce Cryptographic Engineering Last Exam (CELE), a comprehensive, practice-oriented benchmark organized mainly around three task families: System-Level Weakness Auditing & Hardening; Secure System Integration & Lifecycle Operations; and PQC…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.417Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "035ac311b1f03c48",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.49728",
+    "title": "VulnCage-Web: A Platform for Evaluating Agents on White-Box Web Vulnerability Discovery in a Realistic Setting",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Benchmarks guide the development of large language model (LLM) agents that find and exploit web vulnerabilities. However, existing benchmarks fall short of being realistic and reliable, so their results may not reflect how well agents discover vulnerabilities in practice. We present VulnCage-Web, a platform for evaluating agentic white-box web vulnerability discovery that builds realistic tasks from disclosed CVEs and scores agents on them automatically, so it can keep refreshing its tasks with newly disclosed CVEs. It centers on a general…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.417Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "40afef0ed69685d3",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.49921",
+    "title": "Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Vision-language-action (VLA) models are increasingly deployed on physical robots, where attacks can affect real-world actions. Existing targeted attacks, however, rely on testing candidate inputs on the robot or poisoning the training data. We show that a static visual or language input, optimized without either requirement, can drive a flow-matching VLA to a target behavior while preserving the original instruction. Our attacks cover visual and language inputs, ranging from digital manipulation to physical stickers and printable text. To…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "91b90b2d9b82a2b7",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50113",
+    "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matched pairs (500 examples) spanning 10 multi-agent security…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a915f4803c27fd8e",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50417",
+    "title": "Exact Router Extraction in Production Mixture-of-Experts LLMs",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Sparse Mixture-of-Experts (MoE) language models reduce inference cost by routing each token to only a few experts, yet this discrete selection creates sharp switching boundaries inside every layer. Targeting exact parameter extraction, we study whether an external attacker with continuous inputs and output scores can recover hidden routing weights. We also examine practical defenses and their effectiveness. On the attack side, we show that large continuous inputs weaken earlier-layer nonlinearities, exposing hidden deep routing boundaries…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "c9352804cf9034b2",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50533",
+    "title": "Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "LLM agents that read untrusted content can be steered by indirect prompt injection, and an agent with tools usually has a network path to act on it. We describe Volent, a sealed virtual machine image for running many agents under one supervisor. Its root filesystem is read-only and verified by dm-verity, with two update slots; agents reach the network only through one deny-by-default egress gate; every side-effecting step is journalled under an idempotency key before it runs; and the node signs an attestation report, accompanied by a TPM quote…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "3c0d1760e97c89a5",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50090",
+    "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Retrieval-Augmented Generation (RAG) enables reasoning language models to answer knowledge-intensive queries, but it also introduces an inference-cost attack surface in which a single injected passage induces excessively long chains of thought. Existing stealthy cost attacks optimize passages by decoding full responses during reward evaluation, coupling training time directly to output length. We investigate whether signals of extended reasoning can instead be read from prefill activations before decoding begins. From length-matched…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "abe5ea134a648a71",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50666",
+    "title": "What Was Known That Day: Point-in-Time Evaluation of Vulnerability Matching and Prioritisation",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Vulnerability management tools and their evaluations read today's CVE data, whereas defenders act on what was public on the decision day. We reconstruct daily public states for 397,612 CVEs from April 2021 to October 2026 across affected products, scores, KEV listings and exploitation evidence, marking unrecoverable states unknown. On publication day, the CVE record already named an affected product for over 93% of 2024-2025 KEV CVEs versus 2.5% in NVD, whereas EPSS scores rose mainly after CISA listed them. Replaying matching and ranking under…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "db5cf0b3da2b688f",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50064",
+    "title": "Protecting Private Operational Policies in External AI Services",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "When an enterprise uses an external AI assistant to revise official documents, the vendor sees the request and the candidates and may also record which option the user finally adopted. Choice records of this kind work like exercises with an answer key: they can expose rules the user has never made public. We call a vendor's unauthorized use of service logs to copy a user's private operational policy private operational policy stealing. What gets copied is long-horizon project experience, aesthetic judgment, and organizational know-how, which can…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "a9de078b9b951fd6",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50228",
+    "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows underexplored. We introduce AgentS$^2$Range, a benchmark for evaluating long-horizon autonomous cyberattacks on agent-based systems. We model Safety $\\times$ Security interactions through information, control, privilege, and state dependencies between…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "392d562835304478",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50412",
+    "title": "ClawDojo: Safe, Programmable Defense Testing for Personal Agents",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Every mail, file, web page and third-party skill that a personal agent's tools act on can carry an injected instruction. A defense test must run the defense inside a deployed agent, keep a successful attack from harming the host and tell a stopped attack from a stopped agent. We built ClawDojo to run real defense code on an unmodified personal agent. It labels every tool result with its origin in seeded content, simulated state, a simulator model or real execution in a sandbox. It scores task completion and attack success separately, records how…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "09fe777cf8761f6d",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50048",
+    "title": "Breaking LLM Weight Fingerprints via Normalization Layers",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Large language model (LLM) fingerprinting helps detect unauthorized model reuse by verifying whether a suspect model is derived from a reference model. Weight-based fingerprints are particularly well suited to white-box forensic analysis, as they can be extracted directly from model parameters without requiring probe inputs or model inference. However, the non-uniqueness of model parameterizations allows an adversary to manipulate weight fingerprints while preserving model functionality, potentially evading detection. In this paper, we identify…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "b3cdbf3acc983acf",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50211",
+    "title": "Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Large Reasoning Models (LRMs) solve complex problems through extended chains of thought. However, variable-length decoding exposes serving systems to Reasoning Denial-of-Service (Reasoning-DoS) attacks, where prompt-only inputs inflate token usage and stall concurrent batches. Existing mitigations span six paradigms, including early-exit monitors, pre-reasoning routing and prompt auditing, external trajectory auditors, activation steering, length-aware alignment, and deterministic thinking budgets. Yet it remains unclear what heuristic monitors…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "825cf739ad023a1e",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50902",
+    "title": "RAGossip: Inferring Document Membership in RAG through Target Fact Recovery",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "A retrieval-augmented generation (RAG) service can reveal which documents an organization has indexed. Even when these documents are publicly available, their inclusion may expose undisclosed research interests or business plans. Inferring the membership of a particular document remains challenging when several sources support the same conclusion. We present RAGossip, a black-box membership inference attack that uses natural-language questions. Before querying, the adversary specifies the facts a complete answer should contain. RAGossip then…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9ae8f81a8abd1594",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.49931",
+    "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Language model agents encounter incidental credentials in files, tickets, and logs during ordinary task execution. The same credential may require verbatim delivery in one context and withholding in another, even when the tool and destination remain fixed. We introduce StrayKeys, a counterfactual benchmark that isolates these shifts in disclosure obligations through controlled workspace and task variations, blind-verified by two annotators ($\\kappa = 0.850$). Across six agents, paired evaluation reveals opposing disclosure behaviors behind…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "aafec9494387f4c4",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.49886",
+    "title": "Compute-Enhanced AI Worms: Modeling, Bistability, and Active Cyber Defense",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "Large Language Model (LLM)-powered agents can reason, invoke tools, execute code, and adapt to heterogeneous environments. When weaponized as AI worms, they can also exploit the compute resources of compromised hosts, creating a positive feedback loop in which growing computational capability accelerates further propagation. We introduce a compute-enhanced AI worm propagation model based on heterogeneous-network SIS dynamics, where compromised compute endogenously amplifies the infection rate through a concave adaptive gain. We show that…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.418Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "70713702f8ac234f",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.50929",
+    "title": "EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "In light of automated vulnerability repair (AVR), LLM-based approaches have emerged as a promising direction, yet they remain fundamentally limited: most existing approaches lack structured domain knowledge tailored to security repair, and rely heavily on statically pre-extracted context, limiting their ability to actively exploit repository-level information during reasoning. We present EviFix, a strategy-constrained evidence reasoning framework for AVR that grounds repair decisions in source-anchored facts and a curated strategy space.…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.419Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "3f98d3d569d6e526",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.51060",
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "published_at": "2027-01-01",
+    "publisher": "arXiv",
+    "hint": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T22:46:22.419Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
       "ai_hint": true
     }
   }
