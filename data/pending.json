@@ -4759,5 +4759,65 @@
     "extra": {
       "ai_hint": true
     }
+  },
+  {
+    "key": "676a9f069fc494aa",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "published_at": "2027-01-01",
+    "publisher": "BleepingComputer",
+    "hint": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.…",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T16:47:14.776Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "7eb745acd84690a1",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "published_at": "2027-01-01",
+    "publisher": "The Hacker News",
+    "hint": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T16:47:14.814Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "90eb99858eda7d6b",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "published_at": "2027-01-01",
+    "publisher": "The Hacker News",
+    "hint": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T16:47:14.814Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "0897eed15c39174d",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "published_at": "2027-01-01",
+    "publisher": "The Hacker News",
+    "hint": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+    "cve_ids": [],
+    "discovered_at": "2027-01-01T16:47:14.814Z",
+    "extra": {
+      "ai_hint": true
+    }
   }
 ]
